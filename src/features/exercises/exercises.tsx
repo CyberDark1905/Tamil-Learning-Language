@@ -41,7 +41,6 @@ function Feedback({ card, correct, onContinue }: { card: ContentCard; correct: b
 /* ---------- New word: listen → say it → meaning ---------- */
 export function Intro({ card, onDone }: { card: ContentCard; onDone: () => void }) {
   const [said, setSaid] = useState(false);
-  useAutoplay(card);
   return (
     <div className="space-y-5">
       <p className="text-sm font-semibold uppercase text-turmeric">{card.kind === 'letter' ? 'New letter' : 'New phrase'}</p>
@@ -127,7 +126,6 @@ export function Choice({ card, pool, direction, onDone }: { card: ContentCard; p
   const [picked, setPicked] = useState<string | null>(null);
   const rate = useRate();
   useEffect(() => preload(options.map((o) => clip.card(o))), [options]);
-  useAutoplay(card, direction === 'en');
   const correct = picked === card.id;
   const letter = card.kind === 'letter';
 
