@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { ContentCard, Unit } from '../../content/types';
 import { AudioButton, Button, CardFace, ExampleSentence, Notes, Pronunciation } from '../../components/ui';
-import { clip, speak } from '../../lib/tts';
+import { clip, preload, speak } from '../../lib/tts';
 import { useRate } from '../../lib/useRate';
 import { Rating, type Grade } from '../../srs/fsrs';
 import { distractors, shuffle } from '../session/buildSession';
@@ -126,6 +126,7 @@ export function Choice({ card, pool, direction, onDone }: { card: ContentCard; p
   const options = useMemo(() => shuffle([card, ...distractors(card, pool, 3)]), [card.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const [picked, setPicked] = useState<string | null>(null);
   const rate = useRate();
+  useEffect(() => preload(options.map((o) => clip.card(o))), [options]);
   useAutoplay(card, direction === 'en');
   const correct = picked === card.id;
   const letter = card.kind === 'letter';

@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "audio"
 FEMALE, MALE = "ta-MY-KaniNeural", "ta-MY-SuryaNeural"
 RATE = "-10%"  # a touch slower for learners
+VOWEL_UNITS = {"s1", "s2"}
 MALE_SPEAKERS = {
     "raju", "kavin", "arun", "siva", "waiter", "shopkeeper", "ravi", "man", "karthik", "suresh", "doctor", "kumar",
 }
@@ -33,7 +34,12 @@ def jobs():
         for f in sorted((ROOT / "src" / "content" / folder).glob("*.json")):
             unit = json.loads(f.read_text(encoding="utf-8"))
             for c in unit["cards"]:
-                yield f"{c['id']}.mp3", c["tamilScript"], FEMALE
+                text = c["tamilScript"]
+                # The voice can't say a lone vowel (it records silence), so vowels are
+                # spoken with their example word: "அ, அம்மா".
+                if c.get("kind") == "letter" and unit["id"] in VOWEL_UNITS and c.get("example"):
+                    text = f"{c['tamilScript']}, {c['example']['tamilScript']}"
+                yield f"{c['id']}.mp3", text, FEMALE
                 if c.get("example"):
                     yield f"{c['id']}-ex.mp3", c["example"]["tamilScript"], MALE
             for i, line in enumerate((unit.get("story") or {}).get("lines", [])):

@@ -5,6 +5,7 @@ import { introducedOn, loadProgressMap, markStoryRead, recordAnswer } from '../.
 import { dayKey, endOfDay } from '../../lib/day';
 import { Rating, type Grade } from '../../srs/fsrs';
 import { Button } from '../../components/ui';
+import { clip, preload } from '../../lib/tts';
 import { Choice, Intro, Recall, Story, Tiles } from '../exercises/exercises';
 import { buildRevision, buildSession, type SessionItem } from './buildSession';
 
@@ -46,6 +47,21 @@ export function Session({ onExit, mode = 'daily' }: { onExit: () => void; mode?:
       setStats((s) => ({ ...s, startXp: day?.xp ?? 0 }));
     })();
   }, []);
+
+  // Decode the clips for the next few screens ahead of time, so every tap plays instantly.
+  useEffect(() => {
+    if (!queue) return;
+    const names: (string | undefined)[] = [];
+    for (const it of queue.slice(idx, idx + 8)) {
+      if (it.type === 'story') {
+        const u = units.find((x) => x.id === it.unitId);
+        u?.story?.lines.forEach((_, i) => names.push(clip.story(u.id, i)));
+      } else {
+        names.push(clip.card({ id: it.cardId, audio: getCard(it.cardId)?.audio }), clip.example(it.cardId));
+      }
+    }
+    preload(names);
+  }, [queue, idx]);
 
   const done = queue !== null && idx >= queue.length;
   useEffect(() => {

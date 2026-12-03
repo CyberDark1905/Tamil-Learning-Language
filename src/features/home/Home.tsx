@@ -6,6 +6,7 @@ import { getStreakInfo, introducedOn, loadProgressMap } from '../../db/progress'
 import { InstallCard } from './InstallCard';
 import { PathList, ScriptTrack, TodayCard } from './HomeSections';
 import { addDays, dayKey, endOfDay, TZ } from '../../lib/day';
+import { clip, preload } from '../../lib/tts';
 import { AudioButton, Button, ExampleSentence } from '../../components/ui';
 
 interface HomeData {
@@ -95,7 +96,10 @@ function LearnedToday({ cards, onRevise }: { cards: ContentCard[]; onRevise: () 
 export function Home({ onStart, onExtra, onRevise, onSettings, freezeUsed }: { onStart: () => void; onExtra: () => void; onRevise: () => void; onSettings: () => void; freezeUsed: boolean }) {
   const [d, setD] = useState<HomeData | null>(null);
   useEffect(() => {
-    load().then(setD);
+    load().then((data) => {
+      setD(data);
+      preload(data.learnedToday.flatMap((c) => [clip.card(c), clip.example(c.id)]));
+    });
   }, []);
   if (!d) return null;
 

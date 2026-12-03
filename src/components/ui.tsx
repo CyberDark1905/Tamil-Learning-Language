@@ -40,7 +40,7 @@ export function AudioButton({ card, size = 'md', slow = false }: { card: { id?: 
       type="button"
       aria-label={slow ? 'Play slowly' : 'Play audio'}
       onClick={() => speak({ script: card.tamilScript, audio: clip.card(card), rate: slow ? rate * 0.7 : rate })}
-      className={`${dim} grid shrink-0 place-items-center rounded-full bg-leaf-soft text-leaf transition-colors hover:bg-leaf hover:text-white`}
+      className={`${dim} grid shrink-0 place-items-center rounded-full bg-leaf-soft text-leaf transition hover:bg-leaf hover:text-white active:scale-90 active:bg-leaf active:text-white`}
     >
       {slow ? <span className="text-xs font-bold">0.7×</span> : <SpeakerIcon className={size === 'lg' ? 'h-7 w-7' : 'h-5 w-5'} />}
     </button>
