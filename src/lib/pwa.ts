@@ -1,4 +1,4 @@
-import { registerSW } from 'virtual:pwa-register';
+
 
 /* ---------- Install ("Add to Home screen") ---------- */
 
@@ -48,33 +48,54 @@ export function platform(): 'ios' | 'android' | 'desktop' {
   return 'desktop';
 }
 
-/* ---------- Automatic updates ---------- */
-
-let updateReady = false;
-let applyUpdate: ((reload?: boolean) => Promise<void>) | null = null;
-
-/**
- * Registers the service worker. When a new version is deployed, it's downloaded in the
- * background; we apply it (reload) only when the learner is on the home screen, never mid-lesson.
+/* ---------- Automatic updates ----------
+ * Talks to the service worker directly (no helper library) so every case is covered:
+ * a new version that finished downloading earlier (already "waiting" when the app opens),
+ * one that downloads while the app is open, and checks each time the app is brought back.
+ * The new version is applied (page reload) only while the learner is on the home screen.
  */
+
+let registration: ServiceWorkerRegistration | null = null;
+let updateReady = false;
+let reloading = false;
+
+function markReady() {
+  if (registration?.waiting && navigator.serviceWorker.controller) {
+    updateReady = true;
+    notify();
+  }
+}
+
 export function initPwa() {
-  applyUpdate = registerSW({
-    immediate: true,
-    onNeedRefresh() {
-      updateReady = true;
-      notify();
-    },
-    onRegisteredSW(_url, reg) {
-      if (!reg) return;
-      // Check for a new version whenever the app is opened / brought back, and every 30 min.
-      const check = () => reg.update().catch(() => {});
+  if (!('serviceWorker' in navigator) || import.meta.env.DEV) return;
+
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (reloading) return;
+    reloading = true;
+    location.reload();
+  });
+
+  navigator.serviceWorker
+    .register('/sw.js', { scope: '/', updateViaCache: 'none' })
+    .then((reg) => {
+      registration = reg;
+      markReady(); // a version that was already downloaded before this launch
+      reg.addEventListener('updatefound', () => {
+        const sw = reg.installing;
+        sw?.addEventListener('statechange', () => sw.state === 'installed' && markReady());
+      });
+      const check = () => reg.update().then(markReady).catch(() => {});
+      check();
       document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
       setInterval(check, 30 * 60 * 1000);
-    },
-  });
+    })
+    .catch(() => {});
 }
 
 export const isUpdateReady = () => updateReady;
 export function applyUpdateNow() {
-  if (updateReady && applyUpdate) void applyUpdate(true);
+  const waiting = registration?.waiting;
+  if (!updateReady || !waiting) return;
+  updateReady = false;
+  waiting.postMessage({ type: 'SKIP_WAITING' }); // the new worker takes over → controllerchange → reload
 }
