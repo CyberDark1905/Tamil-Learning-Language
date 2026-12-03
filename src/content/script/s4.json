@@ -1,0 +1,17 @@
+{
+  "id": "s4",
+  "order": 4,
+  "title": "Soft consonants: ṅa, ña, ṇa, na, ma, ṉa",
+  "titleTamil": "மெல்லினம்",
+  "stage": "Script",
+  "description": "Six nasal sounds, including Tamil’s three different n’s.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s4-nga","kind":"letter","tamilRoman":"ṅa (ng)","tamilScript":"ங","english":"'ng' as in 'sing' (almost always next to க)","pronunciation":"ṅa","variant":"my","example":{"tamilRoman":"Enga","tamilScript":"எங்க","english":"Where","usage":"Find ங in எங்க (Enga). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s4-nya","kind":"letter","tamilRoman":"ña (ny)","tamilScript":"ஞ","english":"'ny' as in 'canyon'","pronunciation":"ña","variant":"my","example":{"tamilRoman":"Nyaayiru","tamilScript":"ஞாயிறு","english":"Sunday","usage":"Find ஞ in ஞாயிறு (Nyaayiru). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s4-nna","kind":"letter","tamilRoman":"ṇa (curled n)","tamilScript":"ண","english":"'n' with the tongue curled back","pronunciation":"ṇa","variant":"my","example":{"tamilRoman":"Thanni","tamilScript":"தண்ணி","english":"Water","usage":"Find ண in தண்ணி (Thanni). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s4-dna","kind":"letter","tamilRoman":"na (teeth n)","tamilScript":"ந","english":"'n' with the tongue on the teeth (mostly at the start of words)","pronunciation":"na","variant":"my","example":{"tamilRoman":"Nandri","tamilScript":"நன்றி","english":"Thank you","usage":"Find ந in நன்றி (Nandri). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s4-ma","kind":"letter","tamilRoman":"ma","tamilScript":"ம","english":"'m'","pronunciation":"ma","variant":"my","example":{"tamilRoman":"Meen","tamilScript":"மீன்","english":"Fish","usage":"Find ம in மீன் (Meen). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s4-rna","kind":"letter","tamilRoman":"ṉa (gum n)","tamilScript":"ன","english":"'n' with the tongue on the gum ridge (mostly in the middle or end of words)","pronunciation":"ṉa","variant":"my","example":{"tamilRoman":"Naan","tamilScript":"நான்","english":"I","usage":"Find ன in நான் (Naan). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

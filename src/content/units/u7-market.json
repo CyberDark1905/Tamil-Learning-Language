@@ -1,0 +1,79 @@
+{
+  "id": "u7",
+  "order": 7,
+  "title": "At the market",
+  "titleTamil": "சந்தை",
+  "stage": "A1",
+  "description": "Buy vegetables and fruit, ask for another size, and the first verb pattern: buying / bought / will buy.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u7-santhai","tamilRoman":"Santhai","tamilScript":"சந்தை","english":"Market","pronunciation":"SAN-dhai","variant":"my","alsoHeard":"pasar","example":{"tamilRoman":"Naalaikku santhaikku polaam.","tamilScript":"நாளைக்கு சந்தைக்கு போலாம்.","english":"Let's go to the market tomorrow.","usage":"santhai + -kku = to the market."}},
+    {"id":"u7-kaaikari","tamilRoman":"Kaaikari","tamilScript":"காய்கறி","english":"Vegetables","pronunciation":"KAAI-ka-ri","variant":"my","example":{"tamilRoman":"Santhaila kaaikari pudhusaa irukkum.","tamilScript":"சந்தையில காய்கறி புதுசா இருக்கும்.","english":"Vegetables at the market are fresh.","usage":"\"Kaaikari\" covers all vegetables together."}},
+    {"id":"u7-pazham","tamilRoman":"Pazham","tamilScript":"பழம்","english":"Fruit","pronunciation":"PA-zham","variant":"my","notes":"ழ again: tongue curled back. Many Malaysians say 'palam' in fast speech.","example":{"tamilRoman":"Enakku pazham romba pidikkum.","tamilScript":"எனக்கு பழம் ரொம்ப பிடிக்கும்.","english":"I really like fruit.","usage":"Also the end of many fruit names: maambazham (mango), vaazhaippazham (banana)."}},
+    {"id":"u7-vaazhaippazham","tamilRoman":"Vaazhaippazham","tamilScript":"வாழைப்பழம்","english":"Banana","pronunciation":"VAA-zhaip-pa-zham","variant":"my","notes":"vaazhai (banana plant) + pazham (fruit). Two ழ sounds, a great practice word!","example":{"tamilRoman":"Oru seepu vaazhaippazham kudunga.","tamilScript":"ஒரு சீப்பு வாழைப்பழம் குடுங்க.","english":"One bunch of bananas, please.","usage":"Bananas are bought by the \"seepu\" (comb/bunch)."}},
+    {"id":"u7-thakkaali","tamilRoman":"Thakkaali","tamilScript":"தக்காளி","english":"Tomato","pronunciation":"THAK-kaa-li","variant":"my","example":{"tamilRoman":"Thakkaali evvalavu?","tamilScript":"தக்காளி எவ்வளவு?","english":"How much are the tomatoes?","usage":"Item + \"evvalavu?\" is all you need at a stall."}},
+    {"id":"u7-vengaayam","tamilRoman":"Vengaayam","tamilScript":"வெங்காயம்","english":"Onion","pronunciation":"VEN-gaa-yam","variant":"my","example":{"tamilRoman":"Arai kilo vengaayam kudunga.","tamilScript":"அரை கிலோ வெங்காயம் குடுங்க.","english":"Half a kilo of onions, please.","usage":"Small red onions are \"chinna vengaayam\", big ones \"periya vengaayam\"."}},
+    {"id":"u7-urulai","tamilRoman":"Urulaikizhangu","tamilScript":"உருளைக்கிழங்கு","english":"Potato","pronunciation":"u-RU-laik-ki-zhan-gu","variant":"my","notes":"Long word! Break it up: urulai (round) + kizhangu (root).","example":{"tamilRoman":"Urulaikizhangu kari romba rusi.","tamilScript":"உருளைக்கிழங்கு கறி ரொம்ப ருசி.","english":"Potato curry is very tasty.","usage":"A long word, so say it in two parts: urulai… kizhangu."}},
+    {"id":"u7-kilo","tamilRoman":"Oru kilo thakkaali kudunga","tamilScript":"ஒரு கிலோ தக்காளி குடுங்க","english":"One kilo of tomatoes, please","pronunciation":"O-ru KI-lo THAK-kaa-li ku-DUN-ga","variant":"my","example":{"tamilRoman":"Akka, oru kilo thakkaali kudunga. Evvalavu?","tamilScript":"அக்கா, ஒரு கிலோ தக்காளி குடுங்க. எவ்வளவு?","english":"Sister, one kilo of tomatoes please. How much?","usage":"Order pattern: amount + item + kudunga, then ask the price."}},
+    {"id":"u7-arai-kilo","tamilRoman":"Arai kilo podhum","tamilScript":"அரை கிலோ போதும்","english":"Half a kilo is enough","pronunciation":"A-rai KI-lo PO-dhum","variant":"my","example":{"tamilRoman":"Oru kilo venaam, arai kilo podhum.","tamilScript":"ஒரு கிலோ வேணாம், அரை கிலோ போதும்.","english":"Not a kilo, half a kilo is enough.","usage":"Use \"podhum\" (enough) to say how much you want."}},
+    {"id":"u7-periyadhu","tamilRoman":"Periyadhu","tamilScript":"பெரியது","english":"The big one","pronunciation":"PE-ri-ya-dhu","variant":"my","notes":"Often 'perusu' in casual speech.","example":{"tamilRoman":"Periyadhu evvalavu?","tamilScript":"பெரியது எவ்வளவு?","english":"How much is the big one?","usage":"\"Periya\" before a noun (periya pai = big bag); \"periyadhu\" alone = the big one."}},
+    {"id":"u7-chinnadhu","tamilRoman":"Chinnadhu","tamilScript":"சின்னது","english":"The small one","pronunciation":"CHIN-na-dhu","variant":"my","example":{"tamilRoman":"Chinnadhu podhum.","tamilScript":"சின்னது போதும்.","english":"The small one is enough.","usage":"\"Chinna\" before a noun (chinna pai = small bag); \"chinnadhu\" alone = the small one."}},
+    {"id":"u7-vera","tamilRoman":"Vera irukkaa?","tamilScript":"வேற இருக்கா?","english":"Do you have another one?","pronunciation":"VAY-ra i-RUK-kaa?","variant":"my","example":{"tamilRoman":"Idhu venaam. Vera irukkaa?","tamilScript":"இது வேணாம். வேற இருக்கா?","english":"Not this one. Do you have another?","usage":"\"Vera\" = other / different. Vera colour, vera size."}},
+    {"id":"u7-kaattunga","tamilRoman":"Adha kaattunga","tamilScript":"அத காட்டுங்க","english":"Show me that, please","pronunciation":"A-dha KAAT-tun-ga","variant":"my","notes":"adhu (that) becomes adha when it's the object.","example":{"tamilRoman":"Anne, adha kaattunga. Evvalavu?","tamilScript":"அண்ணே, அத காட்டுங்க. எவ்வளவு?","english":"Brother, show me that one. How much?","usage":"Point at something on the shelf and ask to see it."}},
+    {"id":"u7-pai","tamilRoman":"Pai irukkaa?","tamilScript":"பை இருக்கா?","english":"Do you have a bag?","pronunciation":"PAI i-RUK-kaa?","variant":"my","example":{"tamilRoman":"Akka, pai irukkaa? — Irukku.","tamilScript":"அக்கா, பை இருக்கா? — இருக்கு.","english":"Sister, do you have a bag? — Yes, I do.","usage":"Ask at the end of buying. \"Pai\" means any bag."}},
+    {"id":"u7-chillarai","tamilRoman":"Chillarai irukkaa?","tamilScript":"சில்லறை இருக்கா?","english":"Do you have change (small money)?","pronunciation":"CHIL-la-rai i-RUK-kaa?","variant":"my","example":{"tamilRoman":"Nooru velli dhaan irukku. Chillarai irukkaa?","tamilScript":"நூறு வெள்ளி தான் இருக்கு. சில்லறை இருக்கா?","english":"I only have a hundred ringgit note. Do you have change?","usage":"Ask before paying with a big note at a small stall."}},
+    {"id":"u7-vaanganum","tamilRoman":"Naan kaaikari vaanganum","tamilScript":"நான் காய்கறி வாங்கணும்","english":"I need to buy vegetables","pronunciation":"NAAN KAAI-ka-ri VAAN-ga-num","variant":"my","notes":"-anum = need to / must. Saappidanum = need to eat.","example":{"tamilRoman":"Innaikku naan kaaikari vaanganum.","tamilScript":"இன்னைக்கு நான் காய்கறி வாங்கணும்.","english":"Today I need to buy vegetables.","usage":"Verb + \"-anum\" = need to: saappidanum, poganum, vaanganum."}},
+    {"id":"u7-vaangaren","tamilRoman":"Naan pazham vaanguren","tamilScript":"நான் பழம் வாங்குறேன்","english":"I'm buying fruit","pronunciation":"NAAN PA-zham VAAN-gu-ren","variant":"my","notes":"VERB PATTERN, present tense: -ren ending = I (do/am doing).","example":{"tamilRoman":"Naan santhaila pazham vaanguren.","tamilScript":"நான் சந்தையில பழம் வாங்குறேன்.","english":"I'm buying fruit at the market.","usage":"Present tense. Swap the verb stem for others: saappidaren (I'm eating)."}},
+    {"id":"u7-vaangunen","tamilRoman":"Naan pazham vaangunen","tamilScript":"நான் பழம் வாங்குனேன்","english":"I bought fruit","pronunciation":"NAAN PA-zham VAAN-gu-nen","variant":"my","notes":"Past tense: -nen ending = I did. Formal: vaanginen.","example":{"tamilRoman":"Nethu naan thakkaali vaangunen.","tamilScript":"நேத்து நான் தக்காளி வாங்குனேன்.","english":"Yesterday I bought tomatoes.","usage":"Past tense goes naturally with \"nethu\" (yesterday)."}},
+    {"id":"u7-vaanguven","tamilRoman":"Naan naalaikku vaanguven","tamilScript":"நான் நாளைக்கு வாங்குவேன்","english":"I'll buy it tomorrow","pronunciation":"NAAN NAA-laik-ku VAAN-gu-ven","variant":"my","notes":"Future tense: -ven ending = I will. vaangu-REN / vaangu-NEN / vaangu-VEN.","example":{"tamilRoman":"Naalaikku naan meen vaanguven.","tamilScript":"நாளைக்கு நான் மீன் வாங்குவேன்.","english":"Tomorrow I'll buy fish.","usage":"Future tense goes naturally with \"naalaikku\" (tomorrow)."}},
+    {"id":"u7-pudhusaa","tamilRoman":"Pudhusaa irukkaa?","tamilScript":"புதுசா இருக்கா?","english":"Is it fresh?","pronunciation":"PU-dhu-saa i-RUK-kaa?","variant":"my","notes":"Pudhusu = new / fresh.","example":{"tamilRoman":"Anne, meen pudhusaa irukkaa?","tamilScript":"அண்ணே, மீன் புதுசா இருக்கா?","english":"Brother, is the fish fresh?","usage":"Always ask this at the fish stall!"}}
+  ],
+  "story": {
+    "title": "Sunday market",
+    "setting": "A Sunday morning market in Sentul. Lakshmi buys vegetables from Auntie Saroja.",
+    "lines": [
+      {
+        "speaker": "Lakshmi",
+        "tamilRoman": "Akka, thakkaali pudhusaa irukkaa?",
+        "tamilScript": "அக்கா, தக்காளி புதுசா இருக்கா?",
+        "english": "Sister, are the tomatoes fresh?"
+      },
+      {
+        "speaker": "Saroja",
+        "tamilRoman": "Aamaa, innaikku kaalaila vandhudhu.",
+        "tamilScript": "ஆமா, இன்னைக்கு காலையில வந்துது.",
+        "english": "Yes, they came in this morning."
+      },
+      {
+        "speaker": "Lakshmi",
+        "tamilRoman": "Oru kilo thakkaali, arai kilo vengaayam kudunga.",
+        "tamilScript": "ஒரு கிலோ தக்காளி, அரை கிலோ வெங்காயம் குடுங்க.",
+        "english": "One kilo of tomatoes and half a kilo of onions, please."
+      },
+      {
+        "speaker": "Saroja",
+        "tamilRoman": "Vaazhaippazham venumaa? Periyadhu irukku.",
+        "tamilScript": "வாழைப்பழம் வேணுமா? பெரியது இருக்கு.",
+        "english": "Do you want bananas? There are big ones."
+      },
+      {
+        "speaker": "Lakshmi",
+        "tamilRoman": "Nethu vaangunen. Naalaikku vaanguven. Mothham evvalavu?",
+        "tamilScript": "நேத்து வாங்குனேன். நாளைக்கு வாங்குவேன். மொத்தம் எவ்வளவு?",
+        "english": "I bought some yesterday. I'll buy more tomorrow. How much in total?"
+      },
+      {
+        "speaker": "Saroja",
+        "tamilRoman": "Ettu velli.",
+        "tamilScript": "எட்டு வெள்ளி.",
+        "english": "Eight ringgit."
+      },
+      {
+        "speaker": "Lakshmi",
+        "tamilRoman": "Inga paththu velli. Pai irukkaa?",
+        "tamilScript": "இங்க பத்து வெள்ளி. பை இருக்கா?",
+        "english": "Here's ten ringgit. Do you have a bag?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "u4",
+  "order": 4,
+  "title": "Food & eating out",
+  "titleTamil": "சாப்பாடு",
+  "stage": "A0",
+  "description": "Order at a mamak or banana-leaf restaurant, say how spicy, and ask for the total.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u4-saappaadu","tamilRoman":"Saappaadu","tamilScript":"சாப்பாடு","english":"Food / a meal","pronunciation":"SAAP-paa-du","variant":"my","notes":"Same root as 'saapten' (I ate) from Unit 1.","example":{"tamilRoman":"Saappaadu romba rusiyaa irukku!","tamilScript":"சாப்பாடு ரொம்ப ருசியா இருக்கு!","english":"The food is really tasty!","usage":"Complimenting the food is the best way to make a Malaysian Tamil host happy."}},
+    {"id":"u4-soru","tamilRoman":"Soru","tamilScript":"சோறு","english":"Rice (cooked)","pronunciation":"SO-ru","variant":"my","notes":"Everyday word in Malaysian homes. More formal: 'saadham'.","example":{"tamilRoman":"Innum konjam soru venumaa?","tamilScript":"இன்னும் கொஞ்சம் சோறு வேணுமா?","english":"Would you like a bit more rice?","usage":"What hosts ask again and again at a meal!"}},
+    {"id":"u4-thanni","tamilRoman":"Thanni","tamilScript":"தண்ணி","english":"Water","pronunciation":"THAN-ni","variant":"my","notes":"Spoken form of 'thanneer'. The 'nn' (ண) is made with the tongue curled back.","example":{"tamilRoman":"Oru thanni kudunga.","tamilScript":"ஒரு தண்ணி குடுங்க.","english":"A glass of water, please.","usage":"At a restaurant, \"oru thanni\" is enough to order water."}},
+    {"id":"u4-kaapi","tamilRoman":"Kaapi","tamilScript":"காபி","english":"Coffee","pronunciation":"KAA-pi","variant":"my","example":{"tamilRoman":"Kaapi soodaa irukku.","tamilScript":"காபி சூடா இருக்கு.","english":"The coffee is hot.","usage":"Kaapi in Malaysian Tamil homes usually means milky coffee."}},
+    {"id":"u4-paal","tamilRoman":"Paal","tamilScript":"பால்","english":"Milk","pronunciation":"PAAL","variant":"my","example":{"tamilRoman":"Kaapila paal konjam podunga.","tamilScript":"காபில பால் கொஞ்சம் போடுங்க.","english":"Put a little milk in the coffee, please.","usage":"Kaapi + -la (in) = in the coffee."}},
+    {"id":"u4-kozhambu","tamilRoman":"Kozhambu","tamilScript":"குழம்பு","english":"Curry gravy","pronunciation":"KO-zham-bu","variant":"my","notes":"Has the ழ 'zh' sound: tongue curled back, not touching the roof of the mouth.","example":{"tamilRoman":"Kozhambu kaaramaa irukku!","tamilScript":"குழம்பு காரமா இருக்கு!","english":"The curry is spicy!","usage":"Kozhambu is the gravy poured over rice: meen kozhambu, kozhi kozhambu."}},
+    {"id":"u4-kozhi","tamilRoman":"Kozhi","tamilScript":"கோழி","english":"Chicken","pronunciation":"KO-zhi","variant":"my","example":{"tamilRoman":"Oru kozhi saappaadu kudunga.","tamilScript":"ஒரு கோழி சாப்பாடு குடுங்க.","english":"One chicken rice meal, please.","usage":"Put the meat in front of \"saappaadu\" to order a meal with it."}},
+    {"id":"u4-meen","tamilRoman":"Meen","tamilScript":"மீன்","english":"Fish","pronunciation":"MEEN","variant":"my","example":{"tamilRoman":"Meen kozhambu irukkaa?","tamilScript":"மீன் குழம்பு இருக்கா?","english":"Is there fish curry?","usage":"Ask what's available with \"___ irukkaa?\" (you'll see more in Unit 5)."}},
+    {"id":"u4-muttai","tamilRoman":"Muttai","tamilScript":"முட்டை","english":"Egg","pronunciation":"MUT-tai","variant":"my","example":{"tamilRoman":"Rendu muttai kudunga.","tamilScript":"ரெண்டு முட்டை குடுங்க.","english":"Two eggs, please.","usage":"Muttai also appears in dishes like \"muttai thosai\" (egg thosai)."}},
+    {"id":"u4-pasikkudhu","tamilRoman":"Enakku pasikkudhu","tamilScript":"எனக்கு பசிக்குது","english":"I'm hungry","pronunciation":"E-nak-ku pa-SIK-ku-dhu","variant":"my","notes":"Literally 'to me, it hungers'. Same 'Enakku ...' pattern as Unit 2.","example":{"tamilRoman":"Amma, enakku pasikkudhu!","tamilScript":"அம்மா, எனக்கு பசிக்குது!","english":"Mum, I'm hungry!","usage":"Hunger \"happens to you\" in Tamil, so it starts with \"enakku\" (to me)."}},
+    {"id":"u4-saappidalaam","tamilRoman":"Saappidalaam","tamilScript":"சாப்பிடலாம்","english":"Let's eat","pronunciation":"saap-pi-DA-laam","variant":"my","notes":"-laam = 'let's'. Polaam = let's go.","example":{"tamilRoman":"Pasikkudhu. Saappidalaam!","tamilScript":"பசிக்குது. சாப்பிடலாம்!","english":"I'm hungry. Let's eat!","usage":"Suggest eating together. \"-laam\" turns any verb into \"let's\"."}},
+    {"id":"u4-thosai","tamilRoman":"Rendu thosai kudunga","tamilScript":"ரெண்டு தோசை குடுங்க","english":"Two thosai, please","pronunciation":"REN-du THO-sai ku-DUN-ga","variant":"my","notes":"Pattern: [number] [food] kudunga = please give me. Kudunga = give (polite).","example":{"tamilRoman":"Anne, rendu thosai, oru kaapi kudunga.","tamilScript":"அண்ணே, ரெண்டு தோசை, ஒரு காபி குடுங்க.","english":"Brother, two thosai and one coffee, please.","usage":"A full mamak order: list the items, then \"kudunga\" once at the end."}},
+    {"id":"u4-kaaram","tamilRoman":"Kaaram","tamilScript":"காரம்","english":"Spicy (heat)","pronunciation":"KAA-ram","variant":"my","example":{"tamilRoman":"Kaaram romba adhigam!","tamilScript":"காரம் ரொம்ப அதிகம்!","english":"It's way too spicy!","usage":"\"Kaaram\" is the chilli heat. Use \"soodaa\" for temperature."}},
+    {"id":"u4-kaaram-venaam","tamilRoman":"Kaaram venaam","tamilScript":"காரம் வேணாம்","english":"Not spicy, please","pronunciation":"KAA-ram vay-NAAM","variant":"my","example":{"tamilRoman":"Thambikku kaaram venaam.","tamilScript":"தம்பிக்கு காரம் வேணாம்.","english":"No spice for the little one, please.","usage":"Ordering for a child or for yourself: [person]-kku kaaram venaam."}},
+    {"id":"u4-sakkarai","tamilRoman":"Sakkarai konjam podunga","tamilScript":"சக்கரை கொஞ்சம் போடுங்க","english":"Just a little sugar, please","pronunciation":"SAK-ka-rai KON-jam PO-dun-ga","variant":"my","notes":"Podunga = put (polite). Useful for your teh or kaapi.","example":{"tamilRoman":"Oru kaapi, sakkarai konjam podunga.","tamilScript":"ஒரு காபி, சக்கரை கொஞ்சம் போடுங்க.","english":"One coffee, with just a little sugar.","usage":"Malaysian drinks are sweet! Add this to your order to cut the sugar."}},
+    {"id":"u4-soodaa","tamilRoman":"Oru kaapi soodaa","tamilScript":"ஒரு காபி சூடா","english":"One hot coffee","pronunciation":"O-ru KAA-pi SOO-daa","variant":"my","notes":"Soodaa = hot (temperature). Not the same as kaaram (spicy).","example":{"tamilRoman":"Rendu kaapi soodaa kudunga.","tamilScript":"ரெண்டு காபி சூடா குடுங்க.","english":"Two hot coffees, please.","usage":"\"Soodaa\" = hot (temperature). Cold / iced is \"kulirchiyaa\"."}},
+    {"id":"u4-rusiyaa","tamilRoman":"Rusiyaa irukku","tamilScript":"ருசியா இருக்கு","english":"It's tasty","pronunciation":"RU-si-yaa i-RUK-ku","variant":"my","notes":"Irukku = it is. Swap the first word: 'Kaaramaa irukku' = it's spicy.","example":{"tamilRoman":"Amma, kozhambu rusiyaa irukku!","tamilScript":"அம்மா, குழம்பு ருசியா இருக்கு!","english":"Mum, the curry is tasty!","usage":"Say it to whoever cooked. \"[thing] rusiyaa irukku\" = [thing] is tasty."}},
+    {"id":"u4-innum-konjam","tamilRoman":"Innum konjam","tamilScript":"இன்னும் கொஞ்சம்","english":"A little more","pronunciation":"IN-num KON-jam","variant":"my","example":{"tamilRoman":"Innum konjam kozhambu podunga.","tamilScript":"இன்னும் கொஞ்சம் குழம்பு போடுங்க.","english":"Pour a bit more curry, please.","usage":"Ask for more of anything at a banana-leaf meal."}},
+    {"id":"u4-podhum","tamilRoman":"Podhum","tamilScript":"போதும்","english":"That's enough","pronunciation":"PO-dhum","variant":"my","notes":"Say it when your host keeps refilling your banana leaf!","example":{"tamilRoman":"Podhum, podhum! Nandri.","tamilScript":"போதும், போதும்! நன்றி.","english":"Enough, enough! Thank you.","usage":"Say it twice, with a hand over your leaf. Hosts will keep serving otherwise!"}},
+    {"id":"u4-mothham","tamilRoman":"Mothham evvalavu?","tamilScript":"மொத்தம் எவ்வளவு?","english":"How much is it in total?","pronunciation":"MOTH-tham EV-va-la-vu?","variant":"my","alsoHeard":"bill evvalavu?","example":{"tamilRoman":"Anne, mothham evvalavu?","tamilScript":"அண்ணே, மொத்தம் எவ்வளவு?","english":"Brother, how much altogether?","usage":"Ask at the end of a meal or shopping trip to get the total."}}
+  ],
+  "story": {
+    "title": "Banana leaf lunch",
+    "setting": "A banana-leaf restaurant in Brickfields. Siva orders for himself and his friend.",
+    "lines": [
+      {
+        "speaker": "Waiter",
+        "tamilRoman": "Vaanga anne! Enna venum?",
+        "tamilScript": "வாங்க அண்ணே! என்ன வேணும்?",
+        "english": "Welcome, brother! What would you like?"
+      },
+      {
+        "speaker": "Siva",
+        "tamilRoman": "Rendu saappaadu kudunga. Oru meen, oru kozhi.",
+        "tamilScript": "ரெண்டு சாப்பாடு குடுங்க. ஒரு மீன், ஒரு கோழி.",
+        "english": "Two rice meals, please. One fish, one chicken."
+      },
+      {
+        "speaker": "Waiter",
+        "tamilRoman": "Kudikka enna?",
+        "tamilScript": "குடிக்க என்ன?",
+        "english": "And to drink?"
+      },
+      {
+        "speaker": "Siva",
+        "tamilRoman": "Oru kaapi soodaa, sakkarai konjam podunga. Oru thanni.",
+        "tamilScript": "ஒரு காபி சூடா, சக்கரை கொஞ்சம் போடுங்க. ஒரு தண்ணி.",
+        "english": "One hot coffee with a little sugar. And one water."
+      },
+      {
+        "speaker": "Siva",
+        "tamilRoman": "Aiyo, kozhambu rusiyaa irukku! Innum konjam soru kudunga.",
+        "tamilScript": "ஐயோ, குழம்பு ருசியா இருக்கு! இன்னும் கொஞ்சம் சோறு குடுங்க.",
+        "english": "Wow, the curry is tasty! A little more rice, please."
+      },
+      {
+        "speaker": "Waiter",
+        "tamilRoman": "Innum venumaa?",
+        "tamilScript": "இன்னும் வேணுமா?",
+        "english": "Want more?"
+      },
+      {
+        "speaker": "Siva",
+        "tamilRoman": "Podhum, nandri. Mothham evvalavu?",
+        "tamilScript": "போதும், நன்றி. மொத்தம் எவ்வளவு?",
+        "english": "That's enough, thanks. How much in total?"
+      }
+    ]
+  }
+}

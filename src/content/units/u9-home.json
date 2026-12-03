@@ -1,0 +1,73 @@
+{
+  "id": "u9",
+  "order": 9,
+  "title": "At home",
+  "titleTamil": "வீடு",
+  "stage": "A1",
+  "description": "Rooms and furniture, welcoming guests, and polite requests around the house.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u9-veedu","tamilRoman":"Veedu","tamilScript":"வீடு","english":"House / home","pronunciation":"VEE-du","variant":"my","example":{"tamilRoman":"Unga veedu romba azhagaa irukku.","tamilScript":"உங்க வீடு ரொம்ப அழகா இருக்கு.","english":"Your house is very beautiful.","usage":"A lovely compliment when visiting. \"Azhagaa\" = beautiful."}},
+    {"id":"u9-arai","tamilRoman":"Arai","tamilScript":"அறை","english":"Room","pronunciation":"A-rai","variant":"my","notes":"Same sound as arai (half). Context tells you which.","example":{"tamilRoman":"En arai mela irukku.","tamilScript":"என் அறை மேல இருக்கு.","english":"My room is upstairs.","usage":"\"Mela\" = up / upstairs. \"Keezha\" = down / downstairs."}},
+    {"id":"u9-samaiyal-arai","tamilRoman":"Samaiyal arai","tamilScript":"சமையல் அறை","english":"Kitchen","pronunciation":"sa-MAI-yal A-rai","variant":"my","notes":"samaiyal = cooking. Cooking room!","example":{"tamilRoman":"Amma samaiyal araila irukkaanga.","tamilScript":"அம்மா சமையல் அறையில இருக்காங்க.","english":"Mum is in the kitchen.","usage":"Room + \"-la\" = in the room."}},
+    {"id":"u9-kadhavu","tamilRoman":"Kadhavu","tamilScript":"கதவு","english":"Door","pronunciation":"KA-dha-vu","variant":"my","example":{"tamilRoman":"Kadhavu thirandhu irukku.","tamilScript":"கதவு திறந்து இருக்கு.","english":"The door is open.","usage":"\"Thirandhu irukku\" = is open; \"moodi irukku\" = is closed."}},
+    {"id":"u9-jannal","tamilRoman":"Jannal","tamilScript":"ஜன்னல்","english":"Window","pronunciation":"JAN-nal","variant":"my","example":{"tamilRoman":"Jannal pakkathula ukkaarunga.","tamilScript":"ஜன்னல் பக்கத்துல உக்காருங்க.","english":"Sit next to the window.","usage":"Combine with \"pakkathula\" (next to) from Unit 8."}},
+    {"id":"u9-naarkaali","tamilRoman":"Naarkaali","tamilScript":"நாற்காலி","english":"Chair","pronunciation":"NAAR-kaa-li","variant":"my","notes":"naal (four) + kaal (legs). A four-legged thing.","example":{"tamilRoman":"Inga oru naarkaali irukku, ukkaarunga.","tamilScript":"இங்க ஒரு நாற்காலி இருக்கு, உக்காருங்க.","english":"There's a chair here, please sit.","usage":"Offer a guest a seat."}},
+    {"id":"u9-mesai","tamilRoman":"Mesai","tamilScript":"மேசை","english":"Table","pronunciation":"MAY-sai","variant":"my","example":{"tamilRoman":"Saappaadu mesai mela irukku.","tamilScript":"சாப்பாடு மேசை மேல இருக்கு.","english":"The food is on the table.","usage":"[thing] mela = on top of [thing]."}},
+    {"id":"u9-kattil","tamilRoman":"Kattil","tamilScript":"கட்டில்","english":"Bed","pronunciation":"KAT-til","variant":"my","example":{"tamilRoman":"Paatti kattil mela thoonguraanga.","tamilScript":"பாட்டி கட்டில் மேல தூங்குறாங்க.","english":"Grandma is sleeping on the bed.","usage":"Notice \"-aanga\" for Grandma: respectful even when she's asleep!"}},
+    {"id":"u9-saavi","tamilRoman":"Saavi","tamilScript":"சாவி","english":"Key","pronunciation":"SAA-vi","variant":"my","example":{"tamilRoman":"En saavi enga?","tamilScript":"என் சாவி எங்க?","english":"Where's my key?","usage":"The sentence you'll say every morning!"}},
+    {"id":"u9-ulla-vaanga","tamilRoman":"Vaanga, ulla vaanga","tamilScript":"வாங்க, உள்ள வாங்க","english":"Welcome, come in","pronunciation":"VAAN-ga, UL-la VAAN-ga","variant":"my","notes":"The standard welcome at the door. ulla = inside.","example":{"tamilRoman":"Vaanga, ulla vaanga! Ukkaarunga.","tamilScript":"வாங்க, உள்ள வாங்க! உக்காருங்க.","english":"Welcome, come in! Have a seat.","usage":"What every host says at the door. Guests reply \"nandri\"."}},
+    {"id":"u9-ukkaarunga","tamilRoman":"Ukkaarunga","tamilScript":"உக்காருங்க","english":"Please sit down","pronunciation":"UK-kaa-run-ga","variant":"my","example":{"tamilRoman":"Inga ukkaarunga, kaapi kondu varen.","tamilScript":"இங்க உக்காருங்க, காபி கொண்டு வரேன்.","english":"Sit here, I'll bring coffee.","usage":"Polite request. Casual form (to kids): \"ukkaaru\"."}},
+    {"id":"u9-kudikkireengalaa","tamilRoman":"Thanni kudikkireengalaa?","tamilScript":"தண்ணி குடிக்கிறீங்களா?","english":"Would you like some water?","pronunciation":"THAN-ni ku-DIK-ki-reen-ga-laa?","variant":"my","notes":"Hosts always offer a drink. kudi = drink.","example":{"tamilRoman":"Kaapi kudikkireengalaa, illa thanni?","tamilScript":"காபி குடிக்கிறீங்களா, இல்ல தண்ணி?","english":"Would you like coffee, or water?","usage":"\"Illa\" in the middle of a question means \"or\"."}},
+    {"id":"u9-kadhava-moodunga","tamilRoman":"Kadhava moodunga","tamilScript":"கதவ மூடுங்க","english":"Please close the door","pronunciation":"KA-dha-va MOO-dun-ga","variant":"my","notes":"kadhavu → kadhava as the object (like adhu → adha).","example":{"tamilRoman":"Mazhai varum, kadhava moodunga.","tamilScript":"மழை வரும், கதவ மூடுங்க.","english":"It's going to rain, close the door.","usage":"Give the reason first, then the request. Very natural in Tamil."}},
+    {"id":"u9-thirunga","tamilRoman":"Jannala thirunga","tamilScript":"ஜன்னல திறங்க","english":"Please open the window","pronunciation":"JAN-na-la THI-run-ga","variant":"my","example":{"tamilRoman":"Romba soodaa irukku, jannala thirunga.","tamilScript":"ரொம்ப சூடா இருக்கு, ஜன்னல திறங்க.","english":"It's very hot, please open the window.","usage":"Object + \"-a\" (jannala, kadhava) + verb."}},
+    {"id":"u9-vilakku","tamilRoman":"Vilakka podunga","tamilScript":"விளக்க போடுங்க","english":"Please switch on the light","pronunciation":"VI-lak-ka PO-dun-ga","variant":"my","alsoHeard":"light-a podunga","notes":"Same 'podunga' (put) as with sugar.","example":{"tamilRoman":"Iruttaa irukku, vilakka podunga.","tamilScript":"இருட்டா இருக்கு, விளக்க போடுங்க.","english":"It's dark, switch on the light.","usage":"\"Podunga\" switches things on; \"anaiyunga\" switches them off."}},
+    {"id":"u9-kaathaadi","tamilRoman":"Kaathaadi","tamilScript":"காத்தாடி","english":"Fan","pronunciation":"KAATH-thaa-di","variant":"my","alsoHeard":"fan","example":{"tamilRoman":"Thambi, kaathaadiya podu.","tamilScript":"தம்பி, காத்தாடிய போடு.","english":"Little brother, switch on the fan.","usage":"\"Podu\" (no -nga) is the casual command for someone younger."}},
+    {"id":"u9-kulikka","tamilRoman":"Naan kulikka poren","tamilScript":"நான் குளிக்கப் போறேன்","english":"I'm going to shower / bathe","pronunciation":"NAAN ku-LIK-ka PO-ren","variant":"my","notes":"[verb]-a poren = I'm going to [do].","example":{"tamilRoman":"Konjam irunga, naan kulikka poren.","tamilScript":"கொஞ்சம் இருங்க, நான் குளிக்கப் போறேன்.","english":"Wait a bit, I'm going to shower.","usage":"Verb + \"-a poren\" = I'm about to [do]."}},
+    {"id":"u9-thoonga","tamilRoman":"Naan thoonga poren","tamilScript":"நான் தூங்கப் போறேன்","english":"I'm going to sleep","pronunciation":"NAAN THOON-ga PO-ren","variant":"my","example":{"tamilRoman":"Mani aachu, naan thoonga poren.","tamilScript":"மணி ஆச்சு, நான் தூங்கப் போறேன்.","english":"It's late, I'm going to sleep.","usage":"Say goodnight this way. Reply: \"Seri, nallaa thoongunga\" (sleep well)."}},
+    {"id":"u9-suththam","tamilRoman":"Veedu suththam pannanum","tamilScript":"வீடு சுத்தம் பண்ணணும்","english":"I need to clean the house","pronunciation":"VEE-du SUTH-tham PAN-na-num","variant":"my","notes":"pannu = do / make. Very common helper verb.","example":{"tamilRoman":"Naalaikku Deepavali, veedu suththam pannanum.","tamilScript":"நாளைக்கு தீபாவளி, வீடு சுத்தம் பண்ணணும்.","english":"Tomorrow is Deepavali, we need to clean the house.","usage":"\"[noun] pannanum\" = need to do [noun]. Very flexible."}},
+    {"id":"u9-thayaar","tamilRoman":"Saappaadu thayaar","tamilScript":"சாப்பாடு தயார்","english":"Food is ready","pronunciation":"SAAP-paa-du tha-YAAR","variant":"my","alsoHeard":"ready","example":{"tamilRoman":"Vaanga, saappaadu thayaar!","tamilScript":"வாங்க, சாப்பாடு தயார்!","english":"Come, food is ready!","usage":"\"Thayaar\" = ready. Naan thayaar = I'm ready."}}
+  ],
+  "story": {
+    "title": "Deepavali open house",
+    "setting": "Deepavali morning. Meena's family welcomes their neighbour Mrs. Tan, who speaks a bit of Tamil.",
+    "lines": [
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Vaanga, ulla vaanga! Ukkaarunga.",
+        "tamilScript": "வாங்க, உள்ள வாங்க! உக்காருங்க.",
+        "english": "Welcome, come in! Please sit."
+      },
+      {
+        "speaker": "Mrs. Tan",
+        "tamilRoman": "Nandri! Veedu romba azhagaa irukku.",
+        "tamilScript": "நன்றி! வீடு ரொம்ப அழகா இருக்கு.",
+        "english": "Thank you! The house is very beautiful."
+      },
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Thanni kudikkireengalaa? Kaapi?",
+        "tamilScript": "தண்ணி குடிக்கிறீங்களா? காபி?",
+        "english": "Would you like water? Coffee?"
+      },
+      {
+        "speaker": "Mrs. Tan",
+        "tamilRoman": "Thanni podhum. Romba soodaa irukku!",
+        "tamilScript": "தண்ணி போதும். ரொம்ப சூடா இருக்கு!",
+        "english": "Water is fine. It's so hot!"
+      },
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Thambi, kaathaadi podu! Kadhava moodu.",
+        "tamilScript": "தம்பி, காத்தாடி போடு! கதவ மூடு.",
+        "english": "Little brother, switch on the fan! Close the door."
+      },
+      {
+        "speaker": "Amma",
+        "tamilRoman": "Saappaadu thayaar! Saappidalaam.",
+        "tamilScript": "சாப்பாடு தயார்! சாப்பிடலாம்.",
+        "english": "Food is ready! Let's eat."
+      }
+    ]
+  }
+}

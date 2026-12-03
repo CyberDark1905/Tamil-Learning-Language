@@ -1,0 +1,18 @@
+{
+  "id": "s2",
+  "order": 2,
+  "title": "Vowels 2: e, ay, ai, o, oh, au",
+  "titleTamil": "உயிர்",
+  "stage": "Script",
+  "description": "The rest of the vowels, plus the special sign ஃ.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s2-e","kind":"letter","tamilRoman":"e","tamilScript":"எ","english":"Short 'e', as in 'pen'","pronunciation":"e (short)","variant":"my","example":{"tamilRoman":"Enna","tamilScript":"என்ன","english":"What","usage":"Find எ in என்ன (Enna). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s2-ay","kind":"letter","tamilRoman":"ay","tamilScript":"ஏ","english":"Long 'ay', as in 'say'","pronunciation":"ay (long)","variant":"my","example":{"tamilRoman":"Ean","tamilScript":"ஏன்","english":"Why","usage":"Find ஏ in ஏன் (Ean). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s2-ai","kind":"letter","tamilRoman":"ai","tamilScript":"ஐ","english":"'ai', as in 'aisle'","pronunciation":"ai","variant":"my","example":{"tamilRoman":"Aiyo","tamilScript":"ஐயோ","english":"Oh no!","usage":"Find ஐ in ஐயோ (Aiyo). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s2-o","kind":"letter","tamilRoman":"o","tamilScript":"ஒ","english":"Short 'o', as in 'often'","pronunciation":"o (short)","variant":"my","example":{"tamilRoman":"Oru","tamilScript":"ஒரு","english":"One / a","usage":"Find ஒ in ஒரு (Oru). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s2-oh","kind":"letter","tamilRoman":"oh","tamilScript":"ஓ","english":"Long 'o', as in 'go'","pronunciation":"oh (long)","variant":"my","example":{"tamilRoman":"Odunga","tamilScript":"ஓடுங்க","english":"Run! (polite)","usage":"Find ஓ in ஓடுங்க (Odunga). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s2-au","kind":"letter","tamilRoman":"au","tamilScript":"ஔ","english":"'au', as in 'cow' (rare)","pronunciation":"au","variant":"my","example":{"tamilRoman":"Auvaiyaar","tamilScript":"ஔவையார்","english":"Auvaiyar, a famous Tamil poet","usage":"Find ஔ in ஔவையார் (Auvaiyaar). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s2-akh","kind":"letter","tamilRoman":"akh (ஃ)","tamilScript":"ஃ","english":"Special sign called 'aaytham': a soft 'h/kh' (rare)","pronunciation":"akh","variant":"my","example":{"tamilRoman":"Ehku","tamilScript":"எஃகு","english":"Steel","usage":"Find ஃ in எஃகு (Ehku). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

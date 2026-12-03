@@ -1,0 +1,73 @@
+{
+  "id": "u8",
+  "order": 8,
+  "title": "Directions & getting around",
+  "titleTamil": "வழி",
+  "stage": "A1",
+  "description": "Go, come, left, right, straight, and the verb pattern for going and coming.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u8-poren","tamilRoman":"Poren","tamilScript":"போறேன்","english":"I'm going","pronunciation":"PO-ren","variant":"my","notes":"Present: -ren. Same ending as vaanguren.","example":{"tamilRoman":"Naan ippo kadaikku poren.","tamilScript":"நான் இப்போ கடைக்கு போறேன்.","english":"I'm going to the shop now.","usage":"Place + \"-kku\" + poren = I'm going to [place]."}},
+    {"id":"u8-ponen","tamilRoman":"Ponen","tamilScript":"போனேன்","english":"I went","pronunciation":"PO-nen","variant":"my","notes":"Past: -nen.","example":{"tamilRoman":"Nethu naan kovilukku ponen.","tamilScript":"நேத்து நான் கோவிலுக்கு போனேன்.","english":"Yesterday I went to the temple.","usage":"Past tense: tell people where you went."}},
+    {"id":"u8-poven","tamilRoman":"Poven","tamilScript":"போவேன்","english":"I will go","pronunciation":"PO-ven","variant":"my","notes":"Future: -ven. po-REN / po-NEN / po-VEN.","example":{"tamilRoman":"Naalaikku naan Ipoh-kku poven.","tamilScript":"நாளைக்கு நான் ஈப்போக்கு போவேன்.","english":"Tomorrow I'll go to Ipoh.","usage":"Future tense for plans."}},
+    {"id":"u8-varen","tamilRoman":"Varen","tamilScript":"வரேன்","english":"I'm coming","pronunciation":"va-REN","variant":"my","notes":"You know it from 'Poyittu varen' (I'll go and come back).","example":{"tamilRoman":"Konjam irunga, naan varen!","tamilScript":"கொஞ்சம் இருங்க, நான் வரேன்!","english":"Wait a moment, I'm coming!","usage":"Shout this when someone calls you or knocks at the door."}},
+    {"id":"u8-vandhen","tamilRoman":"Vandhen","tamilScript":"வந்தேன்","english":"I came","pronunciation":"VAN-dhen","variant":"my","notes":"Irregular past: va- becomes vandh-.","example":{"tamilRoman":"Naan nethu raathiri vandhen.","tamilScript":"நான் நேத்து ராத்திரி வந்தேன்.","english":"I came last night.","usage":"Past of \"varen\". Note the irregular change va → vandh."}},
+    {"id":"u8-vandhutten","tamilRoman":"Vandhutten","tamilScript":"வந்துட்டேன்","english":"I've arrived","pronunciation":"VAN-dhut-ten","variant":"my","notes":"The message everyone sends their amma!","example":{"tamilRoman":"Amma, naan veettukku vandhutten!","tamilScript":"அம்மா, நான் வீட்டுக்கு வந்துட்டேன்!","english":"Mum, I've reached home!","usage":"The \"-tten\" ending means it's done and complete: I have (already) arrived."}},
+    {"id":"u8-enga-poreenga","tamilRoman":"Enga poreenga?","tamilScript":"எங்க போறீங்க?","english":"Where are you going? (polite)","pronunciation":"EN-ga PO-reen-ga?","variant":"my","notes":"-reenga = you (polite) are doing.","example":{"tamilRoman":"Akka, enga poreenga? — Santhaikku poren.","tamilScript":"அக்கா, எங்க போறீங்க? — சந்தைக்கு போறேன்.","english":"Sister, where are you going? — To the market.","usage":"A friendly greeting when you see someone on the road, not nosiness!"}},
+    {"id":"u8-veettukku","tamilRoman":"Naan veettukku poren","tamilScript":"நான் வீட்டுக்கு போறேன்","english":"I'm going home","pronunciation":"NAAN VEET-tuk-ku PO-ren","variant":"my","notes":"-ukku / -kku = to. veedu (house) → veettukku (to the house).","example":{"tamilRoman":"Mani aachu, naan veettukku poren.","tamilScript":"மணி ஆச்சு, நான் வீட்டுக்கு போறேன்.","english":"It's getting late, I'm going home.","usage":"\"Mani aachu\" (time has come) is a common way to excuse yourself."}},
+    {"id":"u8-kovil","tamilRoman":"Kovil","tamilScript":"கோவில்","english":"Temple","pronunciation":"KO-vil","variant":"my","example":{"tamilRoman":"Kovil pakkathula oru kadai irukku.","tamilScript":"கோவில் பக்கத்துல ஒரு கடை இருக்கு.","english":"There's a shop next to the temple.","usage":"Temples are common landmarks for giving directions."}},
+    {"id":"u8-eppadi-poradhu","tamilRoman":"Kovilukku eppadi poradhu?","tamilScript":"கோவிலுக்கு எப்படி போறது?","english":"How do I get to the temple?","pronunciation":"KO-vi-luk-ku EP-pa-di PO-ra-dhu?","variant":"my","notes":"Pattern: [place]-kku eppadi poradhu? Works for anywhere.","example":{"tamilRoman":"Mannichidunga, santhaikku eppadi poradhu?","tamilScript":"மன்னிச்சிடுங்க, சந்தைக்கு எப்படி போறது?","english":"Excuse me, how do I get to the market?","usage":"Start with \"mannichidunga\", then place + -kku eppadi poradhu?"}},
+    {"id":"u8-neraa","tamilRoman":"Neraa ponga","tamilScript":"நேரா போங்க","english":"Go straight","pronunciation":"NAY-raa PON-ga","variant":"my","example":{"tamilRoman":"Neraa ponga, kovil anga irukku.","tamilScript":"நேரா போங்க, கோவில் அங்க இருக்கு.","english":"Go straight, the temple is there.","usage":"The first word of most directions."}},
+    {"id":"u8-valadhu","tamilRoman":"Valadhu pakkam thirumbunga","tamilScript":"வலது பக்கம் திரும்புங்க","english":"Turn right","pronunciation":"VA-la-dhu PAK-kam thi-RUM-bun-ga","variant":"my","notes":"pakkam = side. thirumbunga = turn (polite).","example":{"tamilRoman":"Kadai pakkathula valadhu pakkam thirumbunga.","tamilScript":"கடை பக்கத்துல வலது பக்கம் திரும்புங்க.","english":"Turn right next to the shop.","usage":"Landmark + pakkathula, then the turn."}},
+    {"id":"u8-idadhu","tamilRoman":"Idadhu pakkam","tamilScript":"இடது பக்கம்","english":"Left side","pronunciation":"I-da-dhu PAK-kam","variant":"my","example":{"tamilRoman":"Kovil idadhu pakkam irukku.","tamilScript":"கோவில் இடது பக்கம் இருக்கு.","english":"The temple is on the left.","usage":"Use with \"irukku\" to say where something is."}},
+    {"id":"u8-pakkathula","tamilRoman":"Pakkathula","tamilScript":"பக்கத்துல","english":"Nearby / Next to","pronunciation":"PAK-kath-thu-la","variant":"my","notes":"Kadai pakkathula = next to the shop.","example":{"tamilRoman":"En veedu kovil pakkathula.","tamilScript":"என் வீடு கோவில் பக்கத்துல.","english":"My house is next to the temple.","usage":"Comes after the landmark: [place] pakkathula = next to [place]."}},
+    {"id":"u8-dhooramaa","tamilRoman":"Romba dhooramaa?","tamilScript":"ரொம்ப தூரமா?","english":"Is it very far?","pronunciation":"ROM-ba DHOO-ra-maa?","variant":"my","example":{"tamilRoman":"Santhai romba dhooramaa? — Illa, pakkathula dhaan.","tamilScript":"சந்தை ரொம்ப தூரமா? — இல்ல, பக்கத்துல தான்.","english":"Is the market far? — No, it's just nearby.","usage":"Ask before deciding to walk or drive."}},
+    {"id":"u8-vandi","tamilRoman":"Vandi","tamilScript":"வண்டி","english":"Vehicle / car","pronunciation":"VAN-di","variant":"my","alsoHeard":"kereta / car","notes":"Covers cars, motorbikes and carts. Any vehicle.","example":{"tamilRoman":"En vandi anga irukku.","tamilScript":"என் வண்டி அங்க இருக்கு.","english":"My car is over there.","usage":"\"Vandi\" covers any vehicle: car, motorbike, lorry."}},
+    {"id":"u8-rayil","tamilRoman":"Rayil","tamilScript":"ரயில்","english":"Train","pronunciation":"RA-yil","variant":"my","alsoHeard":"LRT / MRT","example":{"tamilRoman":"Naan rayilla velaikku poren.","tamilScript":"நான் ரயில்ல வேலைக்கு போறேன்.","english":"I go to work by train.","usage":"Vehicle + \"-la\" = by: rayilla, vandila."}},
+    {"id":"u8-nillunga","tamilRoman":"Inga nillunga","tamilScript":"இங்க நில்லுங்க","english":"Stop here, please","pronunciation":"IN-ga NIL-lun-ga","variant":"my","notes":"Handy in a taxi.","example":{"tamilRoman":"Anne, inga nillunga. Nandri!","tamilScript":"அண்ணே, இங்க நில்லுங்க. நன்றி!","english":"Brother, stop here please. Thanks!","usage":"Tell a taxi or e-hailing driver where to stop."}},
+    {"id":"u8-konjam-irunga","tamilRoman":"Konjam irunga","tamilScript":"கொஞ்சம் இருங்க","english":"Wait a moment","pronunciation":"KON-jam I-run-ga","variant":"my","example":{"tamilRoman":"Konjam irunga, amma varaanga.","tamilScript":"கொஞ்சம் இருங்க, அம்மா வராங்க.","english":"Wait a moment, Mum is coming.","usage":"Ask someone to hold on, in person or on the phone."}},
+    {"id":"u8-polaam","tamilRoman":"Polaam","tamilScript":"போலாம்","english":"Let's go","pronunciation":"PO-laam","variant":"my","notes":"-laam = let's, like saappidalaam.","example":{"tamilRoman":"Mani aachu, polaam!","tamilScript":"மணி ஆச்சு, போலாம்!","english":"It's time, let's go!","usage":"Get the group moving. Very common!"}}
+  ],
+  "story": {
+    "title": "Finding the temple",
+    "setting": "Thaipusam week. Ravi is lost near Batu Caves and asks a man on the road.",
+    "lines": [
+      {
+        "speaker": "Ravi",
+        "tamilRoman": "Mannichidunga anne. Kovilukku eppadi poradhu?",
+        "tamilScript": "மன்னிச்சிடுங்க அண்ணே. கோவிலுக்கு எப்படி போறது?",
+        "english": "Excuse me, brother. How do I get to the temple?"
+      },
+      {
+        "speaker": "Man",
+        "tamilRoman": "Neraa ponga, apparam valadhu pakkam thirumbunga.",
+        "tamilScript": "நேரா போங்க, அப்புறம் வலது பக்கம் திரும்புங்க.",
+        "english": "Go straight, then turn right."
+      },
+      {
+        "speaker": "Ravi",
+        "tamilRoman": "Romba dhooramaa?",
+        "tamilScript": "ரொம்ப தூரமா?",
+        "english": "Is it very far?"
+      },
+      {
+        "speaker": "Man",
+        "tamilRoman": "Illa, pakkathula dhaan. Rayil nilaiyam pakkathula.",
+        "tamilScript": "இல்ல, பக்கத்துல தான். ரயில் நிலையம் பக்கத்துல.",
+        "english": "No, it's close. Next to the train station (rayil nilaiyam)."
+      },
+      {
+        "speaker": "Ravi",
+        "tamilRoman": "Nandri anne!",
+        "tamilScript": "நன்றி அண்ணே!",
+        "english": "Thank you, brother!"
+      },
+      {
+        "speaker": "Ravi",
+        "tamilRoman": "(on the phone) Amma, naan vandhutten!",
+        "tamilScript": "அம்மா, நான் வந்துட்டேன்!",
+        "english": "(on the phone) Amma, I've arrived!"
+      }
+    ]
+  }
+}

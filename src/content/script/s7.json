@@ -1,0 +1,16 @@
+{
+  "id": "s7",
+  "order": 7,
+  "title": "Borrowed letters: ja, sha, sa, ha, sri",
+  "titleTamil": "கிரந்தம்",
+  "stage": "Script",
+  "description": "Extra letters used mainly for borrowed words and names.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s7-ja","kind":"letter","tamilRoman":"ja","tamilScript":"ஜ","english":"'j'","pronunciation":"ja","variant":"my","example":{"tamilRoman":"Jannal","tamilScript":"ஜன்னல்","english":"Window","usage":"Find ஜ in ஜன்னல் (Jannal). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s7-sha","kind":"letter","tamilRoman":"sha","tamilScript":"ஷ","english":"'sh'","pronunciation":"sha","variant":"my","example":{"tamilRoman":"Vishayam","tamilScript":"விஷயம்","english":"Matter / thing","usage":"Find ஷ in விஷயம் (Vishayam). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s7-ssa","kind":"letter","tamilRoman":"sa (ஸ)","tamilScript":"ஸ","english":"Hissing 's' (in borrowed words)","pronunciation":"sa","variant":"my","example":{"tamilRoman":"Ais","tamilScript":"ஐஸ்","english":"Ice","usage":"Find ஸ in ஐஸ் (Ais). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s7-ha","kind":"letter","tamilRoman":"ha","tamilScript":"ஹ","english":"'h'","pronunciation":"ha","variant":"my","example":{"tamilRoman":"Hello","tamilScript":"ஹலோ","english":"Hello (on the phone)","usage":"Find ஹ in ஹலோ (Hello). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s7-sri","kind":"letter","tamilRoman":"sri","tamilScript":"ஸ்ரீ","english":"'sri', an honour word before names of gods and people","pronunciation":"sri","variant":"my","example":{"tamilRoman":"Sri Maha Mariamman","tamilScript":"ஸ்ரீ மகா மாரியம்மன்","english":"Sri Maha Mariamman (temple name)","usage":"Find ஸ்ரீ in ஸ்ரீ மகா மாரியம்மன் (Sri Maha Mariamman). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

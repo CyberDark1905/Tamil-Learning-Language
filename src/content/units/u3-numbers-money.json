@@ -1,0 +1,69 @@
+{
+  "id": "u3",
+  "order": 3,
+  "title": "Numbers & money",
+  "titleTamil": "எண்களும் காசும்",
+  "stage": "A0",
+  "description": "Count to 1000, talk about ringgit, and ask 'how much?' at the shop.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u3-onnu","tamilRoman":"Onnu","tamilScript":"ஒன்னு","english":"One (1)","pronunciation":"ON-nu","variant":"my","notes":"Before a noun it becomes 'oru': oru akka = one elder sister.","example":{"tamilRoman":"Onnu kudunga.","tamilScript":"ஒன்னு குடுங்க.","english":"Give me one, please.","usage":"\"Onnu\" stands alone; before a noun it becomes \"oru\": oru kaapi (one coffee)."}},
+    {"id":"u3-rendu","tamilRoman":"Rendu","tamilScript":"ரெண்டு","english":"Two (2)","pronunciation":"REN-du","variant":"my","example":{"tamilRoman":"Enakku rendu akka irukkaanga.","tamilScript":"எனக்கு ரெண்டு அக்கா இருக்காங்க.","english":"I have two elder sisters.","usage":"Numbers go before the noun, and the noun doesn't change for plural."}},
+    {"id":"u3-moonu","tamilRoman":"Moonu","tamilScript":"மூணு","english":"Three (3)","pronunciation":"MOO-nu","variant":"my","example":{"tamilRoman":"Moonu kaapi kudunga.","tamilScript":"மூணு காபி குடுங்க.","english":"Three coffees, please.","usage":"Ordering: [number] [item] kudunga."}},
+    {"id":"u3-naalu","tamilRoman":"Naalu","tamilScript":"நாலு","english":"Four (4)","pronunciation":"NAA-lu","variant":"my","example":{"tamilRoman":"Enga kudumbathula naalu peru.","tamilScript":"எங்க குடும்பத்துல நாலு பேரு.","english":"There are four people in our family.","usage":"\"Peru\" after a number means people. Naalu peru = four people."}},
+    {"id":"u3-anju","tamilRoman":"Anju","tamilScript":"அஞ்சு","english":"Five (5)","pronunciation":"AN-ju","variant":"my","example":{"tamilRoman":"Avanukku anju vayasu.","tamilScript":"அவனுக்கு அஞ்சு வயசு.","english":"He is five years old.","usage":"Age: [person]-kku [number] vayasu. \"To him, five years\"."}},
+    {"id":"u3-aaru","tamilRoman":"Aaru","tamilScript":"ஆறு","english":"Six (6)","pronunciation":"AA-ru","variant":"my","notes":"ற is a stronger, trilled 'r' than ர.","example":{"tamilRoman":"Aaru muttai kudunga.","tamilScript":"ஆறு முட்டை குடுங்க.","english":"Six eggs, please.","usage":"Roll the ற a little: it's a stronger r than in \"seri\"."}},
+    {"id":"u3-ezhu","tamilRoman":"Ezhu","tamilScript":"ஏழு","english":"Seven (7)","pronunciation":"AY-zhu","variant":"my","notes":"The famous ழ sound: curl your tongue back, don't touch the roof of your mouth. Many Malaysians soften it to 'Ellu'.","example":{"tamilRoman":"Oru vaaraththula ezhu naal.","tamilScript":"ஒரு வாரத்துல ஏழு நாள்.","english":"There are seven days in a week.","usage":"Practise the ழ here. Many Malaysians say \"ellu\" in fast speech."}},
+    {"id":"u3-ettu","tamilRoman":"Ettu","tamilScript":"எட்டு","english":"Eight (8)","pronunciation":"ET-tu","variant":"my","example":{"tamilRoman":"Ettu velli dhaan!","tamilScript":"எட்டு வெள்ளி தான்!","english":"It's only eight ringgit!","usage":"\"Dhaan\" after a number means \"only / just\". Shopkeepers say this a lot."}},
+    {"id":"u3-ombadhu","tamilRoman":"Ombadhu","tamilScript":"ஒம்பது","english":"Nine (9)","pronunciation":"OM-ba-dhu","variant":"my","example":{"tamilRoman":"En thambikku ombadhu vayasu.","tamilScript":"என் தம்பிக்கு ஒம்பது வயசு.","english":"My younger brother is nine.","usage":"Same age pattern: thambi-kku (to brother) + number + vayasu."}},
+    {"id":"u3-paththu","tamilRoman":"Paththu","tamilScript":"பத்து","english":"Ten (10)","pronunciation":"PATH-thu","variant":"my","example":{"tamilRoman":"Idhu paththu velli.","tamilScript":"இது பத்து வெள்ளி.","english":"This is ten ringgit.","usage":"Prices: [number] velli. No word for \"is\" needed."}},
+    {"id":"u3-irupadhu","tamilRoman":"Irupadhu","tamilScript":"இருபது","english":"Twenty (20)","pronunciation":"I-ru-pa-dhu","variant":"my","example":{"tamilRoman":"Irupadhu velli romba adhigam!","tamilScript":"இருபது வெள்ளி ரொம்ப அதிகம்!","english":"Twenty ringgit is too much!","usage":"Use it while bargaining. Tens: irupadhu (20), muppadhu (30), naarpadhu (40)."}},
+    {"id":"u3-nooru","tamilRoman":"Nooru","tamilScript":"நூறு","english":"Hundred (100)","pronunciation":"NOO-ru","variant":"my","example":{"tamilRoman":"Enakku nooru velli venum.","tamilScript":"எனக்கு நூறு வெள்ளி வேணும்.","english":"I need a hundred ringgit.","usage":"Hundreds: nooru (100), irunooru (200), munnooru (300)."}},
+    {"id":"u3-aayiram","tamilRoman":"Aayiram","tamilScript":"ஆயிரம்","english":"Thousand (1000)","pronunciation":"AA-yi-ram","variant":"my","example":{"tamilRoman":"Aayiram nandri!","tamilScript":"ஆயிரம் நன்றி!","english":"A thousand thanks!","usage":"Besides 1000, \"aayiram\" is used to mean \"loads of\", as in this warm thank-you."}},
+    {"id":"u3-velli","tamilRoman":"Velli","tamilScript":"வெள்ளி","english":"Ringgit (RM)","pronunciation":"VEL-li","variant":"my","alsoHeard":"ringgit","notes":"Literally 'silver'. Malaysian Tamils count money in velli: 'paththu velli' = RM10. Indian Tamil would say 'rubaai'.","example":{"tamilRoman":"Idhu evvalavu? — Anju velli.","tamilScript":"இது எவ்வளவு? — அஞ்சு வெள்ளி.","english":"How much is this? — Five ringgit.","usage":"Malaysian Tamils count money in velli. Put the number first."}},
+    {"id":"u3-anju-velli","tamilRoman":"Anju velli","tamilScript":"அஞ்சு வெள்ளி","english":"Five ringgit (RM5)","pronunciation":"AN-ju VEL-li","variant":"my","example":{"tamilRoman":"Kaapi anju velli.","tamilScript":"காபி அஞ்சு வெள்ளி.","english":"The coffee is five ringgit.","usage":"Item + price, nothing in between. That's how shopkeepers answer."}},
+    {"id":"u3-kaasu","tamilRoman":"Kaasu","tamilScript":"காசு","english":"Money","pronunciation":"KAA-su","variant":"my","alsoHeard":"duit","example":{"tamilRoman":"En-kitta kaasu illa.","tamilScript":"என்கிட்ட காசு இல்ல.","english":"I don't have any money.","usage":"\"En-kitta\" = with me. \"En-kitta ___ illa\" = I don't have ___."}},
+    {"id":"u3-kadai","tamilRoman":"Kadai","tamilScript":"கடை","english":"Shop","pronunciation":"KA-dai","variant":"my","alsoHeard":"kedai","example":{"tamilRoman":"Naan kadaikku poren.","tamilScript":"நான் கடைக்கு போறேன்.","english":"I'm going to the shop.","usage":"Kadai + -kku = to the shop. You'll learn \"poren\" (I'm going) fully in Unit 8."}},
+    {"id":"u3-evvalavu","tamilRoman":"Idhu evvalavu?","tamilScript":"இது எவ்வளவு?","english":"How much is this?","pronunciation":"I-dhu EV-va-la-vu?","variant":"my","example":{"tamilRoman":"Anne, idhu evvalavu?","tamilScript":"அண்ணே, இது எவ்வளவு?","english":"Brother, how much is this?","usage":"Start with \"Anne\" or \"Akka\" to politely get the shopkeeper's attention."}},
+    {"id":"u3-vilai-adhigam","tamilRoman":"Vilai romba adhigam","tamilScript":"விலை ரொம்ப அதிகம்","english":"The price is too high","pronunciation":"VI-lai ROM-ba A-dhi-gam","variant":"my","notes":"romba = very / too much. You'll use it everywhere.","example":{"tamilRoman":"Aiyo, vilai romba adhigam!","tamilScript":"ஐயோ, விலை ரொம்ப அதிகம்!","english":"Aiyo, the price is too high!","usage":"The opening line of any bargain. Say it with a smile."}},
+    {"id":"u3-koraichu","tamilRoman":"Konjam koraichu kudunga","tamilScript":"கொஞ்சம் குறைச்சு குடுங்க","english":"Please reduce (the price) a little","pronunciation":"KON-jam KO-rai-chu ku-DUN-ga","variant":"my","example":{"tamilRoman":"Vilai romba adhigam. Konjam koraichu kudunga.","tamilScript":"விலை ரொம்ப அதிகம். கொஞ்சம் குறைச்சு குடுங்க.","english":"Too expensive. Please reduce it a little.","usage":"Follow-up after complaining about the price. Fine at markets and small shops, not in malls."}},
+    {"id":"u3-venum","tamilRoman":"Enakku idhu venum","tamilScript":"எனக்கு இது வேணும்","english":"I want this","pronunciation":"E-nak-ku I-dhu VAY-num","variant":"my","example":{"tamilRoman":"Akka, enakku idhu venum.","tamilScript":"அக்கா, எனக்கு இது வேணும்.","english":"Sister, I want this one.","usage":"Point and say it. Swap \"idhu\" for any item: enakku kaapi venum."}},
+    {"id":"u3-venaam","tamilRoman":"Venaam","tamilScript":"வேணாம்","english":"Don't want / No thanks","pronunciation":"vay-NAAM","variant":"my","example":{"tamilRoman":"Idhu venaam, nandri.","tamilScript":"இது வேணாம், நன்றி.","english":"I don't want this, thanks.","usage":"Polite refusal. Adding \"nandri\" keeps it friendly."}}
+  ],
+  "story": {
+    "title": "At the sari shop in Little India, Brickfields",
+    "setting": "Anitha is buying a shawl for Deepavali.",
+    "lines": [
+      {
+        "speaker": "Anitha",
+        "tamilRoman": "Anne, idhu evvalavu?",
+        "tamilScript": "அண்ணே, இது எவ்வளவு?",
+        "english": "Brother, how much is this?"
+      },
+      {
+        "speaker": "Shopkeeper",
+        "tamilRoman": "Ezhupadhu velli, akka.",
+        "tamilScript": "எழுபது வெள்ளி, அக்கா.",
+        "english": "Seventy ringgit, sister."
+      },
+      {
+        "speaker": "Anitha",
+        "tamilRoman": "Aiyo, vilai romba adhigam! Konjam koraichu kudunga.",
+        "tamilScript": "ஐயோ, விலை ரொம்ப அதிகம்! கொஞ்சம் குறைச்சு குடுங்க.",
+        "english": "Aiyo, that's too expensive! Please reduce it a little."
+      },
+      {
+        "speaker": "Shopkeeper",
+        "tamilRoman": "Seri, aimbadhu velli.",
+        "tamilScript": "சரி, ஐம்பது வெள்ளி.",
+        "english": "Okay, fifty ringgit."
+      },
+      {
+        "speaker": "Anitha",
+        "tamilRoman": "Seri. Enakku idhu venum. Nandri anne!",
+        "tamilScript": "சரி. எனக்கு இது வேணும். நன்றி அண்ணே!",
+        "english": "Okay. I want this. Thank you, brother!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "u17",
+  "order": 17,
+  "title": "Telling stories",
+  "titleTamil": "கதை",
+  "stage": "A2",
+  "description": "Talk about the past and link events: first, then, but, so, in the end.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u17-oru-naal","tamilRoman":"Oru naal…","tamilScript":"ஒரு நாள்…","english":"One day…","pronunciation":"O-ru NAAL…","variant":"my","notes":"The classic way to start a story.","example":{"tamilRoman":"Oru naal naan santhaikku ponen.","tamilScript":"ஒரு நாள் நான் சந்தைக்கு போனேன்.","english":"One day I went to the market.","usage":"Start a story, then continue in the past tense."}},
+    {"id":"u17-mudhalla","tamilRoman":"Mudhalla","tamilScript":"முதல்ல","english":"First (of all)","pronunciation":"MU-dhal-la","variant":"my","example":{"tamilRoman":"Mudhalla kai kazhuvunga, apparam saappidunga.","tamilScript":"முதல்ல கை கழுவுங்க, அப்புறம் சாப்பிடுங்க.","english":"First wash your hands, then eat.","usage":"Pair with \"apparam\" (then) to put steps in order."}},
+    {"id":"u17-appo","tamilRoman":"Appo","tamilScript":"அப்போ","english":"Then / at that moment","pronunciation":"AP-po","variant":"my","notes":"Also \"so…?\" in chat: \"Appo neenga varala?\" = So you're not coming?","example":{"tamilRoman":"Appo thideernu mazhai vandhudhu.","tamilScript":"அப்போ திடீர்னு மழை வந்துது.","english":"Then suddenly it started to rain.","usage":"\"Thideernu\" = suddenly. Great for building suspense!"}},
+    {"id":"u17-aanaa","tamilRoman":"Aanaa","tamilScript":"ஆனா","english":"But","pronunciation":"AA-naa","variant":"my","alsoHeard":"tapi","example":{"tamilRoman":"Naan ponen, aanaa kadai moodi irundhudhu.","tamilScript":"நான் போனேன், ஆனா கடை மூடி இருந்துது.","english":"I went, but the shop was closed.","usage":"Joins two contrasting ideas, just like \"but\"."}},
+    {"id":"u17-adhanaala","tamilRoman":"Adhanaala","tamilScript":"அதனால","english":"So / that’s why","pronunciation":"A-dha-naa-la","variant":"my","example":{"tamilRoman":"Mazhai peyyudhu, adhanaala naan varala.","tamilScript":"மழை பெய்யுது, அதனால நான் வரல.","english":"It's raining, so I didn't come.","usage":"Reason first, then \"adhanaala\", then the result."}},
+    {"id":"u17-kadaisila","tamilRoman":"Kadaisila","tamilScript":"கடைசியில","english":"Finally / in the end","pronunciation":"ka-DAI-si-la","variant":"my","example":{"tamilRoman":"Kadaisila naan veettukku nadandhu vandhen.","tamilScript":"கடைசியில நான் வீட்டுக்கு நடந்து வந்தேன்.","english":"In the end I walked home.","usage":"Wraps up the story."}},
+    {"id":"u17-paathen","tamilRoman":"Naan paathen","tamilScript":"நான் பாத்தேன்","english":"I saw","pronunciation":"NAAN PAATH-then","variant":"my","notes":"paaru (see) → paathen (I saw).","example":{"tamilRoman":"Nethu naan unga annana kadaila paathen.","tamilScript":"நேத்து நான் உங்க அண்ணன கடையில பாத்தேன்.","english":"Yesterday I saw your brother at the shop.","usage":"The person seen takes \"-a\": annan → annana."}},
+    {"id":"u17-senjen","tamilRoman":"Naan senjen","tamilScript":"நான் செஞ்சேன்","english":"I did / I made","pronunciation":"NAAN SEN-jen","variant":"my","notes":"sei (do/make) → senjen (I did).","example":{"tamilRoman":"Indha kozhambu naan dhaan senjen!","tamilScript":"இந்த குழம்பு நான் தான் செஞ்சேன்!","english":"I made this curry myself!","usage":"\"Naan dhaan\" = it was me (and nobody else)."}},
+    {"id":"u17-sonnaanga","tamilRoman":"Avanga sonnaanga","tamilScript":"அவங்க சொன்னாங்க","english":"She / they said","pronunciation":"A-van-ga SON-naan-ga","variant":"my","example":{"tamilRoman":"Amma sonnaanga, naalaikku kovilukku polaam-nu.","tamilScript":"அம்மா சொன்னாங்க, நாளைக்கு கோவிலுக்கு போலாம்னு.","english":"Mum said we'd go to the temple tomorrow.","usage":"\"-nu\" at the end marks what was said."}},
+    {"id":"u17-vandhaanga","tamilRoman":"Ellaarum vandhaanga","tamilScript":"எல்லாரும் வந்தாங்க","english":"Everyone came","pronunciation":"EL-laa-rum VAN-dhaan-ga","variant":"my","example":{"tamilRoman":"Virundhukku ellaarum vandhaanga, romba santhosham.","tamilScript":"விருந்துக்கு எல்லாரும் வந்தாங்க, ரொம்ப சந்தோஷம்.","english":"Everyone came to the feast, I was so happy.","usage":"\"-aanga\" past ending for they / respectful he-she."}},
+    {"id":"u17-irundhudhu","tamilRoman":"Romba nallaa irundhudhu","tamilScript":"ரொம்ப நல்லா இருந்துது","english":"It was really good","pronunciation":"ROM-ba NAL-laa i-RUN-dhu-dhu","variant":"my","notes":"irukku (it is) → irundhudhu (it was).","example":{"tamilRoman":"Nethu padam romba nallaa irundhudhu.","tamilScript":"நேத்து படம் ரொம்ப நல்லா இருந்துது.","english":"Yesterday's movie was really good.","usage":"Describe how something was."}},
+    {"id":"u17-irundhen","tamilRoman":"Naan … irundhen","tamilScript":"நான் … இருந்தேன்","english":"I was (somewhere) / I lived","pronunciation":"NAAN … i-RUN-dhen","variant":"my","example":{"tamilRoman":"Chinna vayasula naan Ipoh-la irundhen.","tamilScript":"சின்ன வயசுல நான் ஈப்போல இருந்தேன்.","english":"When I was young, I lived in Ipoh.","usage":"\"Chinna vayasula\" = at a young age."}},
+    {"id":"u17-marandhutten","tamilRoman":"Marandhutten","tamilScript":"மறந்துட்டேன்","english":"I forgot","pronunciation":"ma-RAN-dhut-ten","variant":"my","example":{"tamilRoman":"Aiyo, kudaiya marandhutten!","tamilScript":"ஐயோ, குடைய மறந்துட்டேன்!","english":"Oh no, I forgot my umbrella!","usage":"The \"-tten\" ending: it's done, and you can't undo it."}},
+    {"id":"u17-theriyumaa-enna-aachu","tamilRoman":"Theriyumaa, enna aachu?","tamilScript":"தெரியுமா, என்ன ஆச்சு?","english":"You know what happened?","pronunciation":"the-RI-yu-maa, EN-na AA-chu?","variant":"my","example":{"tamilRoman":"Theriyumaa, enna aachu? Naan saaviya veettula vittutten!","tamilScript":"தெரியுமா, என்ன ஆச்சு? நான் சாவிய வீட்டுல விட்டுட்டேன்!","english":"You know what happened? I left the key at home!","usage":"Hook your listener before telling the story."}},
+    {"id":"u17-apparam-enna","tamilRoman":"Apparam enna aachu?","tamilScript":"அப்புறம் என்ன ஆச்சு?","english":"Then what happened?","pronunciation":"AP-pu-ram EN-na AA-chu?","variant":"my","example":{"tamilRoman":"Kadai moodi irundhudhu. — Apparam enna aachu?","tamilScript":"கடை மூடி இருந்துது. — அப்புறம் என்ன ஆச்சு?","english":"The shop was closed. — Then what happened?","usage":"Keep the storyteller going. Listeners say this a lot!"}},
+    {"id":"u17-sirippaa","tamilRoman":"Sirippaa irundhudhu","tamilScript":"சிரிப்பா இருந்துது","english":"It was funny","pronunciation":"SI-rip-paa i-RUN-dhu-dhu","variant":"my","example":{"tamilRoman":"Thaatha sonna kadhai romba sirippaa irundhudhu.","tamilScript":"தாத்தா சொன்ன கதை ரொம்ப சிரிப்பா இருந்துது.","english":"The story Grandpa told was really funny.","usage":"\"Sonna kadhai\" = the story (that was) told."}}
+  ],
+  "story": {
+    "title": "The trip to Cameron Highlands",
+    "setting": "Karthik tells his colleague Uma about his weekend.",
+    "lines": [
+      {
+        "speaker": "Uma",
+        "tamilRoman": "Vaara kadaisi eppadi irundhudhu?",
+        "tamilScript": "வார கடைசி எப்படி இருந்துது?",
+        "english": "How was your weekend?"
+      },
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "Theriyumaa, enna aachu? Naanga Cameron Malaikku ponom.",
+        "tamilScript": "தெரியுமா, என்ன ஆச்சு? நாங்க கேமரன் மலைக்கு போனோம்.",
+        "english": "You know what happened? We went to Cameron Highlands."
+      },
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "Mudhalla romba nallaa irundhudhu. Aanaa appo thideernu mazhai vandhudhu.",
+        "tamilScript": "முதல்ல ரொம்ப நல்லா இருந்துது. ஆனா அப்போ திடீர்னு மழை வந்துது.",
+        "english": "At first it was great. But then suddenly it started raining."
+      },
+      {
+        "speaker": "Uma",
+        "tamilRoman": "Aiyo! Apparam enna aachu?",
+        "tamilScript": "ஐயோ! அப்புறம் என்ன ஆச்சு?",
+        "english": "Oh no! Then what happened?"
+      },
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "Kudaiya marandhutten. Adhanaala naan nananjitten, romba kulirudhu!",
+        "tamilScript": "குடைய மறந்துட்டேன். அதனால நான் நனைஞ்சிட்டேன், ரொம்ப குளிருது!",
+        "english": "I forgot my umbrella. So I got soaked, and it was so cold!"
+      },
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "Kadaisila oru kadaila soodaa kaapi kudichom. Sirippaa irundhudhu!",
+        "tamilScript": "கடைசியில ஒரு கடையில சூடா காபி குடிச்சோம். சிரிப்பா இருந்துது!",
+        "english": "In the end we drank hot coffee at a shop. It was funny!"
+      }
+    ]
+  }
+}

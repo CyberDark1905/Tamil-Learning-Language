@@ -1,0 +1,75 @@
+{
+  "id": "u2",
+  "order": 2,
+  "title": "Me & my family",
+  "titleTamil": "குடும்பம்",
+  "stage": "A0",
+  "description": "Pronouns, family words, and introducing yourself and your family.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u2-naan","tamilRoman":"Naan","tamilScript":"நான்","english":"I","pronunciation":"NAAN","variant":"my","example":{"tamilRoman":"Naan Kumar.","tamilScript":"நான் குமார்.","english":"I'm Kumar.","usage":"Tamil has no word for \"am/is\": just put \"naan\" next to the description."}},
+    {"id":"u2-nee","tamilRoman":"Nee","tamilScript":"நீ","english":"You (casual)","pronunciation":"NEE","variant":"my","notes":"Only for close friends, younger people, kids. With elders it can sound rude, so use 'neenga'.","example":{"tamilRoman":"Nee eppadi irukka?","tamilScript":"நீ எப்படி இருக்க?","english":"How are you? (casual)","usage":"Only with close friends, younger siblings or kids. The verb ending changes too: irukka, not irukkeenga."}},
+    {"id":"u2-neenga","tamilRoman":"Neenga","tamilScript":"நீங்க","english":"You (polite / plural)","pronunciation":"NEEN-ga","variant":"my","example":{"tamilRoman":"Neenga eppadi irukkeenga?","tamilScript":"நீங்க எப்படி இருக்கீங்க?","english":"How are you? (polite)","usage":"Your safe default for \"you\", with anyone older or anyone you don't know well."}},
+    {"id":"u2-avan","tamilRoman":"Avan","tamilScript":"அவன்","english":"He (casual)","pronunciation":"A-van","variant":"my","example":{"tamilRoman":"Avan en thambi.","tamilScript":"அவன் என் தம்பி.","english":"He is my younger brother.","usage":"For a boy or younger man. For elders use \"avanga\"."}},
+    {"id":"u2-ava","tamilRoman":"Ava","tamilScript":"அவ","english":"She (casual)","pronunciation":"A-va","variant":"my","example":{"tamilRoman":"Ava en thangachi.","tamilScript":"அவ என் தங்கச்சி.","english":"She is my younger sister.","usage":"For a girl or younger woman. For elders use \"avanga\"."}},
+    {"id":"u2-avanga","tamilRoman":"Avanga","tamilScript":"அவங்க","english":"They / He or she (respectful)","pronunciation":"A-van-ga","variant":"my","notes":"Use for elders: 'Avanga en amma' = 'She is my mother'.","example":{"tamilRoman":"Avanga en amma.","tamilScript":"அவங்க என் அம்மா.","english":"She is my mother.","usage":"The respectful \"he/she\", always used for parents, grandparents and elders. It also means \"they\"."}},
+    {"id":"u2-amma","tamilRoman":"Amma","tamilScript":"அம்மா","english":"Mother","pronunciation":"AM-maa","variant":"my","example":{"tamilRoman":"Amma, naan poyittu varen!","tamilScript":"அம்மா, நான் போயிட்டு வரேன்!","english":"Mum, I'm off!","usage":"Used to call your mother directly. Also a respectful way to address an older woman."}},
+    {"id":"u2-appa","tamilRoman":"Appa","tamilScript":"அப்பா","english":"Father","pronunciation":"AP-paa","variant":"my","example":{"tamilRoman":"Appa, saapteengalaa?","tamilScript":"அப்பா, சாப்டீங்களா?","english":"Dad, have you eaten?","usage":"Notice the polite \"-eengalaa\" form: Malaysian families speak to parents politely."}},
+    {"id":"u2-annan","tamilRoman":"Annan / Anne","tamilScript":"அண்ணன்","english":"Elder brother (Anne = when calling him)","pronunciation":"AN-nan / AN-ne","variant":"my","notes":"The 'nn' (ண) is made with the tongue curled back. 'Anne' is also how you politely call any young man, like a shopkeeper.","example":{"tamilRoman":"Avan en annan.","tamilScript":"அவன் என் அண்ணன்.","english":"He is my elder brother.","usage":"\"Annan\" talks about him; \"Anne!\" is how you call him, or politely call any young man like a shopkeeper."}},
+    {"id":"u2-akka","tamilRoman":"Akka","tamilScript":"அக்கா","english":"Elder sister","pronunciation":"AK-kaa","variant":"my","notes":"Also how you politely call a young woman, like a shopkeeper or waitress.","example":{"tamilRoman":"Akka, unga peru enna?","tamilScript":"அக்கா, உங்க பேரு என்ன?","english":"Sister, what's your name?","usage":"Calling a young woman \"akka\" (even a stranger) is friendly and polite in Malaysia."}},
+    {"id":"u2-thambi","tamilRoman":"Thambi","tamilScript":"தம்பி","english":"Younger brother","pronunciation":"THAM-bi","variant":"my","notes":"Also used to call any boy or young man younger than you.","example":{"tamilRoman":"Idhu en thambi.","tamilScript":"இது என் தம்பி.","english":"This is my younger brother.","usage":"Also used to call any boy or younger man, for example a waiter: \"Thambi, oru kaapi!\""}},
+    {"id":"u2-thangachi","tamilRoman":"Thangachi","tamilScript":"தங்கச்சி","english":"Younger sister","pronunciation":"THAN-gach-chi","variant":"my","example":{"tamilRoman":"En thangachi Ipoh-la irukkaa.","tamilScript":"என் தங்கச்சி ஈப்போல இருக்கா.","english":"My younger sister lives in Ipoh.","usage":"Use for your own younger sister, or kindly for a girl younger than you."}},
+    {"id":"u2-thaatha","tamilRoman":"Thaatha","tamilScript":"தாத்தா","english":"Grandfather","pronunciation":"THAAT-thaa","variant":"my","example":{"tamilRoman":"Thaatha, nallaa irukkeengalaa?","tamilScript":"தாத்தா, நல்லா இருக்கீங்களா?","english":"Grandpa, are you keeping well?","usage":"For your grandfather, or respectfully for any elderly man."}},
+    {"id":"u2-paatti","tamilRoman":"Paatti","tamilScript":"பாட்டி","english":"Grandmother","pronunciation":"PAAT-ti","variant":"my","notes":"'tt' (ட்ட) is hard, with the tongue curled back. Some Malaysian families say 'aaya'.","example":{"tamilRoman":"Paatti, saapteengalaa?","tamilScript":"பாட்டி, சாப்டீங்களா?","english":"Grandma, have you eaten?","usage":"For your grandmother, or respectfully for any elderly woman."}},
+    {"id":"u2-maamaa","tamilRoman":"Maamaa","tamilScript":"மாமா","english":"Uncle (also: any older man, politely)","pronunciation":"MAA-maa","variant":"my","alsoHeard":"uncle","notes":"Strictly, mother's brother. Used politely for older men too.","example":{"tamilRoman":"Vanakkam maamaa!","tamilScript":"வணக்கம் மாமா!","english":"Hello uncle!","usage":"Greet an older man (a neighbour, a friend's father) this way. It's the Tamil instead of saying \"uncle\"."}},
+    {"id":"u2-kudumbam","tamilRoman":"Kudumbam","tamilScript":"குடும்பம்","english":"Family","pronunciation":"ku-DUM-bam","variant":"my","example":{"tamilRoman":"En kudumbam Malaysiyaavula irukku.","tamilScript":"என் குடும்பம் மலேசியாவுல இருக்கு.","english":"My family is in Malaysia.","usage":"Use it when talking about your family as a group."}},
+    {"id":"u2-idhu-en-amma","tamilRoman":"Idhu en amma","tamilScript":"இது என் அம்மா","english":"This is my mother","pronunciation":"I-dhu EN AM-maa","variant":"my","notes":"Pattern: Idhu en ___ = This is my ___. There's no word for 'is'!","example":{"tamilRoman":"Vanakkam! Idhu en amma, idhu en appa.","tamilScript":"வணக்கம்! இது என் அம்மா, இது என் அப்பா.","english":"Hello! This is my mum, and this is my dad.","usage":"Introduce people by pointing: \"Idhu en ___\". Swap in any family word."}},
+    {"id":"u2-enakku-akka","tamilRoman":"Enakku oru akka irukkaanga","tamilScript":"எனக்கு ஒரு அக்கா இருக்காங்க","english":"I have an elder sister","pronunciation":"E-nak-ku O-ru AK-kaa i-RUK-kaan-ga","variant":"my","notes":"Tamil says 'To me, one elder sister exists'. Enakku = to me.","example":{"tamilRoman":"Enakku oru akka irukkaanga, oru thambi irukkaan.","tamilScript":"எனக்கு ஒரு அக்கா இருக்காங்க, ஒரு தம்பி இருக்கான்.","english":"I have an elder sister and a younger brother.","usage":"The verb shows respect: \"irukkaanga\" for the elder sister, \"irukkaan\" for the younger brother."}},
+    {"id":"u2-unga-ooru","tamilRoman":"Unga ooru enga?","tamilScript":"உங்க ஊரு எங்க?","english":"Where is your hometown?","pronunciation":"UN-ga OO-ru EN-ga?","variant":"my","example":{"tamilRoman":"Unga ooru enga? — En ooru Ipoh.","tamilScript":"உங்க ஊரு எங்க? — என் ஊரு ஈப்போ.","english":"Where's your hometown? — My hometown is Ipoh.","usage":"A very common getting-to-know-you question. \"Ooru\" means hometown or town."}},
+    {"id":"u2-malaysia","tamilRoman":"Naan Malaysiyaavula irukken","tamilScript":"நான் மலேசியாவுல இருக்கேன்","english":"I live in Malaysia","pronunciation":"NAAN ma-lay-si-YAA-vu-la i-RUK-ken","variant":"my","notes":"-la / -vula = 'in'. Formal Tamil uses -il, but in speech it's -la.","example":{"tamilRoman":"Naan Malaysiyaavula, Klang-la irukken.","tamilScript":"நான் மலேசியாவுல, கிள்ளான்ல இருக்கேன்.","english":"I live in Klang, in Malaysia.","usage":"Add \"-la\" (in) to any place: Klang-la, KL-la, Penang-la."}},
+    {"id":"u2-kathukkiren","tamilRoman":"Naan Tamil kathukkiren","tamilScript":"நான் தமிழ் கத்துக்கிறேன்","english":"I'm learning Tamil","pronunciation":"NAAN tha-MIZH KATH-thuk-ki-ren","variant":"my","notes":"The 'zh' in Tamizh (ழ) is unique: curl your tongue far back and say a soft 'r/l' without touching the roof of your mouth.","example":{"tamilRoman":"Naan Tamil kathukkiren. Konjam medhuvaa pesunga.","tamilScript":"நான் தமிழ் கத்துக்கிறேன். கொஞ்சம் மெதுவா பேசுங்க.","english":"I'm learning Tamil. Please speak slowly.","usage":"Tell people you're learning. They'll slow down and help you."}},
+    {"id":"u2-konjam-theriyum","tamilRoman":"Enakku Tamil konjam theriyum","tamilScript":"எனக்கு தமிழ் கொஞ்சம் தெரியும்","english":"I know a little Tamil","pronunciation":"E-nak-ku tha-MIZH KON-jam the-RI-yum","variant":"my","example":{"tamilRoman":"Tamil theriyumaa? — Aamaa, konjam theriyum.","tamilScript":"தமிழ் தெரியுமா? — ஆமா, கொஞ்சம் தெரியும்.","english":"Do you know Tamil? — Yes, a little.","usage":"The perfect modest answer when someone asks if you speak Tamil."}}
+  ],
+  "story": {
+    "title": "Photo on the phone",
+    "setting": "Break time at work in Petaling Jaya. Kavin shows his colleague Priya a family photo.",
+    "lines": [
+      {
+        "speaker": "Priya",
+        "tamilRoman": "Idhu yaaru?",
+        "tamilScript": "இது யாரு?",
+        "english": "Who is this?"
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Idhu en amma, idhu en appa.",
+        "tamilScript": "இது என் அம்மா, இது என் அப்பா.",
+        "english": "This is my mother, this is my father."
+      },
+      {
+        "speaker": "Priya",
+        "tamilRoman": "Idhu?",
+        "tamilScript": "இது?",
+        "english": "And this?"
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Idhu en thangachi. Enakku oru akka irukkaanga.",
+        "tamilScript": "இது என் தங்கச்சி. எனக்கு ஒரு அக்கா இருக்காங்க.",
+        "english": "This is my younger sister. I have an elder sister too."
+      },
+      {
+        "speaker": "Priya",
+        "tamilRoman": "Unga ooru enga?",
+        "tamilScript": "உங்க ஊரு எங்க?",
+        "english": "Where's your hometown?"
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Ipoh. Paatti thaatha Ipoh-la irukkaanga.",
+        "tamilScript": "ஈப்போ. பாட்டி தாத்தா ஈப்போல இருக்காங்க.",
+        "english": "Ipoh. My grandma and grandpa live in Ipoh."
+      }
+    ]
+  }
+}

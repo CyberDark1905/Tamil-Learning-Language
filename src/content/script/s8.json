@@ -1,0 +1,26 @@
+{
+  "id": "s8",
+  "order": 8,
+  "title": "Read words you know",
+  "titleTamil": "படி",
+  "stage": "Script",
+  "description": "Put it all together: read words from your speaking lessons in Tamil script.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s8-vanakkam","kind":"letter","tamilRoman":"Vanakkam","tamilScript":"வணக்கம்","english":"Hello","pronunciation":"va-NAK-kam","variant":"my","example":{"tamilRoman":"Vanakkam","tamilScript":"வணக்கம்","english":"Hello","usage":"Read it letter by letter: வ · ண · க் · க · ம். You already know this word from the speaking units."}},
+    {"id":"s8-nandri","kind":"letter","tamilRoman":"Nandri","tamilScript":"நன்றி","english":"Thank you","pronunciation":"NAN-dri","variant":"my","example":{"tamilRoman":"Nandri","tamilScript":"நன்றி","english":"Thank you","usage":"Read it letter by letter: ந · ன் · றி. You already know this word from the speaking units."}},
+    {"id":"s8-amma","kind":"letter","tamilRoman":"Amma","tamilScript":"அம்மா","english":"Mother","pronunciation":"AM-maa","variant":"my","example":{"tamilRoman":"Amma","tamilScript":"அம்மா","english":"Mother","usage":"Read it letter by letter: அ · ம் · மா. You already know this word from the speaking units."}},
+    {"id":"s8-appa","kind":"letter","tamilRoman":"Appa","tamilScript":"அப்பா","english":"Father","pronunciation":"AP-paa","variant":"my","example":{"tamilRoman":"Appa","tamilScript":"அப்பா","english":"Father","usage":"Read it letter by letter: அ · ப் · பா. You already know this word from the speaking units."}},
+    {"id":"s8-seri","kind":"letter","tamilRoman":"Seri","tamilScript":"சரி","english":"Okay","pronunciation":"SE-ri","variant":"my","example":{"tamilRoman":"Seri","tamilScript":"சரி","english":"Okay","usage":"Read it letter by letter: ச · ரி. You already know this word from the speaking units."}},
+    {"id":"s8-thanni","kind":"letter","tamilRoman":"Thanni","tamilScript":"தண்ணி","english":"Water","pronunciation":"THAN-ni","variant":"my","example":{"tamilRoman":"Thanni","tamilScript":"தண்ணி","english":"Water","usage":"Read it letter by letter: த · ண் · ணி. You already know this word from the speaking units."}},
+    {"id":"s8-kaapi","kind":"letter","tamilRoman":"Kaapi","tamilScript":"காபி","english":"Coffee","pronunciation":"KAA-pi","variant":"my","example":{"tamilRoman":"Kaapi","tamilScript":"காபி","english":"Coffee","usage":"Read it letter by letter: கா · பி. You already know this word from the speaking units."}},
+    {"id":"s8-veedu","kind":"letter","tamilRoman":"Veedu","tamilScript":"வீடு","english":"House","pronunciation":"VEE-du","variant":"my","example":{"tamilRoman":"Veedu","tamilScript":"வீடு","english":"House","usage":"Read it letter by letter: வீ · டு. You already know this word from the speaking units."}},
+    {"id":"s8-kadai","kind":"letter","tamilRoman":"Kadai","tamilScript":"கடை","english":"Shop","pronunciation":"KA-dai","variant":"my","example":{"tamilRoman":"Kadai","tamilScript":"கடை","english":"Shop","usage":"Read it letter by letter: க · டை. You already know this word from the speaking units."}},
+    {"id":"s8-meen","kind":"letter","tamilRoman":"Meen","tamilScript":"மீன்","english":"Fish","pronunciation":"MEEN","variant":"my","example":{"tamilRoman":"Meen","tamilScript":"மீன்","english":"Fish","usage":"Read it letter by letter: மீ · ன். You already know this word from the speaking units."}},
+    {"id":"s8-saappaadu","kind":"letter","tamilRoman":"Saappaadu","tamilScript":"சாப்பாடு","english":"Food / meal","pronunciation":"SAAP-paa-du","variant":"my","example":{"tamilRoman":"Saappaadu","tamilScript":"சாப்பாடு","english":"Food / meal","usage":"Read it letter by letter: சா · ப் · பா · டு. You already know this word from the speaking units."}},
+    {"id":"s8-mazhai","kind":"letter","tamilRoman":"Mazhai","tamilScript":"மழை","english":"Rain","pronunciation":"MA-zhai","variant":"my","example":{"tamilRoman":"Mazhai","tamilScript":"மழை","english":"Rain","usage":"Read it letter by letter: ம · ழை. You already know this word from the speaking units."}},
+    {"id":"s8-kovil","kind":"letter","tamilRoman":"Kovil","tamilScript":"கோவில்","english":"Temple","pronunciation":"KO-vil","variant":"my","example":{"tamilRoman":"Kovil","tamilScript":"கோவில்","english":"Temple","usage":"Read it letter by letter: கோ · வி · ல். You already know this word from the speaking units."}},
+    {"id":"s8-velli","kind":"letter","tamilRoman":"Velli","tamilScript":"வெள்ளி","english":"Ringgit / Friday","pronunciation":"VEL-li","variant":"my","example":{"tamilRoman":"Velli","tamilScript":"வெள்ளி","english":"Ringgit / Friday","usage":"Read it letter by letter: வெ · ள் · ளி. You already know this word from the speaking units."}},
+    {"id":"s8-tamizh","kind":"letter","tamilRoman":"Tamizh","tamilScript":"தமிழ்","english":"Tamil","pronunciation":"tha-MIZH","variant":"my","example":{"tamilRoman":"Tamizh","tamilScript":"தமிழ்","english":"Tamil","usage":"Read it letter by letter: த · மி · ழ். You already know this word from the speaking units."}}
+  ]
+}

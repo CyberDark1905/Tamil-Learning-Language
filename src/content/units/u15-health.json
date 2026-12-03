@@ -1,0 +1,75 @@
+{
+  "id": "u15",
+  "order": 15,
+  "title": "Health & the clinic",
+  "titleTamil": "மருத்துவம்",
+  "stage": "A2",
+  "description": "Symptoms, body parts, medicine, and talking to a doctor.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u15-maruthuvamanai","tamilRoman":"Maruthuvamanai","tamilScript":"மருத்துவமனை","english":"Hospital / clinic","pronunciation":"ma-RUTH-thu-va-ma-nai","variant":"my","alsoHeard":"hospital / klinik","notes":"maruthuvam (medicine) + manai (building).","example":{"tamilRoman":"Thaatha maruthuvamanaila irukkaaru.","tamilScript":"தாத்தா மருத்துவமனையில இருக்காரு.","english":"Grandpa is in the hospital.","usage":"Place + \"-la\" = in."}},
+    {"id":"u15-marundhu","tamilRoman":"Marundhu","tamilScript":"மருந்து","english":"Medicine","pronunciation":"MA-run-dhu","variant":"my","alsoHeard":"ubat","example":{"tamilRoman":"Saappaattukku apparam marundhu saappidunga.","tamilScript":"சாப்பாட்டுக்கு அப்புறம் மருந்து சாப்பிடுங்க.","english":"Take the medicine after meals.","usage":"In Tamil you \"eat\" medicine (marundhu saappidu), even syrup!"}},
+    {"id":"u15-kaaichal","tamilRoman":"Kaaichal","tamilScript":"காய்ச்சல்","english":"Fever","pronunciation":"KAAI-chal","variant":"my","alsoHeard":"demam","example":{"tamilRoman":"Thambikku kaaichal adikkudhu.","tamilScript":"தம்பிக்கு காய்ச்சல் அடிக்குது.","english":"Little brother has a fever.","usage":"A fever \"hits\" (adikkudhu) someone in Tamil."}},
+    {"id":"u15-irumal","tamilRoman":"Irumal","tamilScript":"இருமல்","english":"Cough","pronunciation":"I-ru-mal","variant":"my","alsoHeard":"batuk","example":{"tamilRoman":"Rendu naalaa irumal irukku.","tamilScript":"ரெண்டு நாளா இருமல் இருக்கு.","english":"I've had a cough for two days.","usage":"[number] naalaa = for [number] days."}},
+    {"id":"u15-jaladosham","tamilRoman":"Jaladosham","tamilScript":"ஜலதோஷம்","english":"A cold (runny nose)","pronunciation":"JA-la-dho-sham","variant":"my","alsoHeard":"selesema","example":{"tamilRoman":"Mazhaila nananjadhaala jaladosham pidichidhu.","tamilScript":"மழையில நனைஞ்சதால ஜலதோஷம் பிடிச்சுது.","english":"I caught a cold from getting wet in the rain.","usage":"A cold \"catches\" (pidichidhu) you."}},
+    {"id":"u15-enga-valikkudhu","tamilRoman":"Enga valikkudhu?","tamilScript":"எங்க வலிக்குது?","english":"Where does it hurt?","pronunciation":"EN-ga va-LIK-ku-dhu?","variant":"my","example":{"tamilRoman":"Enga valikkudhu? — Inga, vayiru valikkudhu.","tamilScript":"எங்க வலிக்குது? — இங்க, வயிறு வலிக்குது.","english":"Where does it hurt? — Here, my stomach hurts.","usage":"What the doctor will ask. Point and answer with \"[body part] valikkudhu\"."}},
+    {"id":"u15-kaal","tamilRoman":"Kaal","tamilScript":"கால்","english":"Leg / foot","pronunciation":"KAAL","variant":"my","notes":"Also \"quarter\": kaal kilo = ¼ kg.","example":{"tamilRoman":"Kaal valikkudhu, nadakka mudiyala.","tamilScript":"கால் வலிக்குது, நடக்க முடியல.","english":"My leg hurts, I can't walk.","usage":"\"Mudiyala\" = couldn't / can't (right now)."}},
+    {"id":"u15-kai","tamilRoman":"Kai","tamilScript":"கை","english":"Hand / arm","pronunciation":"KAI","variant":"my","example":{"tamilRoman":"Saappidradhukku munnaadi kai kazhuvunga.","tamilScript":"சாப்பிடறதுக்கு முன்னாடி கை கழுவுங்க.","english":"Wash your hands before eating.","usage":"\"Munnaadi\" = before. Tamils eat with the right hand, so wash well!"}},
+    {"id":"u15-pal","tamilRoman":"Pal","tamilScript":"பல்","english":"Tooth","pronunciation":"PAL","variant":"my","example":{"tamilRoman":"Pal valikkudhu, pal maruthuvar-kitta poganum.","tamilScript":"பல் வலிக்குது, பல் மருத்துவர்கிட்ட போகணும்.","english":"I have a toothache, I need to see the dentist.","usage":"\"Pal maruthuvar\" = tooth doctor = dentist."}},
+    {"id":"u15-kann","tamilRoman":"Kann","tamilScript":"கண்","english":"Eye","pronunciation":"KAN","variant":"my","example":{"tamilRoman":"Kann sivandhu irukku.","tamilScript":"கண் சிவந்து இருக்கு.","english":"The eye is red.","usage":"\"Sivandhu irukku\" = has become red."}},
+    {"id":"u15-thalai-sutthudhu","tamilRoman":"Thalai sutthudhu","tamilScript":"தலை சுத்துது","english":"I feel dizzy","pronunciation":"THA-lai SUTH-thu-dhu","variant":"my","notes":"Literally \"head is spinning\".","example":{"tamilRoman":"Romba veyil, thalai sutthudhu.","tamilScript":"ரொம்ப வெயில், தலை சுத்துது.","english":"Too much sun, I'm feeling dizzy.","usage":"Sit down and drink water if you say this!"}},
+    {"id":"u15-vaandhi","tamilRoman":"Vaandhi varudhu","tamilScript":"வாந்தி வருது","english":"I feel like vomiting","pronunciation":"VAAN-dhi VA-ru-dhu","variant":"my","example":{"tamilRoman":"Vandila vaandhi varudhu, konjam nillunga.","tamilScript":"வண்டியில வாந்தி வருது, கொஞ்சம் நில்லுங்க.","english":"I'm feeling carsick, please stop for a bit.","usage":"Same \"[thing] varudhu\" pattern as thookkam varudhu."}},
+    {"id":"u15-oosi","tamilRoman":"Oosi","tamilScript":"ஊசி","english":"Injection / needle","pronunciation":"OO-si","variant":"my","alsoHeard":"jarum / suntik","example":{"tamilRoman":"Kuzhandhaikku oosi poda bayam.","tamilScript":"குழந்தைக்கு ஊசி போட பயம்.","english":"The child is scared of injections.","usage":"Injections are \"put\" (podu) in Tamil."}},
+    {"id":"u15-evvalavu-naal","tamilRoman":"Evvalavu naalaa?","tamilScript":"எவ்வளவு நாளா?","english":"For how long? (how many days)","pronunciation":"EV-va-la-vu NAA-laa?","variant":"my","example":{"tamilRoman":"Kaaichal evvalavu naalaa irukku? — Moonu naalaa.","tamilScript":"காய்ச்சல் எவ்வளவு நாளா இருக்கு? — மூணு நாளா.","english":"How long have you had the fever? — Three days.","usage":"Doctors always ask this. Answer with \"[number] naalaa\"."}},
+    {"id":"u15-oyvu","tamilRoman":"Oyvu edunga","tamilScript":"ஓய்வு எடுங்க","english":"Take a rest","pronunciation":"OY-vu E-dun-ga","variant":"my","alsoHeard":"rehat","example":{"tamilRoman":"Rendu naal oyvu edunga, velaikku poga venaam.","tamilScript":"ரெண்டு நாள் ஓய்வு எடுங்க, வேலைக்கு போக வேணாம்.","english":"Rest for two days, don't go to work.","usage":"Doctor's orders! You \"take\" (edu) rest in Tamil."}},
+    {"id":"u15-sari-aagidum","tamilRoman":"Seekiram sari aagidum","tamilScript":"சீக்கிரம் சரி ஆகிடும்","english":"You'll get better soon","pronunciation":"SEEK-ki-ram SA-ri AA-gi-dum","variant":"my","example":{"tamilRoman":"Kavalai padaadheenga, seekiram sari aagidum.","tamilScript":"கவலைப்படாதீங்க, சீக்கிரம் சரி ஆகிடும்.","english":"Don't worry, you'll be fine soon.","usage":"Comfort someone who is sick."}}
+  ],
+  "story": {
+    "title": "At the clinic",
+    "setting": "Anitha takes her younger brother Arun to a clinic in Seremban.",
+    "lines": [
+      {
+        "speaker": "Doctor",
+        "tamilRoman": "Vaanga, ukkaarunga. Enna aachu?",
+        "tamilScript": "வாங்க, உக்காருங்க. என்ன ஆச்சு?",
+        "english": "Come in, have a seat. What happened?"
+      },
+      {
+        "speaker": "Anitha",
+        "tamilRoman": "Thambikku kaaichal adikkudhu, irumalum irukku.",
+        "tamilScript": "தம்பிக்கு காய்ச்சல் அடிக்குது, இருமலும் இருக்கு.",
+        "english": "My little brother has a fever and a cough too."
+      },
+      {
+        "speaker": "Doctor",
+        "tamilRoman": "Evvalavu naalaa?",
+        "tamilScript": "எவ்வளவு நாளா?",
+        "english": "For how long?"
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Rendu naalaa. Thalaiyum valikkudhu.",
+        "tamilScript": "ரெண்டு நாளா. தலையும் வலிக்குது.",
+        "english": "Two days. My head hurts too."
+      },
+      {
+        "speaker": "Doctor",
+        "tamilRoman": "Paravaalla. Indha marundhu saappaattukku apparam saappidunga. Rendu naal oyvu edunga.",
+        "tamilScript": "பரவால்ல. இந்த மருந்து சாப்பாட்டுக்கு அப்புறம் சாப்பிடுங்க. ரெண்டு நாள் ஓய்வு எடுங்க.",
+        "english": "It's okay. Take this medicine after meals. Rest for two days."
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Oosi venaamaa? Nalla velai!",
+        "tamilScript": "ஊசி வேணாமா? நல்ல வேளை!",
+        "english": "No injection? Phew, lucky!"
+      },
+      {
+        "speaker": "Doctor",
+        "tamilRoman": "(laughing) Seekiram sari aagidum.",
+        "tamilScript": "சீக்கிரம் சரி ஆகிடும்.",
+        "english": "(laughing) You'll be better soon."
+      }
+    ]
+  }
+}

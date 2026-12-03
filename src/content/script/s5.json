@@ -1,0 +1,17 @@
+{
+  "id": "s5",
+  "order": 5,
+  "title": "Medium consonants: ya, ra, la, va, zha, ḷa",
+  "titleTamil": "இடையினம்",
+  "stage": "Script",
+  "description": "Six \"medium\" consonants, including the famous ழ.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s5-ya","kind":"letter","tamilRoman":"ya","tamilScript":"ய","english":"'y'","pronunciation":"ya","variant":"my","example":{"tamilRoman":"Yaaru","tamilScript":"யாரு","english":"Who","usage":"Find ய in யாரு (Yaaru). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s5-ra","kind":"letter","tamilRoman":"ra (light r)","tamilScript":"ர","english":"Light tapped 'r'","pronunciation":"ra","variant":"my","example":{"tamilRoman":"Rendu","tamilScript":"ரெண்டு","english":"Two","usage":"Find ர in ரெண்டு (Rendu). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s5-la","kind":"letter","tamilRoman":"la","tamilScript":"ல","english":"'l' with the tongue on the gum ridge","pronunciation":"la","variant":"my","example":{"tamilRoman":"Illa","tamilScript":"இல்ல","english":"No","usage":"Find ல in இல்ல (Illa). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s5-va","kind":"letter","tamilRoman":"va","tamilScript":"வ","english":"Soft 'v', between 'v' and 'w'","pronunciation":"va","variant":"my","example":{"tamilRoman":"Veedu","tamilScript":"வீடு","english":"House","usage":"Find வ in வீடு (Veedu). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s5-zha","kind":"letter","tamilRoman":"zha (ழ)","tamilScript":"ழ","english":"Tamil's special sound: curl the tongue far back without touching the roof of the mouth","pronunciation":"zha","variant":"my","example":{"tamilRoman":"Mazhai","tamilScript":"மழை","english":"Rain","usage":"Find ழ in மழை (Mazhai). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s5-lla","kind":"letter","tamilRoman":"ḷa (curled l)","tamilScript":"ள","english":"'l' with the tongue curled back","pronunciation":"ḷa","variant":"my","example":{"tamilRoman":"Velli","tamilScript":"வெள்ளி","english":"Ringgit / Friday","usage":"Find ள in வெள்ளி (Velli). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

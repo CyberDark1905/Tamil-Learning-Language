@@ -1,0 +1,69 @@
+{
+  "id": "u13",
+  "order": 13,
+  "title": "Work & jobs",
+  "titleTamil": "வேலை",
+  "stage": "A2",
+  "description": "Jobs, the office, can / can’t, and getting things done.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u13-velai","tamilRoman":"Velai","tamilScript":"வேலை","english":"Work / job","pronunciation":"VAY-lai","variant":"my","notes":"Also means \"task\": \"Enakku niraiya velai irukku\" = I have lots of work.","example":{"tamilRoman":"Naan oru kadaila velai seiren.","tamilScript":"நான் ஒரு கடையில வேலை செய்றேன்.","english":"I work in a shop.","usage":"\"Velai seiren\" = I work. Place + \"-la\" says where."}},
+    {"id":"u13-enna-velai","tamilRoman":"Neenga enna velai seireenga?","tamilScript":"நீங்க என்ன வேலை செய்றீங்க?","english":"What do you do for work? (polite)","pronunciation":"NEEN-ga EN-na VAY-lai SEY-reen-ga?","variant":"my","example":{"tamilRoman":"Unga appa enna velai seiraanga?","tamilScript":"உங்க அப்பா என்ன வேலை செய்றாங்க?","english":"What does your father do?","usage":"A normal getting-to-know-you question in Malaysia. \"-raanga\" is the respectful ending for elders."}},
+    {"id":"u13-aasiriyar","tamilRoman":"Aasiriyar","tamilScript":"ஆசிரியர்","english":"Teacher","pronunciation":"AA-si-ri-yar","variant":"my","alsoHeard":"teacher / cikgu","example":{"tamilRoman":"En amma oru aasiriyar.","tamilScript":"என் அம்மா ஒரு ஆசிரியர்.","english":"My mother is a teacher.","usage":"Job titles need no \"is\": [person] oru [job]."}},
+    {"id":"u13-maruthuvar","tamilRoman":"Maruthuvar","tamilScript":"மருத்துவர்","english":"Doctor","pronunciation":"MA-ruth-thu-var","variant":"my","alsoHeard":"doctor","example":{"tamilRoman":"Avanga oru maruthuvar.","tamilScript":"அவங்க ஒரு மருத்துவர்.","english":"She is a doctor.","usage":"Use \"avanga\" (respectful) when talking about a doctor."}},
+    {"id":"u13-aluvalagam","tamilRoman":"Aluvalagam","tamilScript":"அலுவலகம்","english":"Office","pronunciation":"a-LU-va-la-gam","variant":"my","alsoHeard":"office","example":{"tamilRoman":"Naan ettu manikku aluvalagathukku poren.","tamilScript":"நான் எட்டு மணிக்கு அலுவலகத்துக்கு போறேன்.","english":"I go to the office at eight.","usage":"Words ending in -am take \"-athukku\" for \"to\": aluvalagam → aluvalagathukku."}},
+    {"id":"u13-mudhalaali","tamilRoman":"Mudhalaali","tamilScript":"முதலாளி","english":"Boss / owner","pronunciation":"mu-dha-LAA-li","variant":"my","alsoHeard":"boss / towkay","example":{"tamilRoman":"En mudhalaali romba nallavar.","tamilScript":"என் முதலாளி ரொம்ப நல்லவர்.","english":"My boss is very kind.","usage":"\"Nallavar\" = a good/kind person (respectful)."}},
+    {"id":"u13-sambalam","tamilRoman":"Sambalam","tamilScript":"சம்பளம்","english":"Salary","pronunciation":"SAM-ba-lam","variant":"my","alsoHeard":"gaji","example":{"tamilRoman":"Sambalam maasa kadaisila varum.","tamilScript":"சம்பளம் மாச கடைசியில வரும்.","english":"The salary comes at the end of the month.","usage":"Money \"comes\" (varum) in Tamil, like rain."}},
+    {"id":"u13-mudinjidhu","tamilRoman":"Velai mudinjidhu","tamilScript":"வேலை முடிஞ்சுது","english":"Work is finished","pronunciation":"VAY-lai mu-DIN-ji-dhu","variant":"my","notes":"\"Mudinjidhu\" = it has finished. Works for anything: padam mudinjidhu = the movie is over.","example":{"tamilRoman":"Velai mudinjidhu, veettukku polaam!","tamilScript":"வேலை முடிஞ்சுது, வீட்டுக்கு போலாம்!","english":"Work's done, let's go home!","usage":"Announce the end of something, then say what's next."}},
+    {"id":"u13-viduppu","tamilRoman":"Naalaikku viduppu","tamilScript":"நாளைக்கு விடுப்பு","english":"Tomorrow I'm off (on leave)","pronunciation":"NAA-laik-ku vi-DUP-pu","variant":"my","alsoHeard":"leave / cuti","example":{"tamilRoman":"Naalaikku viduppu, naan Ipoh-kku poren.","tamilScript":"நாளைக்கு விடுப்பு, நான் ஈப்போக்கு போறேன்.","english":"I'm off tomorrow, I'm going to Ipoh.","usage":"\"Viduppu\" = leave, a day off or a holiday."}},
+    {"id":"u13-udhavi","tamilRoman":"Udhavi pannunga","tamilScript":"உதவி பண்ணுங்க","english":"Please help","pronunciation":"U-dha-vi PAN-nun-ga","variant":"my","alsoHeard":"tolong","example":{"tamilRoman":"Konjam udhavi pannunga, idhu romba kanam.","tamilScript":"கொஞ்சம் உதவி பண்ணுங்க, இது ரொம்ப கனம்.","english":"Please help a bit, this is very heavy.","usage":"\"Udhavi\" = help. \"Udhavi pannunga\" is the polite request."}},
+    {"id":"u13-mudiyumaa","tamilRoman":"Mudiyumaa?","tamilScript":"முடியுமா?","english":"Can you? / Is it possible?","pronunciation":"mu-DI-yu-maa?","variant":"my","notes":"Verb + \"-a\" + mudiyumaa = can you [verb]?","example":{"tamilRoman":"Naalaikku vara mudiyumaa?","tamilScript":"நாளைக்கு வர முடியுமா?","english":"Can you come tomorrow?","usage":"Polite way to ask if someone is able to do something."}},
+    {"id":"u13-mudiyum","tamilRoman":"Ennaala mudiyum","tamilScript":"என்னால முடியும்","english":"I can (do it)","pronunciation":"EN-naa-la mu-DI-yum","variant":"my","notes":"\"Ennaala\" = by me.","example":{"tamilRoman":"Kavalai padaadheenga, ennaala mudiyum.","tamilScript":"கவலைப்படாதீங்க, என்னால முடியும்.","english":"Don't worry, I can do it.","usage":"A confident yes."}},
+    {"id":"u13-mudiyaadhu","tamilRoman":"Ennaala mudiyaadhu","tamilScript":"என்னால முடியாது","english":"I can't","pronunciation":"EN-naa-la mu-DI-yaa-dhu","variant":"my","example":{"tamilRoman":"Mannichidunga, innaikku ennaala mudiyaadhu.","tamilScript":"மன்னிச்சிடுங்க, இன்னைக்கு என்னால முடியாது.","english":"Sorry, I can't today.","usage":"Soften it with \"mannichidunga\" first."}},
+    {"id":"u13-koottam","tamilRoman":"Koottam","tamilScript":"கூட்டம்","english":"Meeting (also: crowd)","pronunciation":"KOOT-tam","variant":"my","alsoHeard":"meeting","example":{"tamilRoman":"Moonu manikku koottam irukku.","tamilScript":"மூணு மணிக்கு கூட்டம் இருக்கு.","english":"There's a meeting at three.","usage":"\"[time]-kku [event] irukku\" = there's [event] at [time]."}},
+    {"id":"u13-mudikkanum","tamilRoman":"Idha seekiram mudikkanum","tamilScript":"இத சீக்கிரம் முடிக்கணும்","english":"This needs to be finished quickly","pronunciation":"I-dha SEEK-ki-ram mu-DIK-ka-num","variant":"my","example":{"tamilRoman":"Mudhalaali sonnaaru, idha innaikku mudikkanum.","tamilScript":"முதலாளி சொன்னாரு, இத இன்னைக்கு முடிக்கணும்.","english":"The boss said we must finish this today.","usage":"\"-anum\" again = must / need to."}},
+    {"id":"u13-pudhu-velai","tamilRoman":"Enakku pudhu velai kidaichidhu","tamilScript":"எனக்கு புது வேலை கிடைச்சுது","english":"I got a new job","pronunciation":"E-nak-ku PU-dhu VAY-lai ki-DAI-chi-dhu","variant":"my","notes":"\"Kidaichidhu\" = it was received. Things \"come to you\" in Tamil.","example":{"tamilRoman":"Nalla seidhi! Enakku pudhu velai kidaichidhu.","tamilScript":"நல்ல செய்தி! எனக்கு புது வேலை கிடைச்சுது.","english":"Good news! I got a new job.","usage":"Share good news, then expect \"vaazhthukkal!\" (congratulations)."}}
+  ],
+  "story": {
+    "title": "First day at the new job",
+    "setting": "Kavin starts work at an office in Cyberjaya. His boss, Mr. Suresh, welcomes him.",
+    "lines": [
+      {
+        "speaker": "Suresh",
+        "tamilRoman": "Vaanga Kavin! Ungalukku pudhu velai, vaazhthukkal.",
+        "tamilScript": "வாங்க கவின்! உங்களுக்கு புது வேலை, வாழ்த்துக்கள்.",
+        "english": "Welcome, Kavin! Congratulations on the new job."
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Nandri ayya. Naan enna seiyanum?",
+        "tamilScript": "நன்றி ஐயா. நான் என்ன செய்யணும்?",
+        "english": "Thank you, sir. What should I do?"
+      },
+      {
+        "speaker": "Suresh",
+        "tamilRoman": "Moonu manikku koottam irukku. Idha adhukku munnaadi mudikkanum.",
+        "tamilScript": "மூணு மணிக்கு கூட்டம் இருக்கு. இத அதுக்கு முன்னாடி முடிக்கணும்.",
+        "english": "There's a meeting at three. This must be finished before then."
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Seri, ennaala mudiyum.",
+        "tamilScript": "சரி, என்னால முடியும்.",
+        "english": "Okay, I can do it."
+      },
+      {
+        "speaker": "Suresh",
+        "tamilRoman": "Udhavi venumnaa, Priya-kitta kelunga.",
+        "tamilScript": "உதவி வேணும்னா, பிரியாகிட்ட கேளுங்க.",
+        "english": "If you need help, ask Priya."
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "(at 6pm) Velai mudinjidhu! Romba nallaa irundhudhu.",
+        "tamilScript": "வேலை முடிஞ்சுது! ரொம்ப நல்லா இருந்துது.",
+        "english": "(at 6pm) Work's done! It was really good."
+      }
+    ]
+  }
+}

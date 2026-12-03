@@ -1,0 +1,67 @@
+{
+  "id": "u10",
+  "order": 10,
+  "title": "Weather",
+  "titleTamil": "வானிலை",
+  "stage": "A1",
+  "description": "Hot sun, afternoon storms, floods: talk about Malaysian weather.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u10-veyil","tamilRoman":"Veyil","tamilScript":"வெயில்","english":"Sunshine / hot sun","pronunciation":"VE-yil","variant":"my","example":{"tamilRoman":"Veyil romba adhigam, kudai edunga.","tamilScript":"வெயில் ரொம்ப அதிகம், குடை எடுங்க.","english":"The sun is too strong, take an umbrella.","usage":"Malaysians use umbrellas for sun as well as rain!"}},
+    {"id":"u10-veyilaa","tamilRoman":"Romba veyilaa irukku","tamilScript":"ரொம்ப வெயிலா இருக்கு","english":"It's very sunny / scorching","pronunciation":"ROM-ba VE-yi-laa i-RUK-ku","variant":"my","notes":"[word]-aa irukku = it is [word]. Same pattern as rusiyaa irukku.","example":{"tamilRoman":"Innaikku romba veyilaa irukku.","tamilScript":"இன்னைக்கு ரொம்ப வெயிலா இருக்கு.","english":"It's very sunny today.","usage":"The Malaysian small talk opener."}},
+    {"id":"u10-soodaa","tamilRoman":"Romba soodaa irukku","tamilScript":"ரொம்ப சூடா இருக்கு","english":"It's very hot","pronunciation":"ROM-ba SOO-daa i-RUK-ku","variant":"my","example":{"tamilRoman":"Madhiyam romba soodaa irukku.","tamilScript":"மதியம் ரொம்ப சூடா இருக்கு.","english":"It's very hot in the afternoon.","usage":"Same \"soodaa\" as hot coffee: it's about temperature."}},
+    {"id":"u10-mazhai","tamilRoman":"Mazhai","tamilScript":"மழை","english":"Rain","pronunciation":"MA-zhai","variant":"my","notes":"ழ sound! Often softened to 'malai' in fast Malaysian speech.","example":{"tamilRoman":"Saayangaalam mazhai varum.","tamilScript":"சாயங்காலம் மழை வரும்.","english":"It will rain in the evening.","usage":"Rain \"comes\" (varum) in Tamil."}},
+    {"id":"u10-peyyudhu","tamilRoman":"Mazhai peyyudhu","tamilScript":"மழை பெய்யுது","english":"It's raining","pronunciation":"MA-zhai PEY-yu-dhu","variant":"my","notes":"Rain 'pours' (pey) in Tamil.","example":{"tamilRoman":"Veliya mazhai peyyudhu, ulla vaanga.","tamilScript":"வெளிய மழை பெய்யுது, உள்ள வாங்க.","english":"It's raining outside, come inside.","usage":"Present tense of rain: it is pouring right now."}},
+    {"id":"u10-varum","tamilRoman":"Mazhai varum","tamilScript":"மழை வரும்","english":"It's going to rain","pronunciation":"MA-zhai VA-rum","variant":"my","notes":"varum = will come. Rain comes in Tamil.","example":{"tamilRoman":"Vaanam iruttaa irukku, mazhai varum.","tamilScript":"வானம் இருட்டா இருக்கு, மழை வரும்.","english":"The sky is dark, it's going to rain.","usage":"Predict the weather. Very useful in the monsoon!"}},
+    {"id":"u10-kudai","tamilRoman":"Kudai","tamilScript":"குடை","english":"Umbrella","pronunciation":"KU-dai","variant":"my","example":{"tamilRoman":"En kudai enga?","tamilScript":"என் குடை எங்க?","english":"Where's my umbrella?","usage":"Same \"[thing] enga?\" pattern as \"saavi enga?\""}},
+    {"id":"u10-kudai-edunga","tamilRoman":"Kudai edunga","tamilScript":"குடை எடுங்க","english":"Take an umbrella","pronunciation":"KU-dai E-dun-ga","variant":"my","notes":"edunga = take (polite).","example":{"tamilRoman":"Mazhai varum, kudai edunga!","tamilScript":"மழை வரும், குடை எடுங்க!","english":"It's going to rain, take an umbrella!","usage":"What every amma says before you leave the house."}},
+    {"id":"u10-kulirudhu","tamilRoman":"Kulirudhu","tamilScript":"குளிருது","english":"It's cold / I feel cold","pronunciation":"KU-li-ru-dhu","variant":"my","notes":"You'll say this in Cameron Highlands, or in an office with strong air-con!","example":{"tamilRoman":"Inga romba kulirudhu!","tamilScript":"இங்க ரொம்ப குளிருது!","english":"It's really cold here!","usage":"In the highlands, or under a strong air-con."}},
+    {"id":"u10-kaathu","tamilRoman":"Kaathu","tamilScript":"காத்து","english":"Wind / breeze","pronunciation":"KAATH-thu","variant":"my","example":{"tamilRoman":"Jannala thirunga, kaathu varattum.","tamilScript":"ஜன்னல திறங்க, காத்து வரட்டும்.","english":"Open the window, let the breeze in.","usage":"\"-attum\" = let it: kaathu varattum = let the wind come."}},
+    {"id":"u10-idi","tamilRoman":"Idi","tamilScript":"இடி","english":"Thunder","pronunciation":"I-di","variant":"my","example":{"tamilRoman":"Idi satham kekkudhaa?","tamilScript":"இடி சத்தம் கேக்குதா?","english":"Can you hear the thunder?","usage":"\"Satham\" = sound / noise."}},
+    {"id":"u10-minnal","tamilRoman":"Minnal","tamilScript":"மின்னல்","english":"Lightning","pronunciation":"MIN-nal","variant":"my","example":{"tamilRoman":"Minnal adikkudhu, veliya poga venaam.","tamilScript":"மின்னல் அடிக்குது, வெளிய போக வேணாம்.","english":"There's lightning, don't go outside.","usage":"Lightning \"strikes\" (adikkudhu) in Tamil."}},
+    {"id":"u10-vaanam","tamilRoman":"Vaanam","tamilScript":"வானம்","english":"Sky","pronunciation":"VAA-nam","variant":"my","example":{"tamilRoman":"Vaanam romba azhagaa irukku.","tamilScript":"வானம் ரொம்ப அழகா இருக்கு.","english":"The sky is so beautiful.","usage":"Comment on a sunset."}},
+    {"id":"u10-megam","tamilRoman":"Megam","tamilScript":"மேகம்","english":"Cloud","pronunciation":"MAY-gam","variant":"my","example":{"tamilRoman":"Megam iruttaa irukku.","tamilScript":"மேகம் இருட்டா இருக்கு.","english":"The clouds are dark.","usage":"Dark clouds mean the afternoon storm is coming."}},
+    {"id":"u10-iruttaa","tamilRoman":"Vaanam iruttaa irukku","tamilScript":"வானம் இருட்டா இருக்கு","english":"The sky is dark","pronunciation":"VAA-nam I-rut-taa i-RUK-ku","variant":"my","example":{"tamilRoman":"Vaanam iruttaa irukku, seekiram veettukku polaam.","tamilScript":"வானம் இருட்டா இருக்கு, சீக்கிரம் வீட்டுக்கு போலாம்.","english":"The sky's dark, let's hurry home.","usage":"\"Iruttaa\" = dark. Also used for a dark room."}},
+    {"id":"u10-veliya","tamilRoman":"Veliya","tamilScript":"வெளிய","english":"Outside","pronunciation":"VE-li-ya","variant":"my","notes":"Opposite: ulla (inside), from 'ulla vaanga'.","example":{"tamilRoman":"Pillainga veliya vilaiyaadaraanga.","tamilScript":"பிள்ளைங்க வெளிய விளையாடுறாங்க.","english":"The kids are playing outside.","usage":"Opposite of \"ulla\" (inside)."}},
+    {"id":"u10-veliya-mazhaiyaa","tamilRoman":"Veliya mazhaiyaa?","tamilScript":"வெளிய மழையா?","english":"Is it raining outside?","pronunciation":"VE-li-ya MA-zhai-yaa?","variant":"my","example":{"tamilRoman":"Veliya mazhaiyaa? — Illa, veyil.","tamilScript":"வெளிய மழையா? — இல்ல, வெயில்.","english":"Is it raining outside? — No, it's sunny.","usage":"Noun + \"-aa\" makes a quick yes/no question."}},
+    {"id":"u10-nananjitten","tamilRoman":"Naan nananjitten","tamilScript":"நான் நனைஞ்சிட்டேன்","english":"I got soaked","pronunciation":"NAAN na-NAIN-jit-ten","variant":"my","example":{"tamilRoman":"Kudai illa, naan nananjitten!","tamilScript":"குடை இல்ல, நான் நனைஞ்சிட்டேன்!","english":"No umbrella, I got soaked!","usage":"The \"-tten\" ending again: it already happened, completely."}},
+    {"id":"u10-verkkudhu","tamilRoman":"Verkkudhu","tamilScript":"வேர்க்குது","english":"I'm sweating","pronunciation":"VAYRK-ku-dhu","variant":"my","example":{"tamilRoman":"Romba soodaa irukku, verkkudhu.","tamilScript":"ரொம்ப சூடா இருக்கு, வேர்க்குது.","english":"It's so hot, I'm sweating.","usage":"Like \"pasikkudhu\", it happens to you, so no \"naan\" is needed."}},
+    {"id":"u10-vellam","tamilRoman":"Vellam","tamilScript":"வெள்ளம்","english":"Flood","pronunciation":"VEL-lam","variant":"my","notes":"Sadly common in monsoon season (Nov–Jan).","example":{"tamilRoman":"Mazhaiyaala oorla vellam.","tamilScript":"மழையால ஊருல வெள்ளம்.","english":"Because of the rain, there's flooding in town.","usage":"\"-aala\" = because of: mazhaiyaala = because of the rain."}}
+  ],
+  "story": {
+    "title": "Afternoon storm",
+    "setting": "4pm in Penang. Karthik is about to leave the office; his colleague Uma looks out the window.",
+    "lines": [
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "Naan veettukku poren. Veliya mazhaiyaa?",
+        "tamilScript": "நான் வீட்டுக்கு போறேன். வெளிய மழையா?",
+        "english": "I'm going home. Is it raining outside?"
+      },
+      {
+        "speaker": "Uma",
+        "tamilRoman": "Innum illa. Aanaa vaanam iruttaa irukku.",
+        "tamilScript": "இன்னும் இல்ல. ஆனா வானம் இருட்டா இருக்கு.",
+        "english": "Not yet. But the sky is dark."
+      },
+      {
+        "speaker": "Uma",
+        "tamilRoman": "Idi, minnal… mazhai varum. Kudai edunga!",
+        "tamilScript": "இடி, மின்னல்… மழை வரும். குடை எடுங்க!",
+        "english": "Thunder, lightning… it's going to rain. Take an umbrella!"
+      },
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "Kaalaila romba veyilaa irundhudhu!",
+        "tamilScript": "காலையில ரொம்ப வெயிலா இருந்துது!",
+        "english": "It was so sunny this morning!"
+      },
+      {
+        "speaker": "Karthik",
+        "tamilRoman": "(later, at home) Aiyo, naan nananjitten!",
+        "tamilScript": "ஐயோ, நான் நனைஞ்சிட்டேன்!",
+        "english": "(later, at home) Oh no, I got soaked!"
+      }
+    ]
+  }
+}

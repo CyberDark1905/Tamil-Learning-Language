@@ -1,0 +1,71 @@
+{
+  "id": "u12",
+  "order": 12,
+  "title": "On the phone",
+  "titleTamil": "தொலைபேசி",
+  "stage": "A1",
+  "description": "Answer calls, ask for someone, say you'll call back, and survive a bad line.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u12-yaaru-pesradhu","tamilRoman":"Hello, yaaru pesuradhu?","tamilScript":"ஹலோ, யாரு பேசுறது?","english":"Hello, who's speaking?","pronunciation":"he-LO, YAA-ru PAY-su-ra-dhu?","variant":"my","notes":"'Hello' is universal on the phone. pesu = speak.","example":{"tamilRoman":"Hello? Yaaru pesuradhu? Kekkala.","tamilScript":"ஹலோ? யாரு பேசுறது? கேக்கல.","english":"Hello? Who's this? I can't hear.","usage":"Answer an unknown number this way."}},
+    {"id":"u12-pesuren","tamilRoman":"Naan Kumar pesuren","tamilScript":"நான் குமார் பேசுறேன்","english":"This is Kumar speaking","pronunciation":"NAAN ku-MAAR PAY-su-ren","variant":"my","notes":"Pattern: Naan [name] pesuren.","example":{"tamilRoman":"Vanakkam maamaa, naan Meena pesuren.","tamilScript":"வணக்கம் மாமா, நான் மீனா பேசுறேன்.","english":"Hello uncle, this is Meena speaking.","usage":"Say who you are right after the greeting."}},
+    {"id":"u12-irukkaangalaa","tamilRoman":"Amma irukkaangalaa?","tamilScript":"அம்மா இருக்காங்களா?","english":"Is Mum there?","pronunciation":"AM-maa i-RUK-kaan-ga-laa?","variant":"my","notes":"-aangalaa: the respectful 'are they there?'","example":{"tamilRoman":"Vanakkam, Appa irukkaangalaa?","tamilScript":"வணக்கம், அப்பா இருக்காங்களா?","english":"Hello, is Dad there?","usage":"Ask for an elder respectfully. For a friend: \"Ravi irukkaanaa?\""}},
+    {"id":"u12-avanga-illa","tamilRoman":"Avanga illa","tamilScript":"அவங்க இல்ல","english":"She/he isn't here","pronunciation":"A-van-ga IL-la","variant":"my","example":{"tamilRoman":"Avanga illa, kadaikku ponaanga.","tamilScript":"அவங்க இல்ல, கடைக்கு போனாங்க.","english":"She's not here, she went to the shop.","usage":"Say they're out, then where they went."}},
+    {"id":"u12-enna-vishayam","tamilRoman":"Enna vishayam?","tamilScript":"என்ன விஷயம்?","english":"What's up? / What's the matter?","pronunciation":"EN-na vi-SHA-yam?","variant":"my","example":{"tamilRoman":"Hello anne, enna vishayam?","tamilScript":"ஹலோ அண்ணே, என்ன விஷயம்?","english":"Hello brother, what's up?","usage":"Ask why someone is calling. Friendly, not rude."}},
+    {"id":"u12-kekkudhaa","tamilRoman":"Kekkudhaa?","tamilScript":"கேக்குதா?","english":"Can you hear me?","pronunciation":"KAYK-ku-dhaa?","variant":"my","example":{"tamilRoman":"Hello? Hello? Kekkudhaa?","tamilScript":"ஹலோ? ஹலோ? கேக்குதா?","english":"Hello? Hello? Can you hear me?","usage":"Bad signal? This is your line."}},
+    {"id":"u12-kekkala","tamilRoman":"Kekkala","tamilScript":"கேக்கல","english":"I can't hear (you)","pronunciation":"KAYK-ka-la","variant":"my","notes":"-ala = didn't / not. Like puriyala (don't understand).","example":{"tamilRoman":"Kekkala, sathamaa pesunga.","tamilScript":"கேக்கல, சத்தமா பேசுங்க.","english":"I can't hear you, speak louder.","usage":"Pair it with a request to speak louder."}},
+    {"id":"u12-sathamaa","tamilRoman":"Sathamaa pesunga","tamilScript":"சத்தமா பேசுங்க","english":"Please speak louder","pronunciation":"SATH-tha-maa PAY-sun-ga","variant":"my","example":{"tamilRoman":"Paattikku kaadhu kekkaadhu, sathamaa pesunga.","tamilScript":"பாட்டிக்கு காது கேக்காது, சத்தமா பேசுங்க.","english":"Grandma can't hear well, please speak up.","usage":"\"Sathamaa\" = loudly. Its opposite is \"medhuvaa\" (softly/slowly)."}},
+    {"id":"u12-thirumba","tamilRoman":"Thirumba sollunga","tamilScript":"திரும்ப சொல்லுங்க","english":"Please say that again","pronunciation":"thi-RUM-ba SOL-lun-ga","variant":"my","notes":"Pair with 'Konjam medhuvaa pesunga' from Unit 1.","example":{"tamilRoman":"Puriyala, thirumba sollunga.","tamilScript":"புரியல, திரும்ப சொல்லுங்க.","english":"I didn't understand, please say it again.","usage":"Your best friend as a learner, with \"konjam medhuvaa pesunga\"."}},
+    {"id":"u12-apparam-koopidunga","tamilRoman":"Apparam koopidunga","tamilScript":"அப்புறம் கூப்பிடுங்க","english":"Please call later","pronunciation":"AP-pu-ram KOOP-pi-dun-ga","variant":"my","notes":"koopidu = call.","example":{"tamilRoman":"Ippo velaiyaa irukken, apparam koopidunga.","tamilScript":"இப்போ வேலையா இருக்கேன், அப்புறம் கூப்பிடுங்க.","english":"I'm busy now, please call later.","usage":"Politely end a call when you can't talk."}},
+    {"id":"u12-koopiduren","tamilRoman":"Naan apparam koopiduren","tamilScript":"நான் அப்புறம் கூப்பிடுறேன்","english":"I'll call you later","pronunciation":"NAAN AP-pu-ram KOOP-pi-du-ren","variant":"my","notes":"Present tense used for the near future, very common in speech.","example":{"tamilRoman":"Saayangaalam koopiduren, seriyaa?","tamilScript":"சாயங்காலம் கூப்பிடுறேன், சரியா?","english":"I'll call you in the evening, okay?","usage":"\"Seriyaa?\" at the end = \"okay?\", checking they agree."}},
+    {"id":"u12-ellaarum","tamilRoman":"Ellaarum nallaa irukkaangalaa?","tamilScript":"எல்லாரும் நல்லா இருக்காங்களா?","english":"Is everyone well?","pronunciation":"EL-laa-rum NAL-laa i-RUK-kaan-ga-laa?","variant":"my","notes":"Asked in almost every family call.","example":{"tamilRoman":"Amma, ellaarum nallaa irukkaangalaa?","tamilScript":"அம்மா, எல்லாரும் நல்லா இருக்காங்களா?","english":"Mum, is everyone well?","usage":"Ask about the whole family at the start of a call home."}},
+    {"id":"u12-vareengalaa","tamilRoman":"Naalaikku vareengalaa?","tamilScript":"நாளைக்கு வறீங்களா?","english":"Are you coming tomorrow?","pronunciation":"NAA-laik-ku VA-reen-ga-laa?","variant":"my","example":{"tamilRoman":"Deepavalikku vareengalaa?","tamilScript":"தீபாவளிக்கு வறீங்களா?","english":"Are you coming for Deepavali?","usage":"Festival + \"-kku\" = for the festival."}},
+    {"id":"u12-kandippaa","tamilRoman":"Kandippaa","tamilScript":"கண்டிப்பா","english":"Definitely / For sure","pronunciation":"KAN-dip-paa","variant":"my","example":{"tamilRoman":"Naalaikku vareengalaa? — Kandippaa varen!","tamilScript":"நாளைக்கு வறீங்களா? — கண்டிப்பா வரேன்!","english":"Are you coming tomorrow? — Definitely!","usage":"A strong, warm yes."}},
+    {"id":"u12-solren","tamilRoman":"Naan solren","tamilScript":"நான் சொல்றேன்","english":"I'll tell (them)","pronunciation":"NAAN SOL-ren","variant":"my","notes":"As in: Amma-kitta solren = I'll tell Mum.","example":{"tamilRoman":"Seri, naan Appa-kitta solren.","tamilScript":"சரி, நான் அப்பாகிட்ட சொல்றேன்.","english":"Okay, I'll tell Dad.","usage":"Promise to pass on a message."}},
+    {"id":"u12-kitta","tamilRoman":"Amma-kitta sollunga","tamilScript":"அம்மாகிட்ட சொல்லுங்க","english":"Please tell Mum","pronunciation":"AM-maa-kit-ta SOL-lun-ga","variant":"my","notes":"-kitta = to / with (a person). Very spoken form.","example":{"tamilRoman":"Naan varen-nu Amma-kitta sollunga.","tamilScript":"நான் வரேன்னு அம்மாகிட்ட சொல்லுங்க.","english":"Tell Mum that I'm coming.","usage":"\"-nu\" after a sentence = \"that…\" (quoting it)."}},
+    {"id":"u12-velaiyaa","tamilRoman":"Ippo konjam velaiyaa irukken","tamilScript":"இப்போ கொஞ்சம் வேலையா இருக்கேன்","english":"I'm a bit busy now","pronunciation":"IP-po KON-jam VAY-lai-yaa i-RUK-ken","variant":"my","alsoHeard":"busy-aa irukken","notes":"velai = work. 'I'm in work'.","example":{"tamilRoman":"Mannichidunga, ippo konjam velaiyaa irukken. Apparam koopiduren.","tamilScript":"மன்னிச்சிடுங்க, இப்போ கொஞ்சம் வேலையா இருக்கேன். அப்புறம் கூப்பிடுறேன்.","english":"Sorry, I'm a bit busy now. I'll call you later.","usage":"Polite and complete: apologise, explain, promise to call back."}},
+    {"id":"u12-vechiduren","tamilRoman":"Seri, vechiduren","tamilScript":"சரி, வெச்சிடுறேன்","english":"Okay, I'll hang up now","pronunciation":"SE-ri, VECH-chi-du-ren","variant":"my","notes":"Literally 'I'll put (the phone) down'.","example":{"tamilRoman":"Seri amma, naalaikku paappom. Vechiduren!","tamilScript":"சரி அம்மா, நாளைக்கு பாப்போம். வெச்சிடுறேன்!","english":"Okay Mum, see you tomorrow. Hanging up now!","usage":"Announce it before hanging up. Ending a call abruptly feels rude."}}
+  ],
+  "story": {
+    "title": "Calling home",
+    "setting": "Arun, working in Singapore, calls his family home in Ipoh. His younger sister picks up.",
+    "lines": [
+      {
+        "speaker": "Thangachi",
+        "tamilRoman": "Hello, yaaru pesuradhu?",
+        "tamilScript": "ஹலோ, யாரு பேசுறது?",
+        "english": "Hello, who's speaking?"
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Naan Arun pesuren! Amma irukkaangalaa?",
+        "tamilScript": "நான் அருண் பேசுறேன்! அம்மா இருக்காங்களா?",
+        "english": "It's Arun! Is Mum there?"
+      },
+      {
+        "speaker": "Thangachi",
+        "tamilRoman": "Avanga illa, kovilukku ponaanga. Enna vishayam?",
+        "tamilScript": "அவங்க இல்ல, கோவிலுக்கு போனாங்க. என்ன விஷயம்?",
+        "english": "She's not here, she went to the temple. What's up?"
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Naan Deepavalikku varen! Kekkudhaa?",
+        "tamilScript": "நான் தீபாவளிக்கு வரேன்! கேக்குதா?",
+        "english": "I'm coming home for Deepavali! Can you hear me?"
+      },
+      {
+        "speaker": "Thangachi",
+        "tamilRoman": "Sema! Kandippaa Amma-kitta solren.",
+        "tamilScript": "செம! கண்டிப்பா அம்மாகிட்ட சொல்றேன்.",
+        "english": "Awesome! I'll definitely tell Mum."
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Seri, apparam koopiduren. Vechiduren!",
+        "tamilScript": "சரி, அப்புறம் கூப்பிடுறேன். வெச்சிடுறேன்!",
+        "english": "Okay, I'll call later. Hanging up now!"
+      }
+    ]
+  }
+}

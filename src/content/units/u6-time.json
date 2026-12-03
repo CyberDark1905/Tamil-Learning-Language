@@ -1,0 +1,78 @@
+{
+  "id": "u6",
+  "order": 6,
+  "title": "Time & days",
+  "titleTamil": "நேரம்",
+  "stage": "A0",
+  "description": "Today, tomorrow, times of day, telling the time and the days of the week.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u6-innaikku","tamilRoman":"Innaikku","tamilScript":"இன்னைக்கு","english":"Today","pronunciation":"IN-naik-ku","variant":"my","notes":"Formal: 'indru'. In speech everyone says innaikku.","example":{"tamilRoman":"Innaikku enna panreenga?","tamilScript":"இன்னைக்கு என்ன பண்றீங்க?","english":"What are you doing today?","usage":"Time words usually come first in the sentence."}},
+    {"id":"u6-naalaikku","tamilRoman":"Naalaikku","tamilScript":"நாளைக்கு","english":"Tomorrow","pronunciation":"NAA-laik-ku","variant":"my","example":{"tamilRoman":"Naalaikku kovilukku poren.","tamilScript":"நாளைக்கு கோவிலுக்கு போறேன்.","english":"I'm going to the temple tomorrow.","usage":"With \"naalaikku\", the present tense (\"poren\") is often used for plans."}},
+    {"id":"u6-nethu","tamilRoman":"Nethu","tamilScript":"நேத்து","english":"Yesterday","pronunciation":"NAYTH-thu","variant":"my","example":{"tamilRoman":"Nethu naan kadaikku ponen.","tamilScript":"நேத்து நான் கடைக்கு போனேன்.","english":"Yesterday I went to the shop.","usage":"Use with past tense verbs (ending -nen / -dhen)."}},
+    {"id":"u6-ippo","tamilRoman":"Ippo","tamilScript":"இப்போ","english":"Now","pronunciation":"IP-po","variant":"my","notes":"Ippo (now) and eppo (when). Same i-/e- pattern as idhu/endha.","example":{"tamilRoman":"Ippo mani enna?","tamilScript":"இப்போ மணி என்ன?","english":"What time is it now?","usage":"Put \"ippo\" first to mean \"right now\"."}},
+    {"id":"u6-apparam","tamilRoman":"Apparam","tamilScript":"அப்புறம்","english":"Later / Then / After that","pronunciation":"AP-pu-ram","variant":"my","notes":"Often shortened to 'apram'.","example":{"tamilRoman":"Ippo illa, apparam.","tamilScript":"இப்போ இல்ல, அப்புறம்.","english":"Not now, later.","usage":"Also means \"and then…\" when telling a story, and \"so, what else?\" in chat."}},
+    {"id":"u6-kaalaila","tamilRoman":"Kaalaila","tamilScript":"காலையில","english":"In the morning","pronunciation":"KAA-lai-la","variant":"my","notes":"Kaalai = morning, + -la = in.","example":{"tamilRoman":"Kaalaila naan kaapi kudippen.","tamilScript":"காலையில நான் காபி குடிப்பேன்.","english":"I drink coffee in the morning.","usage":"For habits, Tamil often uses the future form (kudippen = I [usually] drink)."}},
+    {"id":"u6-madhiyam","tamilRoman":"Madhiyam","tamilScript":"மதியம்","english":"Afternoon / Midday","pronunciation":"MA-dhi-yam","variant":"my","example":{"tamilRoman":"Madhiyam saappaadu saapteengalaa?","tamilScript":"மதியம் சாப்பாடு சாப்டீங்களா?","english":"Have you had lunch?","usage":"\"Madhiyam saappaadu\" = lunch (midday meal)."}},
+    {"id":"u6-saayangaalam","tamilRoman":"Saayangaalam","tamilScript":"சாயங்காலம்","english":"Evening","pronunciation":"SAA-yan-gaa-lam","variant":"my","example":{"tamilRoman":"Saayangaalam paappom.","tamilScript":"சாயங்காலம் பாப்போம்.","english":"See you in the evening.","usage":"Evening is roughly 4pm to 7pm."}},
+    {"id":"u6-raathiri","tamilRoman":"Raathiri","tamilScript":"ராத்திரி","english":"Night","pronunciation":"RAATH-thi-ri","variant":"my","example":{"tamilRoman":"Raathiri enna saappaadu?","tamilScript":"ராத்திரி என்ன சாப்பாடு?","english":"What's for dinner?","usage":"\"Raathiri saappaadu\" = dinner."}},
+    {"id":"u6-mani-enna","tamilRoman":"Mani enna?","tamilScript":"மணி என்ன?","english":"What time is it?","pronunciation":"MA-ni EN-na?","variant":"my","notes":"Mani = hour / o'clock (literally 'bell').","example":{"tamilRoman":"Mannichidunga, mani enna?","tamilScript":"மன்னிச்சிடுங்க, மணி என்ன?","english":"Excuse me, what time is it?","usage":"Start with \"mannichidunga\" when asking a stranger."}},
+    {"id":"u6-moonu-mani","tamilRoman":"Moonu mani","tamilScript":"மூணு மணி","english":"Three o'clock","pronunciation":"MOO-nu MA-ni","variant":"my","notes":"Pattern: [number] mani. Anju mani = 5 o'clock.","example":{"tamilRoman":"Ippo moonu mani.","tamilScript":"இப்போ மூணு மணி.","english":"It's three o'clock now.","usage":"Number + \"mani\" tells the hour."}},
+    {"id":"u6-moonarai","tamilRoman":"Moonarai mani","tamilScript":"மூணரை மணி","english":"Half past three (3:30)","pronunciation":"MOO-na-rai MA-ni","variant":"my","notes":"arai = half. Moonu + arai joins into moonarai.","example":{"tamilRoman":"Moonarai manikku vaanga.","tamilScript":"மூணரை மணிக்கு வாங்க.","english":"Come at half past three.","usage":"Add \"-kku\" to the time to mean \"at\": anju manikku = at five."}},
+    {"id":"u6-naal","tamilRoman":"Naal","tamilScript":"நாள்","english":"Day","pronunciation":"NAAL","variant":"my","example":{"tamilRoman":"Innaikku nalla naal.","tamilScript":"இன்னைக்கு நல்ல நாள்.","english":"Today is a good day.","usage":"\"Nalla naal\" also means an auspicious day for weddings or ceremonies."}},
+    {"id":"u6-vaaram","tamilRoman":"Vaaram","tamilScript":"வாரம்","english":"Week","pronunciation":"VAA-ram","variant":"my","example":{"tamilRoman":"Adutha vaaram paappom.","tamilScript":"அடுத்த வாரம் பாப்போம்.","english":"See you next week.","usage":"\"Adutha\" = next. Adutha vaaram, adutha maasam."}},
+    {"id":"u6-maasam","tamilRoman":"Maasam","tamilScript":"மாசம்","english":"Month","pronunciation":"MAA-sam","variant":"my","example":{"tamilRoman":"Adutha maasam Deepavali.","tamilScript":"அடுத்த மாசம் தீபாவளி.","english":"Deepavali is next month.","usage":"Used for months and also \"per month\": maasam aayiram velli = RM1000 a month."}},
+    {"id":"u6-varusham","tamilRoman":"Varusham","tamilScript":"வருஷம்","english":"Year","pronunciation":"VA-ru-sham","variant":"my","example":{"tamilRoman":"Naan rendu varushamaa Tamil kathukkiren.","tamilScript":"நான் ரெண்டு வருஷமா தமிழ் கத்துக்கிறேன்.","english":"I've been learning Tamil for two years.","usage":"Add \"-aa\" to a time length to mean \"for\": rendu varushamaa = for two years."}},
+    {"id":"u6-nyaayiru","tamilRoman":"Nyaayiru","tamilScript":"ஞாயிறு","english":"Sunday","pronunciation":"NYAA-yi-ru","variant":"my","notes":"Add 'kizhamai' (day) for the full form: Nyaayiru kizhamai.","example":{"tamilRoman":"Nyaayiru kizhamai kovilukku poren.","tamilScript":"ஞாயிறு கிழமை கோவிலுக்கு போறேன்.","english":"I'm going to the temple on Sunday.","usage":"Days often take \"kizhamai\" (day) after them in full sentences."}},
+    {"id":"u6-thingal","tamilRoman":"Thingal","tamilScript":"திங்கள்","english":"Monday","pronunciation":"THIN-gal","variant":"my","example":{"tamilRoman":"Thingal kizhamai velaikku poren.","tamilScript":"திங்கள் கிழமை வேலைக்கு போறேன்.","english":"I'm going to work on Monday.","usage":"Day + kizhamai at the start sets when it happens."}},
+    {"id":"u6-sevvaai","tamilRoman":"Sevvaai","tamilScript":"செவ்வாய்","english":"Tuesday","pronunciation":"SEV-vaai","variant":"my","example":{"tamilRoman":"Sevvaai kizhamai paappom.","tamilScript":"செவ்வாய் கிழமை பாப்போம்.","english":"See you on Tuesday.","usage":"Sevvaai is also the planet Mars."}},
+    {"id":"u6-budhan","tamilRoman":"Budhan","tamilScript":"புதன்","english":"Wednesday","pronunciation":"BU-dhan","variant":"my","example":{"tamilRoman":"Budhan kizhamai santhai irukku.","tamilScript":"புதன் கிழமை சந்தை இருக்கு.","english":"There's a market on Wednesday.","usage":"\"Irukku\" here means \"there is / it happens\"."}},
+    {"id":"u6-viyaazhan","tamilRoman":"Viyaazhan","tamilScript":"வியாழன்","english":"Thursday","pronunciation":"vi-YAA-zhan","variant":"my","example":{"tamilRoman":"Viyaazhan kizhamai naan varen.","tamilScript":"வியாழன் கிழமை நான் வரேன்.","english":"I'll come on Thursday.","usage":"Present tense \"varen\" is used for a planned future."}},
+    {"id":"u6-velli-day","tamilRoman":"Velli kizhamai","tamilScript":"வெள்ளிக்கிழமை","english":"Friday","pronunciation":"VEL-li KI-zha-mai","variant":"my","notes":"Same word as ringgit (velli)! Context or 'kizhamai' tells you which.","example":{"tamilRoman":"Velli kizhamai kovilukku polaam.","tamilScript":"வெள்ளிக் கிழமை கோவிலுக்கு போலாம்.","english":"Let's go to the temple on Friday.","usage":"Friday is a popular temple day. \"Kizhamai\" tells you it's the day, not ringgit."}},
+    {"id":"u6-sani","tamilRoman":"Sani","tamilScript":"சனி","english":"Saturday","pronunciation":"SA-ni","variant":"my","example":{"tamilRoman":"Sani, Nyaayiru velai illa.","tamilScript":"சனி, ஞாயிறு வேலை இல்ல.","english":"No work on Saturday and Sunday.","usage":"Days can be listed without \"kizhamai\" in casual speech."}},
+    {"id":"u6-seekiram","tamilRoman":"Seekiram vaanga","tamilScript":"சீக்கிரம் வாங்க","english":"Come quickly / Come early","pronunciation":"SEEK-ki-ram VAAN-ga","variant":"my","example":{"tamilRoman":"Saappaadu thayaar, seekiram vaanga!","tamilScript":"சாப்பாடு தயார், சீக்கிரம் வாங்க!","english":"Food is ready, come quickly!","usage":"\"Seekiram\" = quickly or early. Very common from parents!"}},
+    {"id":"u6-paappom","tamilRoman":"Naalaikku paappom","tamilScript":"நாளைக்கு பாப்போம்","english":"See you tomorrow","pronunciation":"NAA-laik-ku PAAP-pom","variant":"my","notes":"Paappom = we'll see (each other).","example":{"tamilRoman":"Seri, naalaikku paappom!","tamilScript":"சரி, நாளைக்கு பாப்போம்!","english":"Okay, see you tomorrow!","usage":"A friendly goodbye when you'll meet again. Swap in any time word."}}
+  ],
+  "story": {
+    "title": "Making plans for the weekend",
+    "setting": "Two friends, Divya and Hema, chat after a Friday class in Seremban.",
+    "lines": [
+      {
+        "speaker": "Divya",
+        "tamilRoman": "Naalaikku Sani. Enna panreenga?",
+        "tamilScript": "நாளைக்கு சனி. என்ன பண்றீங்க?",
+        "english": "Tomorrow is Saturday. What are you doing?"
+      },
+      {
+        "speaker": "Hema",
+        "tamilRoman": "Kaalaila kovilukku poren. Madhiyam onnum illa.",
+        "tamilScript": "காலையில கோவிலுக்கு போறேன். மதியம் ஒன்னும் இல்ல.",
+        "english": "In the morning I'm going to the temple. Nothing in the afternoon."
+      },
+      {
+        "speaker": "Divya",
+        "tamilRoman": "Saappidalaam? Moonu mani?",
+        "tamilScript": "சாப்பிடலாம்? மூணு மணி?",
+        "english": "Shall we eat together? Three o'clock?"
+      },
+      {
+        "speaker": "Hema",
+        "tamilRoman": "Moonarai mani, seriyaa?",
+        "tamilScript": "மூணரை மணி, சரியா?",
+        "english": "Half past three, okay?"
+      },
+      {
+        "speaker": "Divya",
+        "tamilRoman": "Seri! Seekiram vaanga.",
+        "tamilScript": "சரி! சீக்கிரம் வாங்க.",
+        "english": "Okay! Come on time."
+      },
+      {
+        "speaker": "Hema",
+        "tamilRoman": "Seri, naalaikku paappom!",
+        "tamilScript": "சரி, நாளைக்கு பாப்போம்!",
+        "english": "Okay, see you tomorrow!"
+      }
+    ]
+  }
+}

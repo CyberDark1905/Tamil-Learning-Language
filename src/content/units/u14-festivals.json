@@ -1,0 +1,69 @@
+{
+  "id": "u14",
+  "order": 14,
+  "title": "Festivals & greetings",
+  "titleTamil": "பண்டிகை",
+  "stage": "A2",
+  "description": "Deepavali, Pongal, Thaipusam: greetings, food and customs.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u14-pandigai","tamilRoman":"Pandigai","tamilScript":"பண்டிகை","english":"Festival","pronunciation":"PAN-di-gai","variant":"my","example":{"tamilRoman":"Enakku romba pidicha pandigai Deepavali.","tamilScript":"எனக்கு ரொம்ப பிடிச்ச பண்டிகை தீபாவளி.","english":"My favourite festival is Deepavali.","usage":"\"Romba pidicha\" before a noun = favourite (most liked)."}},
+    {"id":"u14-vaazhthukkal","tamilRoman":"Vaazhthukkal!","tamilScript":"வாழ்த்துக்கள்!","english":"Congratulations! / Best wishes!","pronunciation":"VAAZH-thuk-kal!","variant":"my","notes":"Works for any happy occasion: a new job, a wedding, exams passed.","example":{"tamilRoman":"Pudhu velaikku vaazhthukkal!","tamilScript":"புது வேலைக்கு வாழ்த்துக்கள்!","english":"Congratulations on the new job!","usage":"[occasion] + \"-kku vaazhthukkal\" = congrats on [occasion]."}},
+    {"id":"u14-deepavali","tamilRoman":"Deepavali vaazhthukkal!","tamilScript":"தீபாவளி வாழ்த்துக்கள்!","english":"Happy Deepavali!","pronunciation":"dee-PAA-va-li VAAZH-thuk-kal!","variant":"my","alsoHeard":"Happy Deepavali","example":{"tamilRoman":"Maamaa, Deepavali vaazhthukkal!","tamilScript":"மாமா, தீபாவளி வாழ்த்துக்கள்!","english":"Uncle, Happy Deepavali!","usage":"The greeting for everyone you meet on Deepavali day."}},
+    {"id":"u14-ungalukkum","tamilRoman":"Ungalukkum!","tamilScript":"உங்களுக்கும்!","english":"To you too! / Same to you!","pronunciation":"UN-ga-luk-kum!","variant":"my","example":{"tamilRoman":"Deepavali vaazhthukkal! — Nandri, ungalukkum!","tamilScript":"தீபாவளி வாழ்த்துக்கள்! — நன்றி, உங்களுக்கும்!","english":"Happy Deepavali! — Thanks, same to you!","usage":"The reply to any festival greeting."}},
+    {"id":"u14-pongal","tamilRoman":"Pongal vaazhthukkal!","tamilScript":"பொங்கல் வாழ்த்துக்கள்!","english":"Happy Pongal! (harvest festival, January)","pronunciation":"PON-gal VAAZH-thuk-kal!","variant":"my","example":{"tamilRoman":"Pongalo pongal!","tamilScript":"பொங்கலோ பொங்கல்!","english":"Pongal! (shouted when the pot boils over)","usage":"Families shout this together when the sweet rice pot boils over. It means plenty for the year."}},
+    {"id":"u14-pirandhanaal","tamilRoman":"Pirandhanaal vaazhthukkal!","tamilScript":"பிறந்தநாள் வாழ்த்துக்கள்!","english":"Happy birthday!","pronunciation":"pi-RAN-dha-naal VAAZH-thuk-kal!","variant":"my","alsoHeard":"Happy birthday","example":{"tamilRoman":"Akka, pirandhanaal vaazhthukkal!","tamilScript":"அக்கா, பிறந்தநாள் வாழ்த்துக்கள்!","english":"Happy birthday, sister!","usage":"\"Pirandha naal\" = the day (you were) born."}},
+    {"id":"u14-puthaandu","tamilRoman":"Puthaandu vaazhthukkal!","tamilScript":"புத்தாண்டு வாழ்த்துக்கள்!","english":"Happy (Tamil) New Year!","pronunciation":"puth-THAAN-du VAAZH-thuk-kal!","variant":"my","notes":"Tamil New Year falls in mid-April (the month of Chithirai).","example":{"tamilRoman":"Chithirai maasam Tamil puthaandu.","tamilScript":"சித்திரை மாசம் தமிழ் புத்தாண்டு.","english":"Tamil New Year is in the month of Chithirai.","usage":"Also used on 1 January."}},
+    {"id":"u14-vilakku","tamilRoman":"Vilakku yetrunga","tamilScript":"விளக்கு ஏத்துங்க","english":"Light the oil lamp","pronunciation":"VI-lak-ku YAYT-trun-ga","variant":"my","example":{"tamilRoman":"Deepavali kaalaila vilakku yetrunga.","tamilScript":"தீபாவளி காலையில விளக்கு ஏத்துங்க.","english":"Light the oil lamps on Deepavali morning.","usage":"Deepavali is the festival of lights, so lamps (vilakku) are lit everywhere."}},
+    {"id":"u14-pudhu-thuni","tamilRoman":"Pudhu thuni","tamilScript":"புது துணி","english":"New clothes","pronunciation":"PU-dhu THU-ni","variant":"my","alsoHeard":"baju baru","example":{"tamilRoman":"Deepavalikku pudhu thuni vaangunen.","tamilScript":"தீபாவளிக்கு புது துணி வாங்குனேன்.","english":"I bought new clothes for Deepavali.","usage":"Wearing new clothes on festival morning is a must."}},
+    {"id":"u14-palagaaram","tamilRoman":"Palagaaram","tamilScript":"பலகாரம்","english":"Festive snacks / sweets","pronunciation":"pa-la-GAA-ram","variant":"my","notes":"Murukku, adhirasam, laddu…","example":{"tamilRoman":"Amma niraiya palagaaram senjaanga.","tamilScript":"அம்மா நிறைய பலகாரம் செஞ்சாங்க.","english":"Mum made lots of festive snacks.","usage":"\"Niraiya\" = lots. \"Senjaanga\" = (she) made (respectful)."}},
+    {"id":"u14-pattaasu","tamilRoman":"Pattaasu","tamilScript":"பட்டாசு","english":"Firecrackers","pronunciation":"PAT-taa-su","variant":"my","alsoHeard":"mercun","example":{"tamilRoman":"Raathiri pattaasu vedikkalaam.","tamilScript":"ராத்திரி பட்டாசு வெடிக்கலாம்.","english":"Let's set off firecrackers tonight.","usage":"Crackers \"burst\" (vedi) in Tamil."}},
+    {"id":"u14-kolam","tamilRoman":"Vaasalla kolam podunga","tamilScript":"வாசல்ல கோலம் போடுங்க","english":"Draw a kolam at the entrance","pronunciation":"VAA-sal-la KO-lam PO-dun-ga","variant":"my","notes":"Kolam: patterns drawn with rice flour or coloured powder.","example":{"tamilRoman":"Pongalukku vaasalla periya kolam pottom.","tamilScript":"பொங்கலுக்கு வாசல்ல பெரிய கோலம் போட்டோம்.","english":"We drew a big kolam at the entrance for Pongal.","usage":"Kolams are \"put\" (podu) in Tamil, the same verb as switching on the light."}},
+    {"id":"u14-thaipusam","tamilRoman":"Thaipusathukku Bathu Malaikku polaam","tamilScript":"தைப்பூசத்துக்கு பத்து மலைக்கு போலாம்","english":"Let's go to Batu Caves for Thaipusam","pronunciation":"thai-POO-sath-thuk-ku BATH-thu MA-laik-ku PO-laam","variant":"my","alsoHeard":"Batu Caves","notes":"\"Bathu Malai\" is the Tamil name for Batu Caves.","example":{"tamilRoman":"Thaipusathukku naan Bathu Malaikku nadandhu ponen.","tamilScript":"தைப்பூசத்துக்கு நான் பத்து மலைக்கு நடந்து போனேன்.","english":"For Thaipusam I walked to Batu Caves.","usage":"Many devotees walk all night to Batu Caves."}},
+    {"id":"u14-kaavadi","tamilRoman":"Kaavadi","tamilScript":"காவடி","english":"Kavadi (offering carried at Thaipusam)","pronunciation":"KAA-va-di","variant":"my","example":{"tamilRoman":"En annan kaavadi edukkaraaru.","tamilScript":"என் அண்ணன் காவடி எடுக்கறாரு.","english":"My elder brother carries a kavadi.","usage":"Kavadi is \"taken up\" (edu) as a vow to Lord Murugan."}},
+    {"id":"u14-saami","tamilRoman":"Saami kumbidalaam","tamilScript":"சாமி கும்பிடலாம்","english":"Let's pray","pronunciation":"SAA-mi KUM-bi-da-laam","variant":"my","notes":"\"Saami\" = God, \"kumbidu\" = to pray with folded hands.","example":{"tamilRoman":"Kovilukku poi saami kumbidalaam.","tamilScript":"கோவிலுக்கு போய் சாமி கும்பிடலாம்.","english":"Let's go to the temple and pray.","usage":"\"Poi\" = having gone. Chains two actions: go, then pray."}},
+    {"id":"u14-virundhu","tamilRoman":"Virundhu","tamilScript":"விருந்து","english":"Feast / party for guests","pronunciation":"VI-run-dhu","variant":"my","alsoHeard":"open house","example":{"tamilRoman":"Deepavali virundhukku vaanga!","tamilScript":"தீபாவளி விருந்துக்கு வாங்க!","english":"Come to our Deepavali feast!","usage":"The Tamil way to invite people to an \"open house\"."}}
+  ],
+  "story": {
+    "title": "Deepavali morning",
+    "setting": "Deepavali in Klang. Meena visits her neighbour, Maamaa Raju, early in the morning.",
+    "lines": [
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Maamaa, Deepavali vaazhthukkal!",
+        "tamilScript": "மாமா, தீபாவளி வாழ்த்துக்கள்!",
+        "english": "Uncle, Happy Deepavali!"
+      },
+      {
+        "speaker": "Raju",
+        "tamilRoman": "Nandri ma, ungalukkum! Pudhu thuni romba azhagaa irukku.",
+        "tamilScript": "நன்றி மா, உங்களுக்கும்! புது துணி ரொம்ப அழகா இருக்கு.",
+        "english": "Thanks dear, same to you! Your new clothes look lovely."
+      },
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Amma palagaaram kuduthu vittaanga. Murukku, adhirasam.",
+        "tamilScript": "அம்மா பலகாரம் குடுத்து விட்டாங்க. முறுக்கு, அதிரசம்.",
+        "english": "Mum sent some festive snacks. Murukku and adhirasam."
+      },
+      {
+        "speaker": "Raju",
+        "tamilRoman": "Aaha! Ulla vaanga. Vilakku yetthi, saami kumbidalaam.",
+        "tamilScript": "ஆஹா! உள்ள வாங்க. விளக்கு ஏத்தி, சாமி கும்பிடலாம்.",
+        "english": "Wow! Come in. Let's light the lamp and pray."
+      },
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Saayangaalam engal veettula virundhu. Kudumbathoda vaanga!",
+        "tamilScript": "சாயங்காலம் எங்க வீட்டுல விருந்து. குடும்பத்தோட வாங்க!",
+        "english": "There's a feast at our house this evening. Come with your family!"
+      },
+      {
+        "speaker": "Raju",
+        "tamilRoman": "Kandippaa varom!",
+        "tamilScript": "கண்டிப்பா வறோம்!",
+        "english": "We'll definitely come!"
+      }
+    ]
+  }
+}

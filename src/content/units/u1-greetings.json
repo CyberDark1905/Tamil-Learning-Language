@@ -1,0 +1,75 @@
+{
+  "id": "u1",
+  "order": 1,
+  "title": "Greetings & first words",
+  "titleTamil": "வணக்கம்",
+  "stage": "A0",
+  "description": "Say hello, ask how someone is, and the very Malaysian 'have you eaten?'",
+  "reviewed": false,
+  "cards": [
+    {"id":"u1-vanakkam","tamilRoman":"Vanakkam","tamilScript":"வணக்கம்","english":"Hello / Greetings","pronunciation":"va-NAK-kam","variant":"my","notes":"Respectful greeting, with palms together. Fine for anyone, any time of day.","example":{"tamilRoman":"Vanakkam paatti, eppadi irukkeenga?","tamilScript":"வணக்கம் பாட்டி, எப்படி இருக்கீங்க?","english":"Hello Grandma, how are you?","usage":"Say it first when you meet someone, often with palms together. Add their title after it (paatti, maamaa, akka)."}},
+    {"id":"u1-eppadi","tamilRoman":"Eppadi irukkeenga?","tamilScript":"எப்படி இருக்கீங்க?","english":"How are you? (polite)","pronunciation":"EP-pa-di i-RUK-keen-ga?","variant":"my","notes":"-eenga is the polite/plural ending. Use it with elders and people you don't know well.","example":{"tamilRoman":"Vanakkam akka, eppadi irukkeenga?","tamilScript":"வணக்கம் அக்கா, எப்படி இருக்கீங்க?","english":"Hello sister, how are you?","usage":"Ask it right after the greeting. With close friends the casual version is \"Eppadi irukka?\""}},
+    {"id":"u1-nallaa","tamilRoman":"Nallaa irukken","tamilScript":"நல்லா இருக்கேன்","english":"I'm fine / I'm well","pronunciation":"NAL-laa i-RUK-ken","variant":"my","example":{"tamilRoman":"Naan nallaa irukken, nandri.","tamilScript":"நான் நல்லா இருக்கேன், நன்றி.","english":"I'm fine, thank you.","usage":"The usual reply to \"Eppadi irukkeenga?\". Adding \"nandri\" makes it extra polite."}},
+    {"id":"u1-neenga","tamilRoman":"Neenga?","tamilScript":"நீங்க?","english":"And you? (polite)","pronunciation":"NEEN-ga?","variant":"my","notes":"Rising tone turns a single word into a question.","example":{"tamilRoman":"Nallaa irukken. Neenga?","tamilScript":"நல்லா இருக்கேன். நீங்க?","english":"I'm fine. And you?","usage":"After answering, bounce the question back with just \"Neenga?\" and a rising tone."}},
+    {"id":"u1-saapteengalaa","tamilRoman":"Saapteengalaa?","tamilScript":"சாப்டீங்களா?","english":"Have you eaten? (polite)","pronunciation":"SAAP-teen-ga-LAA?","variant":"my","notes":"In Malaysia this is as common as 'how are you?'. It's a warm greeting, not a lunch invitation.","example":{"tamilRoman":"Vanakkam maamaa, saapteengalaa?","tamilScript":"வணக்கம் மாமா, சாப்டீங்களா?","english":"Hello uncle, have you eaten?","usage":"A caring greeting for elders, any time of day. They will answer \"saapten\" or \"innum illa\"."}},
+    {"id":"u1-saaptiyaa","tamilRoman":"Saaptiyaa?","tamilScript":"சாப்டியா?","english":"Have you eaten? (casual)","pronunciation":"SAAP-ti-YAA?","variant":"my","notes":"For friends and younger people. Often heard as 'sapdiya'.","example":{"tamilRoman":"Thambi, saaptiyaa?","tamilScript":"தம்பி, சாப்டியா?","english":"Little brother, have you eaten?","usage":"Same question in casual form, for someone younger or a close friend. Never for elders."}},
+    {"id":"u1-saapten","tamilRoman":"Saapten","tamilScript":"சாப்டேன்","english":"I've eaten","pronunciation":"SAAP-ten","variant":"my","example":{"tamilRoman":"Aamaa, saapten. Neenga?","tamilScript":"ஆமா, சாப்டேன். நீங்க?","english":"Yes, I have eaten. And you?","usage":"The reply to \"saapteengalaa?\". Then politely ask them back."}},
+    {"id":"u1-innum-illa","tamilRoman":"Innum illa","tamilScript":"இன்னும் இல்ல","english":"Not yet","pronunciation":"IN-num IL-la","variant":"my","example":{"tamilRoman":"Innum illa, maamaa.","tamilScript":"இன்னும் இல்ல, மாமா.","english":"Not yet, uncle.","usage":"Answer to any \"have you…?\" question when you haven't done it yet. Expect them to tell you to go and eat!"}},
+    {"id":"u1-nandri","tamilRoman":"Nandri","tamilScript":"நன்றி","english":"Thank you","pronunciation":"NAN-dri","variant":"my","notes":"The 'ndr' is soft: the tongue taps the ridge behind the teeth.","example":{"tamilRoman":"Romba nandri, akka!","tamilScript":"ரொம்ப நன்றி, அக்கா!","english":"Thank you very much, sister!","usage":"\"Romba\" (very) in front makes it \"thanks a lot\". Use it with shopkeepers, hosts, anyone who helps you."}},
+    {"id":"u1-paravaalla","tamilRoman":"Paravaalla","tamilScript":"பரவால்ல","english":"It's okay / No problem","pronunciation":"pa-ra-VAAL-la","variant":"my","example":{"tamilRoman":"Mannichidunga! — Paravaalla.","tamilScript":"மன்னிச்சிடுங்க! — பரவால்ல.","english":"Sorry! — That's okay.","usage":"Reply when someone apologises or thanks you. It means \"no problem, don't worry\"."}},
+    {"id":"u1-seri","tamilRoman":"Seri","tamilScript":"சரி","english":"Okay / Alright","pronunciation":"SE-ri","variant":"my","notes":"The single 'r' is a light tap, like the 'tt' in American 'butter'.","example":{"tamilRoman":"Seri, poyittu varen.","tamilScript":"சரி, போயிட்டு வரேன்.","english":"Okay, I'll be off.","usage":"Use it to agree to something, or to wrap up a conversation before leaving."}},
+    {"id":"u1-aamaa","tamilRoman":"Aamaa","tamilScript":"ஆமா","english":"Yes","pronunciation":"AA-maa","variant":"my","example":{"tamilRoman":"Saapteengalaa? — Aamaa, saapten.","tamilScript":"சாப்டீங்களா? — ஆமா, சாப்டேன்.","english":"Have you eaten? — Yes, I have.","usage":"Say \"aamaa\" and then repeat the verb as the full answer. That sounds natural."}},
+    {"id":"u1-illa","tamilRoman":"Illa","tamilScript":"இல்ல","english":"No","pronunciation":"IL-la","variant":"my","example":{"tamilRoman":"Theriyumaa? — Illa, theriyaadhu.","tamilScript":"தெரியுமா? — இல்ல, தெரியாது.","english":"Do you know? — No, I don't.","usage":"\"Illa\" means no, and also \"there isn't\". Follow it with the negative verb."}},
+    {"id":"u1-unga-peru","tamilRoman":"Unga peru enna?","tamilScript":"உங்க பேரு என்ன?","english":"What is your name? (polite)","pronunciation":"UN-ga PAY-ru EN-na?","variant":"my","example":{"tamilRoman":"Vanakkam! Unga peru enna?","tamilScript":"வணக்கம்! உங்க பேரு என்ன?","english":"Hello! What's your name?","usage":"Polite way to ask a new person their name. With kids: \"Un peru enna?\""}},
+    {"id":"u1-en-peru","tamilRoman":"En peru Kumar","tamilScript":"என் பேரு குமார்","english":"My name is Kumar","pronunciation":"EN PAY-ru ku-MAAR","variant":"my","notes":"Swap in your own name: En peru ___.","example":{"tamilRoman":"Vanakkam, en peru Kumar. Unga peru enna?","tamilScript":"வணக்கம், என் பேரு குமார். உங்க பேரு என்ன?","english":"Hello, my name is Kumar. What's your name?","usage":"Introduce yourself, then ask theirs back. Put your own name in place of Kumar."}},
+    {"id":"u1-theriyum","tamilRoman":"Theriyum","tamilScript":"தெரியும்","english":"I know","pronunciation":"the-RI-yum","variant":"my","notes":"'th' is soft, with the tongue touching the back of the teeth, not like English 'the'.","example":{"tamilRoman":"Aamaa, enakku theriyum.","tamilScript":"ஆமா, எனக்கு தெரியும்.","english":"Yes, I know.","usage":"Tamil says \"to me it is known\": enakku theriyum. Also used for knowing a skill or language."}},
+    {"id":"u1-theriyaadhu","tamilRoman":"Theriyaadhu","tamilScript":"தெரியாது","english":"I don't know","pronunciation":"the-ri-YAA-dhu","variant":"my","example":{"tamilRoman":"Mannichidunga, enakku theriyaadhu.","tamilScript":"மன்னிச்சிடுங்க, எனக்கு தெரியாது.","english":"Sorry, I don't know.","usage":"Polite way to say you don't know, for example when asked for directions."}},
+    {"id":"u1-puriyala","tamilRoman":"Puriyala","tamilScript":"புரியல","english":"I don't understand","pronunciation":"pu-RI-ya-la","variant":"my","example":{"tamilRoman":"Mannichidunga, puriyala.","tamilScript":"மன்னிச்சிடுங்க, புரியல.","english":"Sorry, I don't understand.","usage":"Say this whenever someone speaks too fast. People will happily repeat or explain."}},
+    {"id":"u1-medhuvaa","tamilRoman":"Konjam medhuvaa pesunga","tamilScript":"கொஞ்சம் மெதுவா பேசுங்க","english":"Please speak a little slowly","pronunciation":"KON-jam ME-dhu-vaa PAY-sun-ga","variant":"my","notes":"Your most useful sentence as a learner!","example":{"tamilRoman":"Puriyala. Konjam medhuvaa pesunga.","tamilScript":"புரியல. கொஞ்சம் மெதுவா பேசுங்க.","english":"I don't understand. Please speak a bit slowly.","usage":"Pair it with \"puriyala\". The \"-unga\" ending keeps the request polite."}},
+    {"id":"u1-mannichidunga","tamilRoman":"Mannichidunga","tamilScript":"மன்னிச்சிடுங்க","english":"Sorry / Excuse me (polite)","pronunciation":"man-NI-chi-dun-ga","variant":"my","example":{"tamilRoman":"Mannichidunga, unga peru enna?","tamilScript":"மன்னிச்சிடுங்க, உங்க பேரு என்ன?","english":"Excuse me, what's your name?","usage":"Works both as \"sorry\" and as \"excuse me\" to get someone's attention."}},
+    {"id":"u1-poyittu-varen","tamilRoman":"Poyittu varen","tamilScript":"போயிட்டு வரேன்","english":"Bye (literally: I'll go and come back)","pronunciation":"POY-it-tu va-REN","variant":"my","notes":"Tamil speakers avoid saying just 'I'm going'. You promise to come back.","example":{"tamilRoman":"Seri amma, naan poyittu varen!","tamilScript":"சரி அம்மா, நான் போயிட்டு வரேன்!","english":"Okay Mum, I'm heading off!","usage":"Say it when leaving someone's home or your own. Just saying \"I'm going\" sounds abrupt in Tamil."}},
+    {"id":"u1-poyittu-vaanga","tamilRoman":"Poyittu vaanga","tamilScript":"போயிட்டு வாங்க","english":"Bye (to someone leaving, polite)","pronunciation":"POY-it-tu VAAN-ga","variant":"my","example":{"tamilRoman":"Seri, poyittu vaanga!","tamilScript":"சரி, போயிட்டு வாங்க!","english":"Okay, see you! (go and come back)","usage":"What the host says to the person leaving, as a reply to \"poyittu varen\"."}}
+  ],
+  "story": {
+    "title": "Morning at the neighbour's gate",
+    "setting": "Taman in Klang, 8am. Meena meets her older neighbour, Mr. Raju.",
+    "lines": [
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Vanakkam maamaa! Eppadi irukkeenga?",
+        "tamilScript": "வணக்கம் மாமா! எப்படி இருக்கீங்க?",
+        "english": "Hello uncle (maamaa)! How are you?"
+      },
+      {
+        "speaker": "Raju",
+        "tamilRoman": "Nallaa irukken. Neenga?",
+        "tamilScript": "நல்லா இருக்கேன். நீங்க?",
+        "english": "I'm well. And you?"
+      },
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Nallaa irukken. Saapteengalaa?",
+        "tamilScript": "நல்லா இருக்கேன். சாப்டீங்களா?",
+        "english": "I'm well. Have you eaten?"
+      },
+      {
+        "speaker": "Raju",
+        "tamilRoman": "Saapten. Neenga?",
+        "tamilScript": "சாப்டேன். நீங்க?",
+        "english": "I've eaten. You?"
+      },
+      {
+        "speaker": "Meena",
+        "tamilRoman": "Innum illa. Poyittu varen maamaa!",
+        "tamilScript": "இன்னும் இல்ல. போயிட்டு வரேன் மாமா!",
+        "english": "Not yet. Bye uncle!"
+      },
+      {
+        "speaker": "Raju",
+        "tamilRoman": "Seri, poyittu vaanga.",
+        "tamilScript": "சரி, போயிட்டு வாங்க.",
+        "english": "Okay, bye."
+      }
+    ]
+  }
+}

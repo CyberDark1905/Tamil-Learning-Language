@@ -1,0 +1,69 @@
+{
+  "id": "u16",
+  "order": 16,
+  "title": "Plans & invitations",
+  "titleTamil": "அழைப்பு",
+  "stage": "A2",
+  "description": "Invite people, accept or decline politely, and arrange where and when to meet.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u16-azhaippu","tamilRoman":"Azhaippu","tamilScript":"அழைப்பு","english":"Invitation","pronunciation":"a-ZHAIP-pu","variant":"my","alsoHeard":"invitation","example":{"tamilRoman":"Kalyaana azhaippu vandhudhu.","tamilScript":"கல்யாண அழைப்பு வந்துது.","english":"The wedding invitation arrived.","usage":"Invitations \"come\" (vandhudhu) in Tamil."}},
+    {"id":"u16-kalyaanam","tamilRoman":"Kalyaanam","tamilScript":"கல்யாணம்","english":"Wedding","pronunciation":"kal-YAA-nam","variant":"my","example":{"tamilRoman":"Adutha maasam en akka kalyaanam.","tamilScript":"அடுத்த மாசம் என் அக்கா கல்யாணம்.","english":"My sister's wedding is next month.","usage":"You met it in \"Kalyaanam aachaa?\" (Are you married?)."}},
+    {"id":"u16-saappida-vareengalaa","tamilRoman":"Engalooda saappida vareengalaa?","tamilScript":"எங்களோட சாப்பிட வறீங்களா?","english":"Will you come and eat with us?","pronunciation":"en-ga-LOO-da SAAP-pi-da VA-reen-ga-laa?","variant":"my","notes":"\"Engalooda\" = with us.","example":{"tamilRoman":"Nyaayiru engalooda saappida vareengalaa?","tamilScript":"ஞாயிறு எங்களோட சாப்பிட வறீங்களா?","english":"Will you come and eat with us on Sunday?","usage":"The classic Malaysian Tamil invitation, always about food!"}},
+    {"id":"u16-kudumbathoda","tamilRoman":"Kudumbathoda vaanga","tamilScript":"குடும்பத்தோட வாங்க","english":"Come with your family","pronunciation":"ku-DUM-bath-tho-da VAAN-ga","variant":"my","notes":"\"-oda\" = with.","example":{"tamilRoman":"Sani kizhamai virundhu, kudumbathoda vaanga!","tamilScript":"சனி கிழமை விருந்து, குடும்பத்தோட வாங்க!","english":"Saturday's the feast, come with your family!","usage":"Inviting the whole family is the polite norm."}},
+    {"id":"u16-vara-mudiyaadhu","tamilRoman":"Vara mudiyaadhu","tamilScript":"வர முடியாது","english":"I can't come","pronunciation":"VA-ra mu-DI-yaa-dhu","variant":"my","example":{"tamilRoman":"Mannichidunga, andha naal vara mudiyaadhu, velai irukku.","tamilScript":"மன்னிச்சிடுங்க, அந்த நாள் வர முடியாது, வேலை இருக்கு.","english":"Sorry, I can't come that day, I have work.","usage":"Decline politely: apologise, say you can't, give a reason."}},
+    {"id":"u16-enna-seiyalaam","tamilRoman":"Enna seiyalaam?","tamilScript":"என்ன செய்யலாம்?","english":"What shall we do?","pronunciation":"EN-na SEY-ya-laam?","variant":"my","example":{"tamilRoman":"Naalaikku enna seiyalaam? — Kadarkaraikku polaam.","tamilScript":"நாளைக்கு என்ன செய்யலாம்? — கடற்கரைக்கு போலாம்.","english":"What shall we do tomorrow? — Let's go to the beach.","usage":"\"-laam\" = let's / shall we."}},
+    {"id":"u16-kadarkarai","tamilRoman":"Kadarkarai","tamilScript":"கடற்கரை","english":"Beach","pronunciation":"ka-DAR-ka-rai","variant":"my","alsoHeard":"pantai","notes":"kadal (sea) + karai (shore).","example":{"tamilRoman":"Port Dickson kadarkaraikku polaam.","tamilScript":"போர்ட் டிக்சன் கடற்கரைக்கு போலாம்.","english":"Let's go to the beach at Port Dickson.","usage":"Place names stay as they are; add \"-kku\" for \"to\"."}},
+    {"id":"u16-padam","tamilRoman":"Padam","tamilScript":"படம்","english":"Movie (also: picture, photo)","pronunciation":"PA-dam","variant":"my","alsoHeard":"wayang","example":{"tamilRoman":"Saayangaalam pudhu Tamil padam paakkalaam.","tamilScript":"சாயங்காலம் புது தமிழ் படம் பாக்கலாம்.","english":"Let's watch the new Tamil movie this evening.","usage":"Movies are \"seen\" (paaru): padam paakkalaam = let's watch a movie."}},
+    {"id":"u16-eppo-neram","tamilRoman":"Ungalukku eppo neram irukku?","tamilScript":"உங்களுக்கு எப்போ நேரம் இருக்கு?","english":"When are you free?","pronunciation":"UN-ga-luk-ku EP-po NAY-ram i-RUK-ku?","variant":"my","alsoHeard":"bila free?","notes":"Literally \"when is there time for you?\"","example":{"tamilRoman":"Ungalukku eppo neram irukku? — Sani madhiyam.","tamilScript":"உங்களுக்கு எப்போ நேரம் இருக்கு? — சனி மதியம்.","english":"When are you free? — Saturday afternoon.","usage":"The Tamil way to ask when someone is free."}},
+    {"id":"u16-sandhikkalaam","tamilRoman":"Enga sandhikkalaam?","tamilScript":"எங்க சந்திக்கலாம்?","english":"Where shall we meet?","pronunciation":"EN-ga SAN-dhik-ka-laam?","variant":"my","example":{"tamilRoman":"Enga sandhikkalaam? — Kovil pakkathula.","tamilScript":"எங்க சந்திக்கலாம்? — கோவில் பக்கத்துல.","english":"Where shall we meet? — Next to the temple.","usage":"Answer with a landmark + \"pakkathula\"."}},
+    {"id":"u16-nalla-yosanai","tamilRoman":"Nalla yosanai!","tamilScript":"நல்ல யோசனை!","english":"Good idea!","pronunciation":"NAL-la YO-sa-nai!","variant":"my","example":{"tamilRoman":"Kadarkaraikku polaamaa? — Nalla yosanai!","tamilScript":"கடற்கரைக்கு போலாமா? — நல்ல யோசனை!","english":"Shall we go to the beach? — Good idea!","usage":"Agree enthusiastically to a suggestion."}},
+    {"id":"u16-kaathirukken","tamilRoman":"Naan kaathirukken","tamilScript":"நான் காத்திருக்கேன்","english":"I'll wait (for you)","pronunciation":"NAAN KAATH-thi-ruk-ken","variant":"my","example":{"tamilRoman":"Seri, naan kovil munnaadi kaathirukken.","tamilScript":"சரி, நான் கோவில் முன்னாடி காத்திருக்கேன்.","english":"Okay, I'll wait in front of the temple.","usage":"\"Munnaadi\" = in front of (also \"before\" in time)."}},
+    {"id":"u16-thaamadham","tamilRoman":"Konjam thaamadham aagum","tamilScript":"கொஞ்சம் தாமதம் ஆகும்","english":"I'll be a little late","pronunciation":"KON-jam THAA-ma-dham AA-gum","variant":"my","alsoHeard":"late sikit","example":{"tamilRoman":"Mannichidunga, mazhai peyyudhu, konjam thaamadham aagum.","tamilScript":"மன்னிச்சிடுங்க, மழை பெய்யுது, கொஞ்சம் தாமதம் ஆகும்.","english":"Sorry, it's raining, I'll be a little late.","usage":"The Tamil for \"late\". Use it instead of \"late-aa\"."}},
+    {"id":"u16-kootittu-poren","tamilRoman":"Naan ungala kootittu poren","tamilScript":"நான் உங்கள கூட்டிட்டு போறேன்","english":"I'll take you (there)","pronunciation":"NAAN UN-ga-la KOO-tit-tu PO-ren","variant":"my","notes":"\"Kootittu po\" = take someone along.","example":{"tamilRoman":"Vandi irukku, naan ungala kootittu poren.","tamilScript":"வண்டி இருக்கு, நான் உங்கள கூட்டிட்டு போறேன்.","english":"I have a car, I'll take you.","usage":"Offer a lift. \"Ungala\" = you (as the object)."}},
+    {"id":"u16-yaar-yaar","tamilRoman":"Yaar yaar varaanga?","tamilScript":"யார் யார் வராங்க?","english":"Who's coming? (who all)","pronunciation":"YAAR YAAR VA-raan-ga?","variant":"my","notes":"Repeating \"yaar\" asks for a list of people.","example":{"tamilRoman":"Virundhukku yaar yaar varaanga?","tamilScript":"விருந்துக்கு யார் யார் வராங்க?","english":"Who's coming to the feast?","usage":"Doubling a question word asks \"which ones / who all\"."}},
+    {"id":"u16-marandhudaadheenga","tamilRoman":"Marandhudaadheenga!","tamilScript":"மறந்துடாதீங்க!","english":"Don't forget!","pronunciation":"ma-RAN-dhu-daa-dheen-ga!","variant":"my","example":{"tamilRoman":"Naalaikku anju mani, marandhudaadheenga!","tamilScript":"நாளைக்கு அஞ்சு மணி, மறந்துடாதீங்க!","english":"Tomorrow at five, don't forget!","usage":"A friendly reminder at the end of making plans."}}
+  ],
+  "story": {
+    "title": "A wedding invitation",
+    "setting": "Divya calls her friend Hema to invite her to her sister’s wedding in Ipoh.",
+    "lines": [
+      {
+        "speaker": "Divya",
+        "tamilRoman": "Hema, adutha maasam en akka kalyaanam! Azhaippu anuppinen.",
+        "tamilScript": "ஹேமா, அடுத்த மாசம் என் அக்கா கல்யாணம்! அழைப்பு அனுப்பினேன்.",
+        "english": "Hema, my sister's wedding is next month! I sent you the invitation."
+      },
+      {
+        "speaker": "Hema",
+        "tamilRoman": "Aiyo, vaazhthukkal! Endha naal?",
+        "tamilScript": "ஐயோ, வாழ்த்துக்கள்! எந்த நாள்?",
+        "english": "Oh wow, congratulations! Which day?"
+      },
+      {
+        "speaker": "Divya",
+        "tamilRoman": "Pathinanju, Nyaayiru. Kudumbathoda vaanga!",
+        "tamilScript": "பதினஞ்சு, ஞாயிறு. குடும்பத்தோட வாங்க!",
+        "english": "The fifteenth, a Sunday. Come with your family!"
+      },
+      {
+        "speaker": "Hema",
+        "tamilRoman": "Kandippaa varom. Aanaa Ipoh romba dhooram…",
+        "tamilScript": "கண்டிப்பா வறோம். ஆனா ஈப்போ ரொம்ப தூரம்…",
+        "english": "We'll definitely come. But Ipoh is very far…"
+      },
+      {
+        "speaker": "Divya",
+        "tamilRoman": "Kavalai padaadheenga, en annan ungala kootittu poraaru.",
+        "tamilScript": "கவலைப்படாதீங்க, என் அண்ணன் உங்கள கூட்டிட்டு போறாரு.",
+        "english": "Don't worry, my brother will take you."
+      },
+      {
+        "speaker": "Hema",
+        "tamilRoman": "Nalla yosanai! Marandhudaadheenga, enakku palagaaram venum!",
+        "tamilScript": "நல்ல யோசனை! மறந்துடாதீங்க, எனக்கு பலகாரம் வேணும்!",
+        "english": "Good idea! Don't forget, I want some sweets!"
+      }
+    ]
+  }
+}

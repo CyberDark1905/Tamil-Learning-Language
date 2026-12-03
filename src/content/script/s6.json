@@ -1,0 +1,22 @@
+{
+  "id": "s6",
+  "order": 6,
+  "title": "Vowel signs (with க)",
+  "titleTamil": "உயிர்மெய்",
+  "stage": "Script",
+  "description": "How vowels attach to consonants as small signs: கா, கி, கீ, கு…",
+  "reviewed": false,
+  "cards": [
+    {"id":"s6-kaa","kind":"letter","tamilRoman":"kaa","tamilScript":"கா","english":"Sign ா after the letter adds 'aa'","pronunciation":"kaa","variant":"my","example":{"tamilRoman":"Kaapi","tamilScript":"காபி","english":"Coffee","usage":"Find கா in காபி (Kaapi). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-ki","kind":"letter","tamilRoman":"ki","tamilScript":"கி","english":"Sign ி on top adds 'i'","pronunciation":"ki","variant":"my","example":{"tamilRoman":"Kizhamai","tamilScript":"கிழமை","english":"Day (of the week)","usage":"Find கி in கிழமை (Kizhamai). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-kee","kind":"letter","tamilRoman":"kee","tamilScript":"கீ","english":"Sign ீ on top adds 'ee'","pronunciation":"kee","variant":"my","example":{"tamilRoman":"Neenga","tamilScript":"நீங்க","english":"You (same sign on ந)","usage":"Find கீ in நீங்க (Neenga). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-ku","kind":"letter","tamilRoman":"ku","tamilScript":"கு","english":"Sign ு below adds 'u' (its shape changes a little per letter)","pronunciation":"ku","variant":"my","example":{"tamilRoman":"Kudunga","tamilScript":"குடுங்க","english":"Please give","usage":"Find கு in குடுங்க (Kudunga). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-koo","kind":"letter","tamilRoman":"koo","tamilScript":"கூ","english":"Sign ூ adds 'oo'","pronunciation":"koo","variant":"my","example":{"tamilRoman":"Koopidunga","tamilScript":"கூப்பிடுங்க","english":"Please call","usage":"Find கூ in கூப்பிடுங்க (Koopidunga). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-ke","kind":"letter","tamilRoman":"ke","tamilScript":"கெ","english":"Sign ெ BEFORE the letter adds short 'e'","pronunciation":"ke","variant":"my","example":{"tamilRoman":"Vengaayam","tamilScript":"வெங்காயம்","english":"Onion (same sign on வ)","usage":"Find கெ in வெங்காயம் (Vengaayam). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-kay","kind":"letter","tamilRoman":"kay","tamilScript":"கே","english":"Sign ே BEFORE the letter adds long 'ay'","pronunciation":"kay","variant":"my","example":{"tamilRoman":"Kekkudhaa","tamilScript":"கேக்குதா","english":"Can you hear?","usage":"Find கே in கேக்குதா (Kekkudhaa). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-kai","kind":"letter","tamilRoman":"kai","tamilScript":"கை","english":"Sign ை BEFORE the letter adds 'ai'","pronunciation":"kai","variant":"my","example":{"tamilRoman":"Kadai","tamilScript":"கடை","english":"Shop (same sign on ட)","usage":"Find கை in கடை (Kadai). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-ko","kind":"letter","tamilRoman":"ko","tamilScript":"கொ","english":"Signs ெ + ா around the letter add short 'o'","pronunciation":"ko","variant":"my","example":{"tamilRoman":"Konjam","tamilScript":"கொஞ்சம்","english":"A little","usage":"Find கொ in கொஞ்சம் (Konjam). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-koh","kind":"letter","tamilRoman":"koh","tamilScript":"கோ","english":"Signs ே + ா around the letter add long 'o'","pronunciation":"koh","variant":"my","example":{"tamilRoman":"Kovil","tamilScript":"கோவில்","english":"Temple","usage":"Find கோ in கோவில் (Kovil). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s6-k","kind":"letter","tamilRoman":"k (no vowel)","tamilScript":"க்","english":"The dot (pulli) removes the vowel: just 'k'","pronunciation":"k","variant":"my","example":{"tamilRoman":"Vanakkam","tamilScript":"வணக்கம்","english":"Hello (see க்க)","usage":"Find க் in வணக்கம் (Vanakkam). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

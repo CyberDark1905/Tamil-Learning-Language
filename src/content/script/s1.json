@@ -1,0 +1,17 @@
+{
+  "id": "s1",
+  "order": 1,
+  "title": "Vowels 1: a, aa, i, ee, u, oo",
+  "titleTamil": "உயிர்",
+  "stage": "Script",
+  "description": "The first six vowels: short and long pairs.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s1-a","kind":"letter","tamilRoman":"a","tamilScript":"அ","english":"Short 'a', as in 'about'","pronunciation":"a (short)","variant":"my","example":{"tamilRoman":"Amma","tamilScript":"அம்மா","english":"Mother","usage":"Find அ in அம்மா (Amma). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s1-aa","kind":"letter","tamilRoman":"aa","tamilScript":"ஆ","english":"Long 'aa', as in 'father'","pronunciation":"aa (long)","variant":"my","example":{"tamilRoman":"Aamaa","tamilScript":"ஆமா","english":"Yes","usage":"Find ஆ in ஆமா (Aamaa). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s1-i","kind":"letter","tamilRoman":"i","tamilScript":"இ","english":"Short 'i', as in 'sit'","pronunciation":"i (short)","variant":"my","example":{"tamilRoman":"Illa","tamilScript":"இல்ல","english":"No","usage":"Find இ in இல்ல (Illa). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s1-ee","kind":"letter","tamilRoman":"ee","tamilScript":"ஈ","english":"Long 'ee', as in 'see'","pronunciation":"ee (long)","variant":"my","example":{"tamilRoman":"Ipoh","tamilScript":"ஈப்போ","english":"Ipoh (the city)","usage":"Find ஈ in ஈப்போ (Ipoh). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s1-u","kind":"letter","tamilRoman":"u","tamilScript":"உ","english":"Short 'u', as in 'put'","pronunciation":"u (short)","variant":"my","example":{"tamilRoman":"Unga","tamilScript":"உங்க","english":"Your (polite)","usage":"Find உ in உங்க (Unga). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s1-oo","kind":"letter","tamilRoman":"oo","tamilScript":"ஊ","english":"Long 'oo', as in 'food'","pronunciation":"oo (long)","variant":"my","example":{"tamilRoman":"Ooru","tamilScript":"ஊரு","english":"Hometown","usage":"Find ஊ in ஊரு (Ooru). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "u5",
+  "order": 5,
+  "title": "Asking questions",
+  "titleTamil": "கேள்விகள்",
+  "stage": "A0",
+  "description": "Who, what, where, when, why, how, plus the magic -aa that turns any sentence into a question.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u5-enna","tamilRoman":"Enna","tamilScript":"என்ன","english":"What","pronunciation":"EN-na","variant":"my","example":{"tamilRoman":"Enna venum?","tamilScript":"என்ன வேணும்?","english":"What would you like?","usage":"Tamil question words stay where the answer would go. You'll hear this from every waiter."}},
+    {"id":"u5-yaaru","tamilRoman":"Yaaru","tamilScript":"யாரு","english":"Who","pronunciation":"YAA-ru","variant":"my","example":{"tamilRoman":"Adhu yaaru?","tamilScript":"அது யாரு?","english":"Who is that?","usage":"Point and ask. Reply: \"Adhu en thambi\" (That's my brother)."}},
+    {"id":"u5-enga","tamilRoman":"Enga","tamilScript":"எங்க","english":"Where","pronunciation":"EN-ga","variant":"my","example":{"tamilRoman":"Unga veedu enga?","tamilScript":"உங்க வீடு எங்க?","english":"Where is your house?","usage":"\"Enga\" goes at the end: [thing] enga? = where is [thing]?"}},
+    {"id":"u5-eppo","tamilRoman":"Eppo","tamilScript":"எப்போ","english":"When","pronunciation":"EP-po","variant":"my","example":{"tamilRoman":"Neenga eppo vareenga?","tamilScript":"நீங்க எப்போ வறீங்க?","english":"When are you coming?","usage":"Put \"eppo\" before the verb."}},
+    {"id":"u5-ean","tamilRoman":"Ean","tamilScript":"ஏன்","english":"Why","pronunciation":"YAEN","variant":"my","notes":"Sounds like English 'yen' with a slightly longer vowel.","example":{"tamilRoman":"Ean saapdala?","tamilScript":"ஏன் சாப்டல?","english":"Why didn't you eat?","usage":"\"Ean\" starts the question. \"-ala\" on a verb = didn't."}},
+    {"id":"u5-eppadi","tamilRoman":"Eppadi","tamilScript":"எப்படி","english":"How","pronunciation":"EP-pa-di","variant":"my","notes":"You already know it from 'Eppadi irukkeenga?'","example":{"tamilRoman":"Tamil eppadi kathukkiradhu?","tamilScript":"தமிழ் எப்படி கத்துக்கிறது?","english":"How does one learn Tamil?","usage":"\"Eppadi\" + verb asks \"how do you do…?\""}},
+    {"id":"u5-ethana","tamilRoman":"Ethana","tamilScript":"எத்தனை","english":"How many","pronunciation":"ETH-tha-na","variant":"my","notes":"Evvalavu = how much (amount, price). Ethana = how many (countable).","example":{"tamilRoman":"Unga kudumbathula ethana peru?","tamilScript":"உங்க குடும்பத்துல எத்தனை பேரு?","english":"How many people are in your family?","usage":"For countable things (people, eggs). For price or amount use \"evvalavu\"."}},
+    {"id":"u5-endha","tamilRoman":"Endha","tamilScript":"எந்த","english":"Which","pronunciation":"EN-dha","variant":"my","example":{"tamilRoman":"Neenga endha ooru?","tamilScript":"நீங்க எந்த ஊரு?","english":"Which town are you from?","usage":"Always followed by a noun: endha ooru, endha kadai."}},
+    {"id":"u5-idhu","tamilRoman":"Idhu","tamilScript":"இது","english":"This","pronunciation":"I-dhu","variant":"my","example":{"tamilRoman":"Idhu en veedu.","tamilScript":"இது என் வீடு.","english":"This is my house.","usage":"For things near you. No word for \"is\" needed."}},
+    {"id":"u5-adhu","tamilRoman":"Adhu","tamilScript":"அது","english":"That","pronunciation":"A-dhu","variant":"my","notes":"i- words = near (idhu, inga). a- words = far (adhu, anga).","example":{"tamilRoman":"Adhu en kadai.","tamilScript":"அது என் கடை.","english":"That is my shop.","usage":"For things further away."}},
+    {"id":"u5-inga","tamilRoman":"Inga","tamilScript":"இங்க","english":"Here","pronunciation":"IN-ga","variant":"my","example":{"tamilRoman":"Inga vaanga.","tamilScript":"இங்க வாங்க.","english":"Come here, please.","usage":"Wave someone over politely."}},
+    {"id":"u5-anga","tamilRoman":"Anga","tamilScript":"அங்க","english":"There","pronunciation":"AN-ga","variant":"my","example":{"tamilRoman":"Kadai anga irukku.","tamilScript":"கடை அங்க இருக்கு.","english":"The shop is over there.","usage":"Point while you say it. \"Irukku\" = is (located)."}},
+    {"id":"u5-idhu-enna","tamilRoman":"Idhu enna?","tamilScript":"இது என்ன?","english":"What is this?","pronunciation":"I-dhu EN-na?","variant":"my","example":{"tamilRoman":"Akka, idhu enna? — Idhu murukku.","tamilScript":"அக்கா, இது என்ன? — இது முறுக்கு.","english":"Sister, what's this? — It's murukku.","usage":"Your best vocabulary tool: point and ask, then repeat the answer."}},
+    {"id":"u5-enna-aachu","tamilRoman":"Enna aachu?","tamilScript":"என்ன ஆச்சு?","english":"What happened?","pronunciation":"EN-na AA-chu?","variant":"my","example":{"tamilRoman":"Aiyo, enna aachu?","tamilScript":"ஐயோ, என்ன ஆச்சு?","english":"Oh no, what happened?","usage":"Ask when someone looks upset or something has gone wrong."}},
+    {"id":"u5-enna-panreenga","tamilRoman":"Neenga enna panreenga?","tamilScript":"நீங்க என்ன பண்றீங்க?","english":"What are you doing? (polite)","pronunciation":"NEEN-ga EN-na PAN-reen-ga?","variant":"my","notes":"Also means 'What do you do (for work)?'","example":{"tamilRoman":"Ippo enna panreenga?","tamilScript":"இப்போ என்ன பண்றீங்க?","english":"What are you doing now?","usage":"Also how you ask \"what do you do for work?\" Context tells which."}},
+    {"id":"u5-tamilaa","tamilRoman":"Neenga Tamilaa?","tamilScript":"நீங்க தமிழா?","english":"Are you Tamil?","pronunciation":"NEEN-ga tha-MI-zhaa?","variant":"my","notes":"Add -aa to the end of a word to make a yes/no question. No word order change needed!","example":{"tamilRoman":"Neenga Tamilaa? — Aamaa, naan Tamil.","tamilScript":"நீங்க தமிழா? — ஆமா, நான் தமிழ்.","english":"Are you Tamil? — Yes, I am.","usage":"Add \"-aa\" to the last word to make any yes/no question."}},
+    {"id":"u5-venumaa","tamilRoman":"Kaapi venumaa?","tamilScript":"காபி வேணுமா?","english":"Do you want coffee?","pronunciation":"KAA-pi VAY-nu-maa?","variant":"my","notes":"venum (want) + aa = venumaa (want?)","example":{"tamilRoman":"Paatti, kaapi venumaa? — Aamaa, venum.","tamilScript":"பாட்டி, காபி வேணுமா? — ஆமா, வேணும்.","english":"Grandma, do you want coffee? — Yes, I do.","usage":"Offer something with \"___ venumaa?\". The answer drops the -aa: \"venum\" or \"venaam\"."}},
+    {"id":"u5-irukkaa","tamilRoman":"Thosai irukkaa?","tamilScript":"தோசை இருக்கா?","english":"Is there thosai? / Do you have thosai?","pronunciation":"THO-sai i-RUK-kaa?","variant":"my","notes":"Irukkaa? = Is there? / Do you have? Very handy in shops.","example":{"tamilRoman":"Anne, thosai irukkaa? — Irukku!","tamilScript":"அண்ணே, தோசை இருக்கா? — இருக்கு!","english":"Brother, is there thosai? — There is!","usage":"Ask if something is available. Answers: \"irukku\" (yes) or \"illa\" (no)."}},
+    {"id":"u5-theriyumaa","tamilRoman":"Theriyumaa?","tamilScript":"தெரியுமா?","english":"Do you know?","pronunciation":"the-RI-yu-maa?","variant":"my","example":{"tamilRoman":"Avanga peru theriyumaa?","tamilScript":"அவங்க பேரு தெரியுமா?","english":"Do you know her name?","usage":"Ask if someone knows something. Answer: \"theriyum\" or \"theriyaadhu\"."}},
+    {"id":"u5-unmaiyaa","tamilRoman":"Unmaiyaa?","tamilScript":"உண்மையா?","english":"Really? / Is it true?","pronunciation":"UN-mai-yaa?","variant":"my","example":{"tamilRoman":"Avan en annan. — Unmaiyaa?","tamilScript":"அவன் என் அண்ணன். — உண்மையா?","english":"He's my elder brother. — Really?","usage":"React with surprise, like \"Really? No way!\""}}
+  ],
+  "story": {
+    "title": "Grandma's questions",
+    "setting": "Paatti calls out from the living room while her grandson Arun comes home.",
+    "lines": [
+      {
+        "speaker": "Paatti",
+        "tamilRoman": "Yaaru adhu?",
+        "tamilScript": "யாரு அது?",
+        "english": "Who's that?"
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Naan dhaan paatti, Arun.",
+        "tamilScript": "நான் தான் பாட்டி, அருண்.",
+        "english": "It's me, Grandma, Arun."
+      },
+      {
+        "speaker": "Paatti",
+        "tamilRoman": "Enga poneenga? Ean ivvalavu neram?",
+        "tamilScript": "எங்க போனீங்க? ஏன் இவ்வளவு நேரம்?",
+        "english": "Where did you go? Why so late (this much time)?"
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Kadaikku ponen. Idhu ungalukku.",
+        "tamilScript": "கடைக்கு போனேன். இது உங்களுக்கு.",
+        "english": "I went to the shop. This is for you."
+      },
+      {
+        "speaker": "Paatti",
+        "tamilRoman": "Idhu enna? Murukku-aa? Unmaiyaa?",
+        "tamilScript": "இது என்ன? முறுக்கா? உண்மையா?",
+        "english": "What's this? Murukku? Really?"
+      },
+      {
+        "speaker": "Arun",
+        "tamilRoman": "Aamaa paatti! Kaapi venumaa?",
+        "tamilScript": "ஆமா பாட்டி! காபி வேணுமா?",
+        "english": "Yes, Grandma! Do you want coffee?"
+      }
+    ]
+  }
+}

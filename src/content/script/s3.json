@@ -1,0 +1,17 @@
+{
+  "id": "s3",
+  "order": 3,
+  "title": "Hard consonants: ka, sa, ṭa, tha, pa, ṟa",
+  "titleTamil": "வல்லினம்",
+  "stage": "Script",
+  "description": "Six \"hard\" consonants. Each carries a built-in \"a\" sound.",
+  "reviewed": false,
+  "cards": [
+    {"id":"s3-ka","kind":"letter","tamilRoman":"ka","tamilScript":"க","english":"'k' (softens to 'g' between vowels)","pronunciation":"ka","variant":"my","example":{"tamilRoman":"Kadai","tamilScript":"கடை","english":"Shop","usage":"Find க in கடை (Kadai). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s3-sa","kind":"letter","tamilRoman":"sa / cha","tamilScript":"ச","english":"'s' at the start of words, 'ch' when doubled","pronunciation":"sa","variant":"my","example":{"tamilRoman":"Seri","tamilScript":"சரி","english":"Okay","usage":"Find ச in சரி (Seri). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s3-tta","kind":"letter","tamilRoman":"ṭa (curled t)","tamilScript":"ட","english":"Hard 't' with the tongue curled back (sounds like 'd' between vowels)","pronunciation":"ṭa","variant":"my","example":{"tamilRoman":"Muttai","tamilScript":"முட்டை","english":"Egg","usage":"Find ட in முட்டை (Muttai). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s3-tha","kind":"letter","tamilRoman":"tha (soft t)","tamilScript":"த","english":"Soft 't/th' with the tongue on the teeth ('dh' between vowels)","pronunciation":"tha","variant":"my","example":{"tamilRoman":"Thambi","tamilScript":"தம்பி","english":"Younger brother","usage":"Find த in தம்பி (Thambi). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s3-pa","kind":"letter","tamilRoman":"pa","tamilScript":"ப","english":"'p' (softens to 'b' between vowels)","pronunciation":"pa","variant":"my","example":{"tamilRoman":"Paal","tamilScript":"பால்","english":"Milk","usage":"Find ப in பால் (Paal). Spot the letter first, then read the whole word out loud."}},
+    {"id":"s3-rra","kind":"letter","tamilRoman":"ṟa (strong r)","tamilScript":"ற","english":"Strong, slightly rolled 'r' ('tr' when doubled)","pronunciation":"ṟa","variant":"my","example":{"tamilRoman":"Aaru","tamilScript":"ஆறு","english":"Six","usage":"Find ற in ஆறு (Aaru). Spot the letter first, then read the whole word out loud."}}
+  ]
+}

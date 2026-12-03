@@ -1,0 +1,73 @@
+{
+  "id": "u11",
+  "order": 11,
+  "title": "Feelings & health",
+  "titleTamil": "உணர்வுகள்",
+  "stage": "A1",
+  "description": "Happy, tired, sick, like and dislike, plus the reactions you hear in every conversation.",
+  "reviewed": false,
+  "cards": [
+    {"id":"u11-santhoshamaa","tamilRoman":"Santhoshamaa irukken","tamilScript":"சந்தோஷமா இருக்கேன்","english":"I'm happy","pronunciation":"SAN-dho-sha-maa i-RUK-ken","variant":"my","notes":"irukken = I am (a state). irukku = it is.","example":{"tamilRoman":"Innaikku naan romba santhoshamaa irukken.","tamilScript":"இன்னைக்கு நான் ரொம்ப சந்தோஷமா இருக்கேன்.","english":"I'm very happy today.","usage":"Feeling + \"-aa irukken\" = I am [feeling]."}},
+    {"id":"u11-kavalaiyaa","tamilRoman":"Kavalaiyaa irukku","tamilScript":"கவலையா இருக்கு","english":"I'm worried / sad","pronunciation":"KA-va-lai-yaa i-RUK-ku","variant":"my","example":{"tamilRoman":"Ammaavukku udambu sari illa, kavalaiyaa irukku.","tamilScript":"அம்மாவுக்கு உடம்பு சரி இல்ல, கவலையா இருக்கு.","english":"Mum isn't well, I'm worried.","usage":"Give the reason, then the feeling."}},
+    {"id":"u11-kavalai-padaadheenga","tamilRoman":"Kavalai padaadheenga","tamilScript":"கவலைப்படாதீங்க","english":"Don't worry","pronunciation":"KA-va-lai pa-DAA-dheen-ga","variant":"my","notes":"-aadheenga = don't (polite). Casual: kavalai padaadha.","example":{"tamilRoman":"Kavalai padaadheenga, ellaam seri aagum.","tamilScript":"கவலைப்படாதீங்க, எல்லாம் சரி ஆகும்.","english":"Don't worry, everything will be okay.","usage":"Comfort someone. \"Ellaam seri aagum\" = all will be fine."}},
+    {"id":"u11-kobam","tamilRoman":"Enakku kobam varudhu","tamilScript":"எனக்கு கோபம் வருது","english":"I'm getting angry","pronunciation":"E-nak-ku KO-bam VA-ru-dhu","variant":"my","notes":"Literally 'anger is coming to me'. Feelings 'come to' you in Tamil.","example":{"tamilRoman":"Ivvalavu neram aachu! Enakku kobam varudhu.","tamilScript":"இவ்வளவு நேரம் ஆச்சு! எனக்கு கோபம் வருது.","english":"It's been so long! I'm getting angry.","usage":"Feelings \"come to\" you: kobam varudhu, thookkam varudhu."}},
+    {"id":"u11-bayamaa","tamilRoman":"Bayamaa irukku","tamilScript":"பயமா இருக்கு","english":"I'm scared","pronunciation":"BA-ya-maa i-RUK-ku","variant":"my","example":{"tamilRoman":"Idi satham, enakku bayamaa irukku.","tamilScript":"இடி சத்தம், எனக்கு பயமா இருக்கு.","english":"That thunder… I'm scared.","usage":"Enakku + feeling + \"-aa irukku\"."}},
+    {"id":"u11-kalaippaa","tamilRoman":"Kalaippaa irukku","tamilScript":"களைப்பா இருக்கு","english":"I'm tired","pronunciation":"KA-laip-paa i-RUK-ku","variant":"my","alsoHeard":"tired-aa irukku","example":{"tamilRoman":"Innaikku romba velai, kalaippaa irukku.","tamilScript":"இன்னைக்கு ரொம்ப வேலை, களைப்பா இருக்கு.","english":"Lots of work today, I'm tired.","usage":"The Tamil word for tired. Use it instead of \"tired-aa\"."}},
+    {"id":"u11-thookkam","tamilRoman":"Thookkam varudhu","tamilScript":"தூக்கம் வருது","english":"I'm sleepy","pronunciation":"THOOK-kam VA-ru-dhu","variant":"my","notes":"Sleep is coming. Same pattern as kobam varudhu.","example":{"tamilRoman":"Mani aachu, thookkam varudhu.","tamilScript":"மணி ஆச்சு, தூக்கம் வருது.","english":"It's late, I'm getting sleepy.","usage":"A polite hint that it's time for guests to go home!"}},
+    {"id":"u11-thaagamaa","tamilRoman":"Thaagamaa irukku","tamilScript":"தாகமா இருக்கு","english":"I'm thirsty","pronunciation":"THAA-ga-maa i-RUK-ku","variant":"my","example":{"tamilRoman":"Thaagamaa irukku, thanni kudunga.","tamilScript":"தாகமா இருக்கு, தண்ணி குடுங்க.","english":"I'm thirsty, please give me some water.","usage":"Say how you feel, then what you need."}},
+    {"id":"u11-udambu","tamilRoman":"Udambu sari illa","tamilScript":"உடம்பு சரி இல்ல","english":"I'm not feeling well","pronunciation":"U-dam-bu SA-ri IL-la","variant":"my","notes":"Literally 'body not okay'. The standard way to call in sick.","example":{"tamilRoman":"Innaikku velaikku varala, udambu sari illa.","tamilScript":"இன்னைக்கு வேலைக்கு வரல, உடம்பு சரி இல்ல.","english":"I'm not coming to work today, I'm not well.","usage":"The standard way to call in sick."}},
+    {"id":"u11-thalai-vali","tamilRoman":"Thalai valikkudhu","tamilScript":"தலை வலிக்குது","english":"I have a headache","pronunciation":"THA-lai va-LIK-ku-dhu","variant":"my","notes":"Pattern: [body part] valikkudhu = [it] hurts. Vayiru valikkudhu = stomach ache.","example":{"tamilRoman":"Romba veyil, thalai valikkudhu.","tamilScript":"ரொம்ப வெயில், தலை வலிக்குது.","english":"Too much sun, my head hurts.","usage":"Body part + \"valikkudhu\" = [it] hurts."}},
+    {"id":"u11-vayiru","tamilRoman":"Vayiru valikkudhu","tamilScript":"வயிறு வலிக்குது","english":"My stomach hurts","pronunciation":"VA-yi-ru va-LIK-ku-dhu","variant":"my","example":{"tamilRoman":"Romba kaaram saapten, vayiru valikkudhu.","tamilScript":"ரொம்ப காரம் சாப்டேன், வயிறு வலிக்குது.","english":"I ate something too spicy, my stomach hurts.","usage":"Useful at the clinic or after a big curry!"}},
+    {"id":"u11-pidikkum","tamilRoman":"Enakku idhu pidikkum","tamilScript":"எனக்கு இது பிடிக்கும்","english":"I like this","pronunciation":"E-nak-ku I-dhu pi-DIK-kum","variant":"my","notes":"'To me, this is likeable'. Same Enakku ... pattern.","example":{"tamilRoman":"Enakku meen kozhambu pidikkum.","tamilScript":"எனக்கு மீன் குழம்பு பிடிக்கும்.","english":"I like fish curry.","usage":"Enakku + [thing] + pidikkum. The thing is \"likeable to me\"."}},
+    {"id":"u11-pidikkaadhu","tamilRoman":"Enakku pidikkaadhu","tamilScript":"எனக்கு பிடிக்காது","english":"I don't like it","pronunciation":"E-nak-ku pi-dik-KAA-dhu","variant":"my","example":{"tamilRoman":"Enakku kaaram pidikkaadhu.","tamilScript":"எனக்கு காரம் பிடிக்காது.","english":"I don't like spicy food.","usage":"Polite way to turn down food you don't enjoy."}},
+    {"id":"u11-romba-pidikkum","tamilRoman":"Romba pidikkum","tamilScript":"ரொம்ப பிடிக்கும்","english":"I really like it / I love it","pronunciation":"ROM-ba pi-DIK-kum","variant":"my","example":{"tamilRoman":"Enakku Deepavali romba pidikkum.","tamilScript":"எனக்கு தீபாவளி ரொம்ப பிடிக்கும்.","english":"I love Deepavali.","usage":"\"Romba\" makes it stronger: love it."}},
+    {"id":"u11-unga-pidikkumaa","tamilRoman":"Ungalukku pidikkumaa?","tamilScript":"உங்களுக்கு பிடிக்குமா?","english":"Do you like it?","pronunciation":"UN-ga-luk-ku pi-DIK-ku-maa?","variant":"my","notes":"ungalukku = to you (polite). Add -aa for the question.","example":{"tamilRoman":"Ungalukku thosai pidikkumaa?","tamilScript":"உங்களுக்கு தோசை பிடிக்குமா?","english":"Do you like thosai?","usage":"Ask about someone's likes. Answer: \"pidikkum\" or \"pidikkaadhu\"."}},
+    {"id":"u11-aiyo","tamilRoman":"Aiyo!","tamilScript":"ஐயோ!","english":"Oh no! / Oh my!","pronunciation":"AI-yo!","variant":"my","notes":"Used by every Malaysian, not just Tamils!","example":{"tamilRoman":"Aiyo, mazhai peyyudhu!","tamilScript":"ஐயோ, மழை பெய்யுது!","english":"Oh no, it's raining!","usage":"For small disasters, surprise, or sympathy. Tone does the work."}},
+    {"id":"u11-paavam","tamilRoman":"Paavam","tamilScript":"பாவம்","english":"Poor thing! (sympathy)","pronunciation":"PAA-vam","variant":"my","example":{"tamilRoman":"Avanukku udambu sari illa. — Paavam!","tamilScript":"அவனுக்கு உடம்பு சரி இல்ல. — பாவம்!","english":"He's not well. — Poor thing!","usage":"Show sympathy when you hear bad news about someone."}},
+    {"id":"u11-sema","tamilRoman":"Sema!","tamilScript":"செம!","english":"Awesome! / Great! (slang)","pronunciation":"SE-ma!","variant":"my","notes":"Casual. Use it with friends, not with elders.","example":{"tamilRoman":"Saappaadu sema rusi!","tamilScript":"சாப்பாடு செம ருசி!","english":"The food is super tasty!","usage":"Use it alone (\"Sema!\") or before a word to mean \"super\"."}},
+    {"id":"u11-nalla-velai","tamilRoman":"Nalla velai","tamilScript":"நல்ல வேளை","english":"Thank goodness / Lucky!","pronunciation":"NAL-la VAY-lai","variant":"my","example":{"tamilRoman":"Nalla velai, kudai irukku!","tamilScript":"நல்ல வேளை, குடை இருக்கு!","english":"Lucky I have an umbrella!","usage":"Relief that something went right. Not the same as \"nalla velai\" (good work)."}},
+    {"id":"u11-paathadhula","tamilRoman":"Ungala paathadhula santhosham","tamilScript":"உங்கள பாத்ததுல சந்தோஷம்","english":"Nice to meet you","pronunciation":"UN-ga-la PAATH-tha-dhu-la SAN-dho-sham","variant":"my","notes":"Literally 'happiness in having seen you'.","example":{"tamilRoman":"Vanakkam, en peru Kumar. Ungala paathadhula santhosham.","tamilScript":"வணக்கம், என் பேரு குமார். உங்கள பாத்ததுல சந்தோஷம்.","english":"Hello, I'm Kumar. Nice to meet you.","usage":"Say it after introductions, or when saying goodbye to someone new."}}
+  ],
+  "story": {
+    "title": "A sick day",
+    "setting": "Priya calls her friend Kavin, who didn't come to work.",
+    "lines": [
+      {
+        "speaker": "Priya",
+        "tamilRoman": "Kavin, enna aachu? Ean varala?",
+        "tamilScript": "கவின், என்ன ஆச்சு? ஏன் வரல?",
+        "english": "Kavin, what happened? Why didn't you come?"
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Udambu sari illa. Thalai valikkudhu, kalaippaa irukku.",
+        "tamilScript": "உடம்பு சரி இல்ல. தலை வலிக்குது, களைப்பா இருக்கு.",
+        "english": "I'm not well. I have a headache and I'm tired."
+      },
+      {
+        "speaker": "Priya",
+        "tamilRoman": "Aiyo, paavam! Saapteengalaa?",
+        "tamilScript": "ஐயோ, பாவம்! சாப்டீங்களா?",
+        "english": "Oh no, poor thing! Have you eaten?"
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Amma kanji kuduthaanga. Enakku pidikkaadhu…",
+        "tamilScript": "அம்மா கஞ்சி குடுத்தாங்க. எனக்கு பிடிக்காது…",
+        "english": "Mum gave me rice porridge. I don't like it…"
+      },
+      {
+        "speaker": "Priya",
+        "tamilRoman": "Kavalai padaadheenga. Naalaikku nalla irukkum.",
+        "tamilScript": "கவலைப்படாதீங்க. நாளைக்கு நல்லா இருக்கும்.",
+        "english": "Don't worry. You'll be fine tomorrow."
+      },
+      {
+        "speaker": "Kavin",
+        "tamilRoman": "Nandri Priya. Santhoshamaa irukku.",
+        "tamilScript": "நன்றி பிரியா. சந்தோஷமா இருக்கு.",
+        "english": "Thanks Priya. That makes me happy."
+      }
+    ]
+  }
+}
