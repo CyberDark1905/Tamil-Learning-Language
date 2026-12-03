@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import type { ContentCard } from '../content/types';
-import { speak } from '../lib/tts';
+import { clip, speak } from '../lib/tts';
 import { useRate } from '../lib/useRate';
 
 export function Button({
@@ -32,14 +32,14 @@ export function SpeakerIcon({ className = 'h-5 w-5' }: { className?: string }) {
   );
 }
 
-export function AudioButton({ card, size = 'md', slow = false }: { card: Pick<ContentCard, 'tamilScript' | 'audio'>; size?: 'md' | 'lg'; slow?: boolean }) {
+export function AudioButton({ card, size = 'md', slow = false }: { card: { id?: string; tamilScript: string; audio?: string }; size?: 'md' | 'lg'; slow?: boolean }) {
   const rate = useRate();
   const dim = size === 'lg' ? 'h-16 w-16' : 'h-11 w-11';
   return (
     <button
       type="button"
       aria-label={slow ? 'Play slowly' : 'Play audio'}
-      onClick={() => speak({ script: card.tamilScript, audio: card.audio, rate: slow ? rate * 0.7 : rate })}
+      onClick={() => speak({ script: card.tamilScript, audio: clip.card(card), rate: slow ? rate * 0.7 : rate })}
       className={`${dim} grid shrink-0 place-items-center rounded-full bg-leaf-soft text-leaf transition-colors hover:bg-leaf hover:text-white`}
     >
       {slow ? <span className="text-xs font-bold">0.7×</span> : <SpeakerIcon className={size === 'lg' ? 'h-7 w-7' : 'h-5 w-5'} />}
@@ -93,7 +93,7 @@ export function ExampleSentence({ card }: { card: ContentCard }) {
     <div className="rounded-xl bg-white p-3 ring-1 ring-line">
       <p className="mb-2 text-xs font-semibold uppercase text-muted">{card.kind === 'letter' ? 'In a word' : 'In a sentence'}</p>
       <div className="flex items-start gap-3">
-        <AudioButton card={{ tamilScript: ex.tamilScript }} />
+        <AudioButton card={{ tamilScript: ex.tamilScript, audio: clip.example(card.id) }} />
         <div className="flex-1 space-y-0.5">
           <p className="text-lg font-semibold leading-snug">{ex.tamilRoman}</p>
           <p className="font-tamil text-sm text-muted">{ex.tamilScript}</p>

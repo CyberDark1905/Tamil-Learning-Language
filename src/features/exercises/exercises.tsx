@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { ContentCard, Unit } from '../../content/types';
 import { AudioButton, Button, CardFace, ExampleSentence, Notes, Pronunciation } from '../../components/ui';
-import { speak } from '../../lib/tts';
+import { clip, speak } from '../../lib/tts';
 import { useRate } from '../../lib/useRate';
 import { Rating, type Grade } from '../../srs/fsrs';
 import { distractors, shuffle } from '../session/buildSession';
@@ -11,7 +11,7 @@ type Done = (rating: Grade) => void;
 function useAutoplay(card: ContentCard, when = true) {
   const rate = useRate();
   useEffect(() => {
-    if (when) speak({ script: card.tamilScript, audio: card.audio, rate });
+    if (when) speak({ script: card.tamilScript, audio: clip.card(card), rate });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [card.id, when]);
 }
@@ -159,7 +159,7 @@ export function Choice({ card, pool, direction, onDone }: { card: ContentCard; p
             key={o.id}
             type="button"
             onClick={() => {
-              if (direction === 'ta') speak({ script: o.tamilScript, audio: o.audio, rate });
+              if (direction === 'ta') speak({ script: o.tamilScript, audio: clip.card(o), rate });
               setPicked(o.id);
             }}
             className={`min-h-14 rounded-xl border-2 border-line bg-white px-4 py-3 text-lg transition-colors hover:border-leaf ${letter && direction === 'ta' ? 'font-tamil text-center text-3xl' : 'text-left'}`}
@@ -236,7 +236,7 @@ export function Story({ unit, onDone }: { unit: Unit; onDone: () => void }) {
         {story.lines.map((l, i) => (
           <li key={i} className="rounded-xl bg-white p-3 shadow-sm ring-1 ring-line">
             <div className="flex items-start gap-3">
-              <AudioButton card={{ tamilScript: l.tamilScript }} />
+              <AudioButton card={{ tamilScript: l.tamilScript, audio: clip.story(unit.id, i) }} />
               <div className="flex-1">
                 <p className="text-xs font-semibold uppercase text-muted">{l.speaker}</p>
                 <p className="text-lg font-semibold">{l.tamilRoman}</p>

@@ -66,7 +66,7 @@ export function SettingsScreen({ onBack, onChange }: { onBack: () => void; onCha
           onChange={(e) => update({ speechRate: Number(e.target.value) })} className="w-full accent-[var(--color-leaf)]" />
         <div className="flex items-center justify-between text-sm text-muted">
           <span>{s.speechRate.toFixed(2)}×</span>
-          <button type="button" className="font-semibold text-leaf" onClick={() => speak({ script: 'வணக்கம், எப்படி இருக்கீங்க?', rate: s.speechRate })}>Test voice</button>
+          <button type="button" className="font-semibold text-leaf" onClick={() => speak({ script: 'எப்படி இருக்கீங்க?', audio: 'u1-eppadi.mp3', rate: s.speechRate })}>Test voice</button>
         </div>
       </Section>
 

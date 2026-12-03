@@ -48,5 +48,7 @@ npx.cmd vercel deploy --prod --yes
 ```
 
 ## Audio
-Uses the device's Tamil text-to-speech (prefers a `ta-MY` voice). Android: install "Speech Services by Google" and
+Every phrase, example sentence and story line has a recorded clip in `public/audio/` (Microsoft's Malaysian Tamil
+neural voices, Kani and Surya). After adding content, run `python scripts/gen_audio.py` (needs `pip install edge-tts`)
+to record the new clips. If a clip is missing, the app falls back to the device's Tamil text-to-speech. Android: install "Speech Services by Google" and
 download Tamil. Windows: Settings → Time & language → Language → add Tamil (with speech), or use Microsoft Edge.

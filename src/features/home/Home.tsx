@@ -6,7 +6,6 @@ import { getStreakInfo, introducedOn, loadProgressMap } from '../../db/progress'
 import { InstallCard } from './InstallCard';
 import { PathList, ScriptTrack, TodayCard } from './HomeSections';
 import { addDays, dayKey, endOfDay, TZ } from '../../lib/day';
-import { hasTamilVoice } from '../../lib/tts';
 import { AudioButton, Button, ExampleSentence } from '../../components/ui';
 
 interface HomeData {
@@ -95,11 +94,8 @@ function LearnedToday({ cards, onRevise }: { cards: ContentCard[]; onRevise: () 
 
 export function Home({ onStart, onExtra, onRevise, onSettings, freezeUsed }: { onStart: () => void; onExtra: () => void; onRevise: () => void; onSettings: () => void; freezeUsed: boolean }) {
   const [d, setD] = useState<HomeData | null>(null);
-  const [voiceOk, setVoiceOk] = useState(true);
   useEffect(() => {
     load().then(setD);
-    const t = setTimeout(() => setVoiceOk(hasTamilVoice()), 800);
-    return () => clearTimeout(t);
   }, []);
   if (!d) return null;
 
@@ -161,11 +157,6 @@ export function Home({ onStart, onExtra, onRevise, onSettings, freezeUsed }: { o
 
       <ScriptTrack enabled={d.settings.scriptTrack} introduced={d.introduced} onEnable={async () => { await saveSettings({ scriptTrack: true }); load().then(setD); }} />
 
-      {!voiceOk && (
-        <p className="rounded-xl bg-turmeric-soft px-4 py-3 text-sm">
-          No Tamil voice found on this device, so audio may be silent or wrong. On Windows: Settings → Time &amp; language → Language → add Tamil (with speech). On Android: install “Speech Services by Google” and download Tamil.
-        </p>
-      )}
       <p className="text-center text-xs text-muted">Lesson content is awaiting review by a native Malaysian Tamil speaker.</p>
     </div>
   );

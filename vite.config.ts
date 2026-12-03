@@ -11,6 +11,17 @@ export default defineConfig({
       registerType: 'prompt',
       injectRegister: false,
       includeAssets: ['icon.svg', 'apple-touch-icon.png'],
+      workbox: {
+        // Audio clips are cached the first time they play, so lessons work offline afterwards.
+        globIgnores: ['audio/**'],
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.startsWith('/audio/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'pesu-audio', expiration: { maxEntries: 2000 }, rangeRequests: true },
+          },
+        ],
+      },
       manifest: {
         id: '/',
         name: 'Pesu — Learn Malaysian Tamil',
