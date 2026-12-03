@@ -38,7 +38,7 @@ Files are picked up automatically, ordered by their `order` field. Set `"reviewe
 speaker has checked a unit. For real recordings, put clips in `public/audio/` and set `"audio": "file.mp3"` on a card.
 
 ## Deploying & updates
-Pushing to the `main` branch of this repository deploys to Vercel automatically (once the repo is connected in Vercel).
+Pushing to the `main` branch of this repository deploys to Vercel automatically.
 The installed app on your phone checks for a new version every time it's opened, and updates itself the next time
 you're on the home screen (never mid-lesson).
 
