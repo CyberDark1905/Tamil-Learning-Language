@@ -16,9 +16,12 @@ export default defineConfig({
         globIgnores: ['audio/**'],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.startsWith('/audio/'),
+            // Whole-file fetches (preloading) are cached for offline use. Range requests from the
+            // <audio> element go straight to the network: phones (iOS especially) are picky
+            // about media served from a service worker.
+            urlPattern: ({ url, request }) => url.pathname.startsWith('/audio/') && !request.headers.has('range'),
             handler: 'CacheFirst',
-            options: { cacheName: 'pesu-audio', expiration: { maxEntries: 2000 }, rangeRequests: true },
+            options: { cacheName: 'pesu-audio', expiration: { maxEntries: 2000 } },
           },
         ],
       },
