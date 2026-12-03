@@ -79,6 +79,10 @@ export function SettingsScreen({ onBack, onChange }: { onBack: () => void; onCha
         <p className="mt-2 text-xs text-muted">Downloads a daily repeating calendar event that pings you at this time (Malaysia time). The app also warns you on the home screen after this time if you haven't practised.</p>
       </Section>
 
+      <p className="text-center text-xs text-muted">
+        App version: {new Date(__BUILD_TIME__).toLocaleString('en-MY', { timeZone: 'Asia/Kuala_Lumpur', dateStyle: 'medium', timeStyle: 'short' })}
+      </p>
+
       <Section title="Danger zone">
         <Button variant="outline" onClick={reset} className="w-full !border-kumkum !text-kumkum">Reset all progress</Button>
       </Section>
