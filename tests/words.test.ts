@@ -22,3 +22,20 @@ describe('word book', () => {
     ]);
   });
 });
+
+describe('settings take effect', () => {
+  it('lowering the daily goal counts today right away if XP already reaches it', async () => {
+    const { refreshTodayGoal, getStreakInfo } = await import('../src/db/progress');
+    const { saveSettings } = await import('../src/db/db');
+    const { dayKey } = await import('../src/lib/day');
+    const today = dayKey();
+    await db.days.put({ date: today, xp: 40, newLearned: 4, reviews: 0, goalMet: false });
+    await saveSettings({ dailyGoal: 60 });
+    await refreshTodayGoal(today);
+    expect((await db.days.get(today))!.goalMet).toBe(false);
+    await saveSettings({ dailyGoal: 30 });
+    await refreshTodayGoal(today);
+    expect((await db.days.get(today))!.goalMet).toBe(true);
+    expect((await getStreakInfo(today)).streak).toBe(1);
+  });
+});

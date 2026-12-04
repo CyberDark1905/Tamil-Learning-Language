@@ -106,3 +106,16 @@ export async function learnedBatches(order: { id: string }[]): Promise<{ day: st
     .sort((a, b) => (a[0] < b[0] ? 1 : -1))
     .map(([day, ids]) => ({ day, ids: ids.sort((a, b) => pos.get(a)! - pos.get(b)!) }));
 }
+
+/**
+ * After the daily goal changes: if today's XP already reaches the new goal, count today
+ * toward the streak right away (instead of waiting for the next answer). Never un-counts a day.
+ */
+export async function refreshTodayGoal(today = dayKey()) {
+  const s = await getSettings();
+  const d = await db.days.get(today);
+  if (d && !d.goalMet && d.xp >= s.dailyGoal) {
+    await db.days.put({ ...d, goalMet: true });
+    await maybeGrantFreeze(today);
+  }
+}

@@ -183,7 +183,17 @@ function playElement(name: string, script: string, speed: number, skip: number) 
   el.onerror = () => speakWithDevice(script, speed * 0.85);
   // "#t=" skips the leading silence without waiting for the file to load first.
   el.src = `/audio/${name}#t=${skip.toFixed(2)}`;
+  // Keep the voice's natural pitch when slowed down or sped up.
+  (el as HTMLAudioElement & { preservesPitch?: boolean; webkitPreservesPitch?: boolean }).preservesPitch = true;
+  (el as HTMLAudioElement & { webkitPreservesPitch?: boolean }).webkitPreservesPitch = true;
+  // iPhone Safari resets the speed to 1× when a new clip loads, so set it again once the
+  // clip is loaded and once it is actually playing.
+  const applySpeed = () => {
+    if (el.playbackRate !== speed) el.playbackRate = speed;
+  };
   el.defaultPlaybackRate = el.playbackRate = speed;
+  el.onloadedmetadata = applySpeed;
+  el.onplaying = applySpeed;
   el.play().catch((e: DOMException) => {
     if (e?.name !== 'NotAllowedError' && e?.name !== 'AbortError') speakWithDevice(script, speed * 0.85);
   });
