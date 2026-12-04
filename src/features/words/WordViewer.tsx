@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ContentCard } from '../../content/types';
-import { AudioButton, CardFace, ExampleSentence, Notes, Pronunciation } from '../../components/ui';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { AudioButton, CardFace, ExampleSentence, ICON, Notes, Pronunciation, PulliDots } from '../../components/ui';
 import { clip, preload } from '../../lib/tts';
 
 function Arrow({ dir, disabled, onClick }: { dir: 'left' | 'right'; disabled: boolean; onClick: () => void }) {
@@ -10,11 +11,9 @@ function Arrow({ dir, disabled, onClick }: { dir: 'left' | 'right'; disabled: bo
       onClick={onClick}
       disabled={disabled}
       aria-label={dir === 'left' ? 'Previous word' : 'Next word'}
-      className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-leaf text-white transition active:scale-90 disabled:bg-line disabled:text-muted"
+      className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-leaf text-white transition-[background-color,color,transform] duration-150 ease-out hover:bg-leaf-ink active:scale-95 disabled:bg-raised disabled:text-muted"
     >
-      <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-        <path d={dir === 'left' ? 'M15 6l-6 6 6 6' : 'M9 6l6 6-6 6'} />
-      </svg>
+      {dir === 'left' ? <ChevronLeft size={22} strokeWidth={ICON.strokeWidth} /> : <ChevronRight size={22} strokeWidth={ICON.strokeWidth} />}
     </button>
   );
 }
@@ -60,13 +59,10 @@ export function WordViewer({ cards, startAt = 0 }: { cards: ContentCard[]; start
       <div className="mb-4 flex items-center gap-3">
         <Arrow dir="left" disabled={i === 0} onClick={() => go(-1)} />
         <div className="flex-1 text-center">
-          <p className="font-semibold">{i + 1} / {cards.length}</p>
+          <p className="text-sm text-ink-2">{i + 1} of {cards.length}</p>
           {cards.length <= 12 && (
-            <div className="mt-1 flex justify-center gap-1">
-              {cards.map((c, n) => (
-                <button key={c.id} type="button" aria-label={`Word ${n + 1}`} onClick={() => setI(n)}
-                  className={`h-2 rounded-full transition-all ${n === i ? 'w-5 bg-leaf' : 'w-2 bg-line'}`} />
-              ))}
+            <div className="mt-1">
+              <PulliDots count={cards.length} active={i} onSelect={setI} label={(n) => `Word ${n + 1}`} />
             </div>
           )}
         </div>

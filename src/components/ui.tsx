@@ -1,14 +1,18 @@
 import { useState, type ReactNode } from 'react';
+import { Volume2 } from 'lucide-react';
 import type { ContentCard } from '../content/types';
 import { clip, speak } from '../lib/tts';
 import { useRate } from '../lib/useRate';
+
+/** Icons: lucide, one size and stroke everywhere. */
+export const ICON = { size: 18, strokeWidth: 1.75 } as const;
 
 export function Button({
   children, onClick, variant = 'primary', disabled, className = '',
 }: { children: ReactNode; onClick?: () => void; variant?: 'primary' | 'ghost' | 'outline'; disabled?: boolean; className?: string }) {
   const styles = {
-    primary: 'bg-leaf text-white hover:bg-[#0c4129] disabled:bg-line disabled:text-muted',
-    outline: 'border-2 border-line bg-white text-ink hover:border-leaf',
+    primary: 'bg-leaf text-white hover:bg-leaf-ink disabled:bg-raised disabled:text-muted',
+    outline: 'bg-card text-ink ring-1 ring-line hover:bg-raised',
     ghost: 'text-leaf hover:bg-leaf-soft',
   }[variant];
   return (
@@ -16,38 +20,34 @@ export function Button({
       type="button"
       onClick={onClick}
       disabled={disabled}
-      className={`min-h-12 rounded-xl px-5 py-3 font-semibold transition-colors ${styles} ${className}`}
+      className={`min-h-12 rounded-[10px] px-5 py-3 font-medium transition-[background-color,color,transform] duration-150 ease-out active:scale-[0.98] ${styles} ${className}`}
     >
       {children}
     </button>
   );
 }
 
-export function SpeakerIcon({ className = 'h-5 w-5' }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
-      <path d="M11 5 6 9H2v6h4l5 4V5z" />
-      <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" />
-    </svg>
-  );
+/** Section label: sentence case, quiet. */
+export function Label({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return <p className={`text-sm font-medium text-muted ${className}`}>{children}</p>;
 }
 
 export function AudioButton({ card, size = 'md', slow = false }: { card: { id?: string; tamilScript: string; audio?: string }; size?: 'md' | 'lg'; slow?: boolean }) {
   const rate = useRate();
-  const dim = size === 'lg' ? 'h-16 w-16' : 'h-11 w-11';
+  const dim = size === 'lg' ? 'h-14 w-14' : 'h-11 w-11';
   return (
     <button
       type="button"
       aria-label={slow ? 'Play slowly' : 'Play audio'}
       onClick={() => speak({ script: card.tamilScript, audio: clip.card(card), rate: slow ? rate * 0.7 : rate })}
-      className={`${dim} grid shrink-0 place-items-center rounded-full bg-leaf-soft text-leaf transition hover:bg-leaf hover:text-white active:scale-90 active:bg-leaf active:text-white`}
+      className={`${dim} grid shrink-0 place-items-center rounded-full bg-leaf-soft text-leaf transition-[background-color,color,transform] duration-150 ease-out hover:bg-leaf hover:text-white active:scale-95 active:bg-leaf active:text-white`}
     >
-      {slow ? <span className="text-xs font-bold">0.7×</span> : <SpeakerIcon className={size === 'lg' ? 'h-7 w-7' : 'h-5 w-5'} />}
+      {slow ? <span className="text-xs font-medium">0.7×</span> : <Volume2 size={size === 'lg' ? 24 : ICON.size} strokeWidth={ICON.strokeWidth} />}
     </button>
   );
 }
 
-/** Syllable/stress guide. Hidden behind a tap while answering; always open on answers. */
+/** Syllable/stress guide. */
 export function Pronunciation({ card, hiddenByDefault = false }: { card: ContentCard; hiddenByDefault?: boolean }) {
   const [open, setOpen] = useState(!hiddenByDefault);
   if (!open) {
@@ -58,29 +58,38 @@ export function Pronunciation({ card, hiddenByDefault = false }: { card: Content
     );
   }
   return (
-    <div className="rounded-lg bg-turmeric-soft px-3 py-2 text-sm">
-      <span className="text-muted">Say it: </span>
-      <span className="font-mono font-semibold tracking-wide">{card.pronunciation}</span>
-      {card.kind !== 'letter' && <p className="mt-1 text-xs text-muted">CAPITALS = stressed syllable · aa/ee/oo = long vowel · double letters = hold the sound</p>}
+    <div className="rounded-[10px] bg-turmeric-soft px-4 py-3 text-sm">
+      <span className="text-ink-2">Say it </span>
+      <span className="font-mono font-medium text-ink">{card.pronunciation}</span>
+      {card.kind !== 'letter' && <p className="mt-1 text-xs text-muted">Capitals are stressed · aa, ee, oo are long · double letters are held</p>}
     </div>
   );
 }
 
+/** Tamil script size by length, so long phrases still sit well on a phone. */
+function scriptSize(script: string) {
+  const n = script.length;
+  if (n <= 10) return 'text-[40px]';
+  if (n <= 18) return 'text-[32px]';
+  return 'text-[26px]';
+}
+
+/** The word itself. The Tamil script is the page's one rich moment: large, in a serif drawn for Tamil. */
 export function CardFace({ card, showEnglish = true }: { card: ContentCard; showEnglish?: boolean }) {
   if (card.kind === 'letter') {
     return (
-      <div className="space-y-1">
-        <p className="font-tamil text-6xl font-bold leading-tight">{card.tamilScript}</p>
-        <p className="text-2xl font-bold">{card.tamilRoman}</p>
-        {showEnglish && <p className="text-lg">{card.english}</p>}
+      <div>
+        <p className="font-tamil text-[72px] leading-[1.25] text-ink">{card.tamilScript}</p>
+        <p className="mt-1 text-2xl font-medium">{card.tamilRoman}</p>
+        {showEnglish && <p className="mt-1 text-ink-2">{card.english}</p>}
       </div>
     );
   }
   return (
-    <div className="space-y-1">
-      <p className="text-3xl font-bold leading-tight">{card.tamilRoman}</p>
-      <p className="font-tamil text-lg text-muted">{card.tamilScript}</p>
-      {showEnglish && <p className="pt-1 text-lg">{card.english}</p>}
+    <div>
+      <p className={`font-tamil ${scriptSize(card.tamilScript)} leading-[1.35] text-ink`}>{card.tamilScript}</p>
+      <p className="mt-2 text-2xl font-medium leading-tight">{card.tamilRoman}</p>
+      {showEnglish && <p className="mt-1 text-lg text-ink-2">{card.english}</p>}
     </div>
   );
 }
@@ -90,18 +99,18 @@ export function ExampleSentence({ card }: { card: ContentCard }) {
   const ex = card.example;
   if (!ex) return null;
   return (
-    <div className="rounded-xl bg-white p-3 ring-1 ring-line">
-      <p className="mb-2 text-xs font-semibold uppercase text-muted">{card.kind === 'letter' ? 'In a word' : 'In a sentence'}</p>
+    <div className="rounded-2xl bg-card p-4 ring-1 ring-line">
+      <Label className="mb-3">{card.kind === 'letter' ? 'In a word' : 'In a sentence'}</Label>
       <div className="flex items-start gap-3">
         <AudioButton card={{ tamilScript: ex.tamilScript, audio: clip.example(card.id) }} />
-        <div className="flex-1 space-y-0.5">
-          <p className="text-lg font-semibold leading-snug">{ex.tamilRoman}</p>
-          <p className="font-tamil text-sm text-muted">{ex.tamilScript}</p>
-          <p className="text-leaf">"{ex.english}"</p>
+        <div className="min-w-0 flex-1">
+          <p className="font-tamil text-xl leading-[1.45] text-ink">{ex.tamilScript}</p>
+          <p className="mt-1 font-medium leading-snug">{ex.tamilRoman}</p>
+          <p className="mt-1 text-ink-2">{ex.english}</p>
         </div>
       </div>
-      <p className="mt-2 border-t border-line pt-2 text-sm text-ink/80">
-        <span className="font-semibold">How it's used: </span>
+      <p className="mt-4 border-t border-line pt-3 text-sm text-ink-2">
+        <span className="font-medium text-ink">How it's used </span>
         {ex.usage}
       </p>
     </div>
@@ -111,13 +120,40 @@ export function ExampleSentence({ card }: { card: ContentCard }) {
 export function Notes({ card }: { card: ContentCard }) {
   if (!card.notes && !card.alsoHeard) return null;
   return (
-    <div className="space-y-2 text-sm">
-      {card.notes && <p className="border-l-4 border-turmeric pl-3 text-ink/80">{card.notes}</p>}
+    <div className="space-y-2 text-sm text-ink-2">
+      {card.notes && <p>{card.notes}</p>}
       {card.alsoHeard && (
         <p className="text-muted">
-          You'll also hear in Malaysia: <span className="font-semibold italic">{card.alsoHeard}</span> (loanword)
+          Also heard in Malaysia: <span className="font-medium text-ink-2">{card.alsoHeard}</span> (loanword)
         </p>
       )}
+    </div>
+  );
+}
+
+/**
+ * Signature detail: pulli dots. In Tamil, a pulli is both the dot on a consonant (க்) and the
+ * grid of rice-flour dots a kolam is drawn around. Used only for the streak week and card position.
+ */
+export function PulliDots({ count, active, onSelect, label }: { count: number; active: number; onSelect?: (i: number) => void; label: (i: number) => string }) {
+  return (
+    <div className="flex items-center justify-center gap-2">
+      {Array.from({ length: count }, (_, i) => (
+        <button
+          key={i}
+          type="button"
+          aria-label={label(i)}
+          aria-current={i === active}
+          onClick={() => onSelect?.(i)}
+          className="grid h-4 w-4 place-items-center"
+        >
+          <span
+            className={`block h-2 w-2 rounded-full transition-[background-color,transform] duration-200 ease-out ${
+              i === active ? 'scale-125 bg-leaf' : i < active ? 'bg-leaf/40' : 'bg-ink/20'
+            }`}
+          />
+        </button>
+      ))}
     </div>
   );
 }

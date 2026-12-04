@@ -4,7 +4,8 @@ import { db, getSettings } from '../../db/db';
 import { introducedOn, loadProgressMap, markStoryRead, recordAnswer } from '../../db/progress';
 import { dayKey, endOfDay } from '../../lib/day';
 import { Rating, type Grade } from '../../srs/fsrs';
-import { Button } from '../../components/ui';
+import { X } from 'lucide-react';
+import { Button, ICON } from '../../components/ui';
 import { clip, preload } from '../../lib/tts';
 import { Choice, Intro, Recall, Story, Tiles } from '../exercises/exercises';
 import { buildRevision, buildSession, type SessionItem } from './buildSession';
@@ -74,8 +75,8 @@ export function Session({ onExit, mode = 'daily', cardIds, exitLabel = 'Back hom
     return (
       <Shell onExit={onExit} progress={1}>
         <div className="space-y-4 py-10 text-center">
-          <h2 className="text-2xl font-bold">All done for today</h2>
-          <p className="text-muted">No reviews due and today's new phrases are learned. Come back tomorrow. Rest helps memory!</p>
+          <h2 className="text-[28px] font-medium">Done for today</h2>
+          <p className="text-ink-2">No reviews are due and today's new phrases are learned. Rest helps memory, so come back tomorrow.</p>
           <Button onClick={onExit} className="w-full">{exitLabel}</Button>
         </div>
       </Shell>
@@ -100,14 +101,14 @@ export function Session({ onExit, mode = 'daily', cardIds, exitLabel = 'Back hom
     return (
       <Shell onExit={onExit} progress={1}>
         <div className="animate-pop space-y-6 py-6 text-center">
-          <p className="font-tamil text-4xl text-leaf">அருமை!</p>
-          <h2 className="text-2xl font-bold">{revise ? 'Revision done!' : 'Arumai! Great work'}</h2>
-          <div className="grid grid-cols-3 gap-2">
+          <p className="font-tamil text-[56px] leading-[1.3] text-leaf">அருமை</p>
+          <h2 className="text-[28px] font-medium leading-tight">{revise ? 'Practice done' : 'Arumai, well done'}</h2>
+          <div className="flex justify-center gap-2">
             {!revise && <Stat label="XP earned" value={`+${endXp - stats.startXp}`} />}
             {!revise && <Stat label="New phrases" value={stats.learned} />}
             <Stat label="Correct" value={`${stats.right}/${stats.right + stats.wrong}`} />
           </div>
-          <p className="text-muted">{revise ? "Extra practice like this helps words stick. Your review schedule isn't changed by it." : "Your next reviews are scheduled. Come back tomorrow to keep your streak!"}</p>
+          <p className="text-ink-2">{revise ? "Extra practice like this helps words stick. Your review schedule isn't changed by it." : "Your next reviews are scheduled. Come back tomorrow to keep your streak going."}</p>
           <Button onClick={onExit} className="w-full">{exitLabel}</Button>
         </div>
       </Shell>
@@ -142,11 +143,11 @@ function Shell({ children, onExit, progress }: { children: React.ReactNode; onEx
   return (
     <div className="mx-auto flex min-h-full max-w-lg flex-col px-5 pb-10 pt-4">
       <div className="mb-6 flex items-center gap-3">
-        <button type="button" onClick={onExit} aria-label="Close lesson" className="grid h-10 w-10 place-items-center rounded-full text-muted hover:bg-line">
-          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        <button type="button" onClick={onExit} aria-label="Close lesson" className="grid h-10 w-10 place-items-center rounded-full text-muted transition-colors duration-150 hover:bg-raised">
+          <X size={ICON.size} strokeWidth={ICON.strokeWidth} />
         </button>
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full rounded-full bg-leaf transition-all duration-300" style={{ width: `${Math.round(progress * 100)}%` }} />
+        <div className="h-2 flex-1 overflow-hidden rounded-full bg-raised">
+          <div className="h-full origin-left rounded-full bg-leaf transition-transform duration-300 ease-out" style={{ transform: `scaleX(${progress})` }} />
         </div>
       </div>
       {children}
@@ -156,9 +157,9 @@ function Shell({ children, onExit, progress }: { children: React.ReactNode; onEx
 
 function Stat({ label, value }: { label: string; value: React.ReactNode }) {
   return (
-    <div className="rounded-xl bg-white p-3 ring-1 ring-line">
-      <p className="text-2xl font-bold text-leaf">{value}</p>
-      <p className="text-xs text-muted">{label}</p>
+    <div className="min-w-24 flex-1 rounded-2xl bg-card px-3 py-4 ring-1 ring-line">
+      <p className="text-[28px] font-medium leading-none">{value}</p>
+      <p className="mt-2 text-xs text-muted">{label}</p>
     </div>
   );
 }

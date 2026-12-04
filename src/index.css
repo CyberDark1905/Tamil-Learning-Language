@@ -1,18 +1,39 @@
+@import "@fontsource-variable/figtree";
+@import "@fontsource-variable/noto-serif-tamil";
 @import "tailwindcss";
 
+/*
+ * Direction: patient, warm, a little homely. A Malaysian Tamil home:
+ * rice-flour kolam at the door, banana leaf, brass, paper.
+ * Chrome stays quiet (warm paper neutrals + one banana-leaf accent);
+ * the Tamil script, set large in Noto Serif Tamil, is the rich moment.
+ */
 @theme {
-  --color-paper: #fbf7ef;
-  --color-ink: #1d1b16;
-  --color-muted: #6b6457;
-  --color-line: #e6dfd0;
+  /* Warm neutral ramp */
+  --color-paper: #f7f4ee;      /* page */
+  --color-card: #fdfbf7;       /* raised card */
+  --color-raised: #efe9df;     /* inputs, pressed rows, tracks */
+  --color-ink: #1f1b16;        /* primary text */
+  --color-ink-2: #5e554a;      /* secondary text */
+  --color-muted: #7b7266;      /* meta, captions, icons */
+  --color-line: #e7e0d4;       /* hairline (ink at ~8%) */
+
+  /* The one accent: banana leaf */
   --color-leaf: #0f5132;
-  --color-leaf-soft: #e3efe7;
-  --color-turmeric: #e0a100;
-  --color-turmeric-soft: #fbf0cf;
-  --color-kumkum: #b3261e;
-  --color-kumkum-soft: #f8e1df;
-  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Noto Sans Tamil", "Nirmala UI", sans-serif;
-  --font-tamil: "Noto Sans Tamil", "Nirmala UI", "Latha", "Tamil Sangam MN", sans-serif;
+  --color-leaf-ink: #0b3f27;   /* pressed */
+  --color-leaf-soft: #e4eee7;
+
+  /* Kept only as the warm tint of the pronunciation guide */
+  --color-turmeric-soft: #f6ecd2;
+
+  /* Semantic, toned to the palette */
+  --color-kumkum: #b42318;
+  --color-kumkum-soft: #f7e4e0;
+
+  --font-sans: "Figtree Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-tamil: "Noto Serif Tamil Variable", "Noto Sans Tamil", "Nirmala UI", "Tamil Sangam MN", serif;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 html, body, #root { height: 100%; }
@@ -20,13 +41,18 @@ body {
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1; /* tabular figures for counts, XP, streaks */
+  -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
 }
 
 .font-tamil { font-family: var(--font-tamil); }
 
-@keyframes pop { 0% { transform: scale(.96); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
-.animate-pop { animation: pop .18s ease-out; }
+/* One entrance: a short fade and rise. */
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.animate-pop { animation: enter 320ms var(--ease-out) both; }
+
+:focus-visible { outline: 2px solid var(--color-leaf); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-pop { animation: none; }

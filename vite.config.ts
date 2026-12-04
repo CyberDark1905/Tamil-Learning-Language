@@ -17,6 +17,8 @@ export default defineConfig({
       workbox: {
         // Audio clips are cached the first time they play, so lessons work offline afterwards.
         globIgnores: ['audio/**'],
+        // Bundled fonts (Figtree, Noto Serif Tamil) are precached so the app looks right offline.
+        globPatterns: ['**/*.{js,css,html,woff2,png,svg,webmanifest}'],
         runtimeCaching: [
           {
             // Whole-file fetches (preloading) are cached for offline use. Range requests from the

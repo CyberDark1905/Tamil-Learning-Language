@@ -5,7 +5,8 @@ import { getStreakInfo, introducedOn, loadProgressMap } from '../../db/progress'
 import { InstallCard } from './InstallCard';
 import { PathList, ScriptTrack, TodayCard } from './HomeSections';
 import { addDays, dayKey, endOfDay, TZ } from '../../lib/day';
-import { Button } from '../../components/ui';
+import { ChevronRight, Settings as SettingsIcon } from 'lucide-react';
+import { Button, ICON } from '../../components/ui';
 import { WordViewer } from '../words/WordViewer';
 import { dayLabel, loadBatches, type Batch } from '../words/WordBook';
 
@@ -57,13 +58,13 @@ function nowHHMM() {
 /** Today's words (or the latest lesson's), one card at a time, plus links to quiz and the word book. */
 function YourWords({ batch, total, onRevise, onWordBook }: { batch: Batch | null; total: number; onRevise: (ids: string[]) => void; onWordBook: () => void }) {
   return (
-    <section className="rounded-2xl bg-white p-5 ring-1 ring-line">
-      <div className="mb-3 flex items-baseline justify-between">
-        <p className="text-sm font-semibold uppercase text-turmeric">{!batch ? 'Your words' : batch.day === dayKey() ? "Today's words" : `Last lesson · ${dayLabel(batch.day)}`}</p>
+    <section className="rounded-2xl bg-card p-5 ring-1 ring-line">
+      <div className="mb-4 flex items-baseline justify-between">
+        <p className="font-medium">{!batch ? 'Your words' : batch.day === dayKey() ? "Today's words" : `Last lesson · ${dayLabel(batch.day)}`}</p>
         {batch && <p className="text-sm text-muted">{batch.cards.length} learned</p>}
       </div>
       {!batch ? (
-        <p className="text-muted">Words you learn will appear here as cards you can flip through, and stay in your word book forever.</p>
+        <p className="text-ink-2">Words you learn will appear here as cards you can flip through, and stay in your word book forever.</p>
       ) : (
         <>
           <WordViewer key={batch.day} cards={batch.cards} />
@@ -71,8 +72,8 @@ function YourWords({ batch, total, onRevise, onWordBook }: { batch: Batch | null
         </>
       )}
       {total > 0 && (
-        <button type="button" onClick={onWordBook} className="mt-3 flex min-h-12 w-full items-center justify-between rounded-xl bg-leaf-soft px-4 font-semibold text-leaf">
-          <span>Word book · all {total} words</span><span aria-hidden>→</span>
+        <button type="button" onClick={onWordBook} className="mt-2 flex min-h-12 w-full items-center justify-between rounded-[10px] px-4 font-medium text-leaf transition-colors duration-150 hover:bg-leaf-soft">
+          <span>Word book · all {total} words</span><ChevronRight size={ICON.size} strokeWidth={ICON.strokeWidth} aria-hidden />
         </button>
       )}
     </section>
@@ -95,44 +96,35 @@ export function Home({ onStart, onExtra, onRevise, onWordBook, onSettings, freez
     <div className="mx-auto max-w-lg space-y-5 px-5 pb-12 pt-6">
       <header className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-extrabold tracking-tight text-leaf">Pesu <span className="font-tamil text-lg font-semibold text-muted">பேசு</span></h1>
+          <h1 className="flex items-baseline gap-2 text-xl font-semibold text-ink">Pesu <span className="font-tamil text-lg font-normal text-leaf">பேசு</span></h1>
           <p className="text-sm text-muted">Spoken Malaysian Tamil</p>
         </div>
-        <button type="button" onClick={onSettings} aria-label="Settings" className="grid h-11 w-11 place-items-center rounded-full text-muted hover:bg-line">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" /></svg>
+        <button type="button" onClick={onSettings} aria-label="Settings" className="grid h-11 w-11 place-items-center rounded-full text-muted transition-colors duration-150 hover:bg-raised">
+          <SettingsIcon size={20} strokeWidth={ICON.strokeWidth} />
         </button>
       </header>
 
       <InstallCard />
 
       {freezeUsed && (
-        <p className="rounded-xl bg-turmeric-soft px-4 py-3 text-sm">You missed yesterday, so a streak freeze saved your streak. Don't miss today!</p>
+        <p className="rounded-[10px] bg-raised px-4 py-3 text-sm text-ink-2">You missed yesterday, so a streak freeze kept your streak going. A lesson today keeps it alive.</p>
       )}
       {lateReminder && work > 0 && (
-        <p className="rounded-xl bg-kumkum-soft px-4 py-3 text-sm font-medium text-kumkum">
+        <p className="rounded-[10px] bg-kumkum-soft px-4 py-3 text-sm font-medium text-kumkum">
           It's past {d.settings.reminderTime}. Your {d.streak}-day streak ends at midnight. One short lesson keeps it alive.
         </p>
       )}
 
       {/* Streak + goal */}
-      <section className="rounded-2xl bg-white p-5 ring-1 ring-line">
-        <div className="flex items-center gap-5">
-          <GoalRing pct={pct} xp={d.todayXp} goal={d.settings.dailyGoal} />
+      <section className="rounded-2xl bg-card p-5 ring-1 ring-line">
+        <div className="flex items-center gap-4">
           <div className="flex-1">
-            <p className="text-4xl font-extrabold">{d.streak}<span className="ml-1 text-base font-semibold text-muted">day streak</span></p>
-            <p className="text-sm text-muted">Best: {d.longest} · Freezes: {d.settings.freezes}</p>
+            <p className="flex items-baseline gap-2"><span className="text-[40px] font-medium leading-none">{d.streak}</span><span className="text-ink-2">day streak</span></p>
+            <p className="mt-2 text-sm text-muted">Best {d.longest} · {d.settings.freezes} {d.settings.freezes === 1 ? 'freeze' : 'freezes'}</p>
           </div>
+          <GoalRing pct={pct} xp={d.todayXp} goal={d.settings.dailyGoal} />
         </div>
-        <div className="mt-4 flex justify-between">
-          {d.week.map((w) => (
-            <div key={w.day} className="flex flex-col items-center gap-1">
-              <span className={`grid h-8 w-8 place-items-center rounded-full text-xs font-bold ${w.met ? 'bg-leaf text-white' : w.frozen ? 'bg-turmeric-soft text-[#8a6300]' : 'bg-paper text-muted ring-1 ring-line'}`}>
-                {w.met ? '✓' : w.frozen ? '–' : ''}
-              </span>
-              <span className="text-xs text-muted">{dayName(w.day)}</span>
-            </div>
-          ))}
-        </div>
+        <KolamWeek week={d.week} dayName={dayName} />
       </section>
 
       {/* Today */}
@@ -140,7 +132,7 @@ export function Home({ onStart, onExtra, onRevise, onWordBook, onSettings, freez
 
       <YourWords batch={d.latest} total={d.totalLearned} onRevise={onRevise} onWordBook={onWordBook} />
 
-      <PathList title="Your path · speaking" list={units} introduced={d.introduced} />
+      <PathList title="Your path" list={units} introduced={d.introduced} />
 
       <ScriptTrack enabled={d.settings.scriptTrack} introduced={d.introduced} onEnable={async () => { await saveSettings({ scriptTrack: true }); load().then(setD); }} />
 
@@ -155,12 +147,53 @@ function GoalRing({ pct, xp, goal }: { pct: number; xp: number; goal: number }) 
   return (
     <div className="relative h-20 w-20 shrink-0" role="img" aria-label={`${xp} of ${goal} XP today`}>
       <svg viewBox="0 0 80 80" className="h-20 w-20 -rotate-90">
-        <circle cx="40" cy="40" r={r} fill="none" stroke="var(--color-line)" strokeWidth="8" />
-        <circle cx="40" cy="40" r={r} fill="none" stroke={pct >= 1 ? 'var(--color-leaf)' : 'var(--color-turmeric)'} strokeWidth="8" strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct)} className="transition-all duration-500" />
+        <circle cx="40" cy="40" r={r} fill="none" stroke="var(--color-raised)" strokeWidth="6" />
+        <circle cx="40" cy="40" r={r} fill="none" stroke="var(--color-leaf)" strokeWidth="6" strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct)} style={{ transition: 'stroke-dashoffset 500ms var(--ease-out)' }} />
       </svg>
       <div className="absolute inset-0 grid place-items-center text-center leading-tight">
-        <div><p className="text-lg font-bold">{xp}</p><p className="text-[10px] text-muted">/ {goal} XP</p></div>
+        <div><p className="text-lg font-medium">{xp}</p><p className="text-[11px] text-muted">of {goal} XP</p></div>
       </div>
     </div>
+  );
+}
+
+/**
+ * Signature: the week as kolam pulli. Each day is a rice-flour dot; days you practised are
+ * filled with leaf green, and consecutive days are joined by a kolam line that weaves
+ * over and under, the way a kolam is drawn around its dots.
+ */
+function KolamWeek({ week, dayName }: { week: { day: string; met: boolean; frozen: boolean }[]; dayName: (k: string) => string }) {
+  const step = 44;
+  const x = (i: number) => 22 + i * step;
+  const kept = (i: number) => week[i].met || week[i].frozen;
+  return (
+    <svg viewBox={`0 0 ${step * week.length} 52`} className="mt-5 w-full" role="img" aria-label={`Practised ${week.filter((w) => w.met).length} of the last 7 days`}>
+      {week.slice(0, -1).map((_, i) => {
+        if (!kept(i) || !kept(i + 1)) return null;
+        const y = i % 2 === 0 ? 34 : 2; // weave under, then over
+        return (
+          <path key={'l' + i} d={`M ${x(i) + 8} 18 C ${x(i) + 18} ${y}, ${x(i + 1) - 18} ${y}, ${x(i + 1) - 8} 18`}
+            fill="none" stroke="var(--color-leaf)" strokeWidth="1.5" strokeLinecap="round" opacity="0.55" />
+        );
+      })}
+      {week.map((w, i) => {
+        const today = i === week.length - 1;
+        return (
+          <g key={w.day}>
+            {w.met ? (
+              <circle cx={x(i)} cy={18} r={6} fill="var(--color-leaf)" />
+            ) : w.frozen ? (
+              <circle cx={x(i)} cy={18} r={5} fill="none" stroke="var(--color-leaf)" strokeWidth="1.5" />
+            ) : (
+              <circle cx={x(i)} cy={18} r={2.5} fill="var(--color-ink)" opacity="0.22" />
+            )}
+            {today && !w.met && <circle cx={x(i)} cy={18} r={8} fill="none" stroke="var(--color-leaf)" strokeWidth="1.5" strokeDasharray="2 3" />}
+            <text x={x(i)} y={48} textAnchor="middle" fontSize="12" fill={today ? 'var(--color-ink)' : 'var(--color-muted)'} fontWeight={today ? 500 : 400}>
+              {dayName(w.day)}
+            </text>
+          </g>
+        );
+      })}
+    </svg>
   );
 }

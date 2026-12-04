@@ -3,7 +3,8 @@ import { curriculum, getCard, scriptCurriculum } from '../../content';
 import type { ContentCard } from '../../content/types';
 import { learnedBatches } from '../../db/progress';
 import { addDays, dayKey, TZ } from '../../lib/day';
-import { Button } from '../../components/ui';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { Button, ICON, Label } from '../../components/ui';
 import { WordViewer } from './WordViewer';
 
 export interface Batch {
@@ -23,9 +24,7 @@ export function dayLabel(day: string) {
   return new Date(`${day}T12:00:00+08:00`).toLocaleDateString('en-MY', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short' });
 }
 
-const BackIcon = () => (
-  <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M15 6l-6 6 6 6" /></svg>
-);
+const BackIcon = () => <ChevronLeft size={ICON.size} strokeWidth={ICON.strokeWidth} />;
 
 /**
  * Every word and phrase ever learned, kept permanently, grouped by the day it was learned.
@@ -43,8 +42,8 @@ export function WordBook({ onBack, onRevise }: { onBack: () => void; onRevise: (
     return (
       <div className="mx-auto max-w-lg px-5 pb-12 pt-6">
         <div className="mb-5 flex items-center gap-3">
-          <button type="button" onClick={() => setOpen(null)} aria-label="Back to word book" className="grid h-10 w-10 place-items-center rounded-full hover:bg-line"><BackIcon /></button>
-          <h1 className="flex-1 text-xl font-bold">{open.title}</h1>
+          <button type="button" onClick={() => setOpen(null)} aria-label="Back to word book" className="grid h-10 w-10 place-items-center rounded-full text-ink-2 transition-colors duration-150 hover:bg-raised"><BackIcon /></button>
+          <h1 className="flex-1 text-xl font-medium">{open.title}</h1>
         </div>
         <WordViewer cards={open.cards} />
         <Button variant="outline" onClick={() => onRevise(open.cards.map((c) => c.id))} className="mt-6 w-full">Quiz me on these</Button>
@@ -55,35 +54,35 @@ export function WordBook({ onBack, onRevise }: { onBack: () => void; onRevise: (
   return (
     <div className="mx-auto max-w-lg space-y-5 px-5 pb-12 pt-6">
       <div className="flex items-center gap-3">
-        <button type="button" onClick={onBack} aria-label="Back" className="grid h-10 w-10 place-items-center rounded-full hover:bg-line"><BackIcon /></button>
+        <button type="button" onClick={onBack} aria-label="Back" className="grid h-10 w-10 place-items-center rounded-full text-ink-2 transition-colors duration-150 hover:bg-raised"><BackIcon /></button>
         <div>
-          <h1 className="text-xl font-bold">Word book</h1>
+          <h1 className="text-xl font-medium">Word book</h1>
           <p className="text-sm text-muted">Everything you've learned, kept forever.</p>
         </div>
       </div>
 
       {all.length === 0 ? (
-        <p className="rounded-xl bg-white p-5 text-muted ring-1 ring-line">Finish your first lesson and your words will be saved here.</p>
+        <p className="rounded-2xl bg-card p-5 text-ink-2 ring-1 ring-line">Finish your first lesson and your words will be saved here.</p>
       ) : (
         <>
           <button type="button" onClick={() => setOpen({ title: `All words (${all.length})`, cards: all })}
-            className="flex w-full items-center justify-between rounded-2xl bg-leaf p-5 text-left text-white">
+            className="flex w-full items-center justify-between rounded-2xl bg-card p-5 text-left ring-1 ring-line transition-colors duration-150 hover:bg-raised">
             <div>
-              <p className="text-lg font-bold">All words</p>
-              <p className="text-sm opacity-80">{all.length} learned, in lesson order</p>
+              <p className="text-lg font-medium">All words</p>
+              <p className="text-sm text-ink-2">{all.length} learned, in lesson order</p>
             </div>
-            <span className="text-2xl">→</span>
+            <ChevronRight size={ICON.size} strokeWidth={ICON.strokeWidth} className="text-muted" />
           </button>
 
           <section className="space-y-2">
-            <h2 className="text-sm font-semibold uppercase text-muted">By day</h2>
+            <Label>By day</Label>
             {batches.map((b) => (
-              <div key={b.day} className="rounded-xl bg-white p-4 ring-1 ring-line">
+              <div key={b.day} className="rounded-2xl bg-card p-4 ring-1 ring-line">
                 <div className="flex items-baseline justify-between">
-                  <p className="font-semibold">{dayLabel(b.day)}</p>
+                  <p className="font-medium">{dayLabel(b.day)}</p>
                   <p className="text-sm text-muted">{b.cards.length} learned</p>
                 </div>
-                <p className="mt-1 truncate text-sm text-muted">{b.cards.map((c) => c.tamilRoman).join(' · ')}</p>
+                <p className="mt-1 truncate text-sm text-ink-2">{b.cards.map((c) => c.tamilRoman).join(' · ')}</p>
                 <div className="mt-3 grid grid-cols-2 gap-2">
                   <Button onClick={() => setOpen({ title: `${dayLabel(b.day)} (${b.cards.length})`, cards: b.cards })} className="!min-h-10 !py-2 text-sm">View cards</Button>
                   <Button variant="outline" onClick={() => onRevise(b.cards.map((c) => c.id))} className="!min-h-10 !py-2 text-sm">Quiz me</Button>
