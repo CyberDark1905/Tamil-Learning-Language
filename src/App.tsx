@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { getSettings } from './db/db';
+import { getSettings, saveSettings } from './db/db';
 import { applyFreezeIfNeeded } from './db/progress';
 import { initVoices } from './lib/tts';
 import { applyUpdateNow, isUpdateReady, onInstallChange } from './lib/pwa';
@@ -43,7 +43,7 @@ export default function App() {
   };
 
   return (
-    <RateContext.Provider value={rate}>
+    <RateContext.Provider value={{ rate, setRate: (r: number) => { setRate(r); void saveSettings({ speechRate: r }); } }}>
       {view === 'home' && <Home key={homeKey} freezeUsed={freezeUsed} onStart={() => setView('session')} onExtra={() => setView('extra')} onRevise={(ids) => revise(ids, 'home')} onWordBook={() => setView('words')} onSettings={() => setView('settings')} />}
       {view === 'session' && <Session onExit={goHome} />}
       {view === 'extra' && <Session mode="extra" onExit={goHome} />}

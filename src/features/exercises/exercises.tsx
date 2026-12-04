@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { ContentCard, Unit } from '../../content/types';
-import { AudioButton, Button, CardFace, ExampleSentence, Label, Notes, Pronunciation } from '../../components/ui';
+import { AudioButton, SpeedButton, Button, CardFace, ExampleSentence, Label, Notes, Pronunciation } from '../../components/ui';
 import { clip, preload, speak } from '../../lib/tts';
 import { useRate } from '../../lib/useRate';
 import { Rating, type Grade } from '../../srs/fsrs';
@@ -28,7 +28,7 @@ function Feedback({ card, correct, onContinue }: { card: ContentCard; correct: b
       )}
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1"><CardFace card={card} /></div>
-        <div className="flex flex-col gap-2"><AudioButton card={card} /><AudioButton card={card} slow /></div>
+        <div className="flex flex-col gap-2"><AudioButton card={card} /><SpeedButton card={card} /></div>
       </div>
       <Pronunciation card={card} />
       <ExampleSentence card={card} />
@@ -46,7 +46,7 @@ export function Intro({ card, onDone }: { card: ContentCard; onDone: () => void 
       <Label>{card.kind === 'letter' ? 'New letter' : 'New phrase'}</Label>
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1"><CardFace card={card} /></div>
-        <div className="flex flex-col gap-2"><AudioButton card={card} size="lg" /><AudioButton card={card} slow /></div>
+        <div className="flex flex-col gap-2"><AudioButton card={card} size="lg" /><SpeedButton card={card} /></div>
       </div>
       <Pronunciation card={card} />
       <ExampleSentence card={card} />
@@ -103,7 +103,7 @@ function RecallAnswer({ card, onDone }: { card: ContentCard; onDone: Done }) {
     <div className="animate-pop space-y-4">
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1"><CardFace card={card} showEnglish={card.kind === 'letter'} /></div>
-        <div className="flex flex-col gap-2"><AudioButton card={card} /><AudioButton card={card} slow /></div>
+        <div className="flex flex-col gap-2"><AudioButton card={card} /><SpeedButton card={card} /></div>
       </div>
       <Pronunciation card={card} />
       <ExampleSentence card={card} />

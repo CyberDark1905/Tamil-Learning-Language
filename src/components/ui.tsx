@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { Volume2 } from 'lucide-react';
 import type { ContentCard } from '../content/types';
 import { clip, speak } from '../lib/tts';
-import { useRate } from '../lib/useRate';
+import { NATURAL_RATE, SPEED_STEPS, speedOf, useRate, useSetRate } from '../lib/useRate';
 
 /** Icons: lucide, one size and stroke everywhere. */
 export const ICON = { size: 18, strokeWidth: 1.75 } as const;
@@ -43,6 +43,32 @@ export function AudioButton({ card, size = 'md', slow = false }: { card: { id?: 
       className={`${dim} grid shrink-0 place-items-center rounded-full bg-leaf-soft text-leaf transition-[background-color,color,transform] duration-150 ease-out hover:bg-leaf hover:text-white active:scale-95 active:bg-leaf active:text-white`}
     >
       {slow ? <span className="text-xs font-medium">0.7×</span> : <Volume2 size={size === 'lg' ? 24 : ICON.size} strokeWidth={ICON.strokeWidth} />}
+    </button>
+  );
+}
+
+/**
+ * Shows the current audio speed (the same setting as in Settings). Tapping moves to the next
+ * speed (0.7× → 1.0× → 1.3×), saves it, and plays the word at that speed.
+ */
+export function SpeedButton({ card }: { card: { id?: string; tamilScript: string; audio?: string } }) {
+  const rate = useRate();
+  const setRate = useSetRate();
+  const speed = speedOf(rate);
+  const label = `${Number.isInteger(speed) ? speed.toFixed(1) : String(speed)}×`; // 1.0×, 0.7×, 0.85×
+  return (
+    <button
+      type="button"
+      aria-label={`Audio speed ${label}. Tap to change`}
+      onClick={() => {
+        const next = SPEED_STEPS.find((s) => s > speed + 0.01) ?? SPEED_STEPS[0];
+        const r = next * NATURAL_RATE;
+        setRate(r);
+        speak({ script: card.tamilScript, audio: clip.card(card), rate: r });
+      }}
+      className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-raised text-ink-2 transition-[background-color,transform] duration-150 ease-out hover:bg-line active:scale-95"
+    >
+      <span className="text-xs font-medium tabular-nums">{label}</span>
     </button>
   );
 }

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ContentCard } from '../../content/types';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { AudioButton, CardFace, ExampleSentence, ICON, Notes, Pronunciation, PulliDots } from '../../components/ui';
+import { AudioButton, SpeedButton, CardFace, ExampleSentence, ICON, Notes, Pronunciation, PulliDots } from '../../components/ui';
 import { clip, preload } from '../../lib/tts';
 
 function Arrow({ dir, disabled, onClick }: { dir: 'left' | 'right'; disabled: boolean; onClick: () => void }) {
@@ -72,7 +72,7 @@ export function WordViewer({ cards, startAt = 0 }: { cards: ContentCard[]; start
       <div key={card.id} className="animate-pop space-y-4">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1"><CardFace card={card} /></div>
-          <div className="flex flex-col gap-2"><AudioButton card={card} /><AudioButton card={card} slow /></div>
+          <div className="flex flex-col gap-2"><AudioButton card={card} /><SpeedButton card={card} /></div>
         </div>
         <Pronunciation card={card} />
         <ExampleSentence card={card} />

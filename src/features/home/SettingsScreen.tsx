@@ -1,14 +1,12 @@
 import { useEffect, useState } from 'react';
 import { db, getSettings, saveSettings, type Settings } from '../../db/db';
 import { refreshTodayGoal } from '../../db/progress';
+import { NATURAL_RATE, speedOf } from '../../lib/useRate';
 import { downloadReminder } from '../../lib/reminder';
 import { speak } from '../../lib/tts';
 import { ChevronLeft } from 'lucide-react';
 import { Button, ICON } from '../../components/ui';
 
-/** The stored speech rate that plays a recording at its natural pace. */
-const NATURAL = 0.85;
-const speedOf = (rate: number) => Math.round((rate / NATURAL) * 100) / 100;
 
 const GOALS = [
   { xp: 30, label: 'Casual', hint: '~5 min' },
@@ -71,7 +69,7 @@ export function SettingsScreen({ onBack, onChange }: { onBack: () => void; onCha
       <Section title="Audio speed">
         {/* Shown as a playback multiplier: 1.00× is the recording's natural pace (stored internally as 0.85). */}
         <input type="range" min={0.7} max={1.3} step={0.05} value={speedOf(s.speechRate)} aria-label="Audio speed"
-          onChange={(e) => update({ speechRate: Number(e.target.value) * NATURAL })} className="w-full accent-[var(--color-leaf)]" />
+          onChange={(e) => update({ speechRate: Number(e.target.value) * NATURAL_RATE })} className="w-full accent-[var(--color-leaf)]" />
         <div className="flex justify-between text-xs text-muted"><span>Slower</span><span>Normal</span><span>Faster</span></div>
         <div className="mt-2 flex items-center justify-between text-sm text-ink-2">
           <span>{speedOf(s.speechRate).toFixed(2)}×{Math.abs(speedOf(s.speechRate) - 1) < 0.01 ? ' (normal)' : ''}</span>
