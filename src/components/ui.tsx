@@ -69,9 +69,10 @@ export function Pronunciation({ card, hiddenByDefault = false }: { card: Content
 /** Tamil script size by length, so long phrases still sit well on a phone. */
 function scriptSize(script: string) {
   const n = script.length;
-  if (n <= 10) return 'text-[40px]';
-  if (n <= 18) return 'text-[32px]';
-  return 'text-[26px]';
+  // Scales down on narrow phones so the word never pushes the speaker buttons out.
+  if (n <= 10) return 'text-[clamp(30px,10vw,40px)]';
+  if (n <= 18) return 'text-[clamp(24px,8vw,32px)]';
+  return 'text-[clamp(22px,7vw,26px)]';
 }
 
 /** The word itself. The Tamil script is the page's one rich moment: large, in a serif drawn for Tamil. */
@@ -79,7 +80,7 @@ export function CardFace({ card, showEnglish = true }: { card: ContentCard; show
   if (card.kind === 'letter') {
     return (
       <div>
-        <p className="font-tamil text-[72px] leading-[1.25] text-ink">{card.tamilScript}</p>
+        <p className="font-tamil text-[clamp(56px,18vw,72px)] leading-[1.25] text-ink">{card.tamilScript}</p>
         <p className="mt-1 text-2xl font-medium">{card.tamilRoman}</p>
         {showEnglish && <p className="mt-1 text-ink-2">{card.english}</p>}
       </div>
@@ -87,7 +88,7 @@ export function CardFace({ card, showEnglish = true }: { card: ContentCard; show
   }
   return (
     <div>
-      <p className={`font-tamil ${scriptSize(card.tamilScript)} leading-[1.35] text-ink`}>{card.tamilScript}</p>
+      <p className={`font-tamil ${scriptSize(card.tamilScript)} leading-[1.35] text-ink [overflow-wrap:anywhere]`}>{card.tamilScript}</p>
       <p className="mt-2 text-2xl font-medium leading-tight">{card.tamilRoman}</p>
       {showEnglish && <p className="mt-1 text-lg text-ink-2">{card.english}</p>}
     </div>
@@ -137,7 +138,7 @@ export function Notes({ card }: { card: ContentCard }) {
  */
 export function PulliDots({ count, active, onSelect, label }: { count: number; active: number; onSelect?: (i: number) => void; label: (i: number) => string }) {
   return (
-    <div className="flex items-center justify-center gap-2">
+    <div className="flex flex-wrap items-center justify-center gap-1">
       {Array.from({ length: count }, (_, i) => (
         <button
           key={i}

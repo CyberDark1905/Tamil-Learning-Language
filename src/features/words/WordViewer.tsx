@@ -58,9 +58,10 @@ export function WordViewer({ cards, startAt = 0 }: { cards: ContentCard[]; start
       {/* Arrows on top so they stay in the same place, whatever the card's length. */}
       <div className="mb-4 flex items-center gap-3">
         <Arrow dir="left" disabled={i === 0} onClick={() => go(-1)} />
-        <div className="flex-1 text-center">
+        {/* min-w-0 lets the middle shrink, so the arrows always stay inside the card */}
+        <div className="min-w-0 flex-1 text-center">
           <p className="text-sm text-ink-2">{i + 1} of {cards.length}</p>
-          {cards.length <= 12 && (
+          {cards.length <= 6 && (
             <div className="mt-1">
               <PulliDots count={cards.length} active={i} onSelect={setI} label={(n) => `Word ${n + 1}`} />
             </div>
@@ -70,7 +71,7 @@ export function WordViewer({ cards, startAt = 0 }: { cards: ContentCard[]; start
       </div>
       <div key={card.id} className="animate-pop space-y-4">
         <div className="flex items-start gap-3">
-          <div className="flex-1"><CardFace card={card} /></div>
+          <div className="min-w-0 flex-1"><CardFace card={card} /></div>
           <div className="flex flex-col gap-2"><AudioButton card={card} /><AudioButton card={card} slow /></div>
         </div>
         <Pronunciation card={card} />

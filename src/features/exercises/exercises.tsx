@@ -27,7 +27,7 @@ function Feedback({ card, correct, onContinue }: { card: ContentCard; correct: b
         </p>
       )}
       <div className="flex items-start gap-3">
-        <div className="flex-1"><CardFace card={card} /></div>
+        <div className="min-w-0 flex-1"><CardFace card={card} /></div>
         <div className="flex flex-col gap-2"><AudioButton card={card} /><AudioButton card={card} slow /></div>
       </div>
       <Pronunciation card={card} />
@@ -45,7 +45,7 @@ export function Intro({ card, onDone }: { card: ContentCard; onDone: () => void 
     <div className="space-y-5">
       <Label>{card.kind === 'letter' ? 'New letter' : 'New phrase'}</Label>
       <div className="flex items-start gap-3">
-        <div className="flex-1"><CardFace card={card} /></div>
+        <div className="min-w-0 flex-1"><CardFace card={card} /></div>
         <div className="flex flex-col gap-2"><AudioButton card={card} size="lg" /><AudioButton card={card} slow /></div>
       </div>
       <Pronunciation card={card} />
@@ -102,7 +102,7 @@ function RecallAnswer({ card, onDone }: { card: ContentCard; onDone: Done }) {
   return (
     <div className="animate-pop space-y-4">
       <div className="flex items-start gap-3">
-        <div className="flex-1"><CardFace card={card} showEnglish={card.kind === 'letter'} /></div>
+        <div className="min-w-0 flex-1"><CardFace card={card} showEnglish={card.kind === 'letter'} /></div>
         <div className="flex flex-col gap-2"><AudioButton card={card} /><AudioButton card={card} slow /></div>
       </div>
       <Pronunciation card={card} />
