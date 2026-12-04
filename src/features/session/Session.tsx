@@ -9,10 +9,10 @@ import { clip, preload } from '../../lib/tts';
 import { Choice, Intro, Recall, Story, Tiles } from '../exercises/exercises';
 import { buildRevision, buildSession, type SessionItem } from './buildSession';
 
-/** daily = normal lesson; extra = another batch of new items today (user confirmed); revise = practise today's items. */
+/** daily = normal lesson; extra = another batch of new items today (user confirmed); revise = quiz on chosen learned items (default: today's). */
 export type SessionMode = 'daily' | 'extra' | 'revise';
 
-export function Session({ onExit, mode = 'daily' }: { onExit: () => void; mode?: SessionMode }) {
+export function Session({ onExit, mode = 'daily', cardIds, exitLabel = 'Back home' }: { onExit: () => void; mode?: SessionMode; cardIds?: string[]; exitLabel?: string }) {
   const revise = mode === 'revise';
   const extra = mode === 'extra';
   const [queue, setQueue] = useState<SessionItem[] | null>(null);
@@ -26,7 +26,7 @@ export function Session({ onExit, mode = 'daily' }: { onExit: () => void; mode?:
       const today = dayKey();
       const counts = await introducedOn(today);
       if (revise) {
-        const ids = new Set(counts.ids);
+        const ids = new Set(cardIds ?? counts.ids);
         setQueue(buildRevision([...curriculum, ...scriptCurriculum].filter((c) => ids.has(c.id))));
         return;
       }
@@ -76,7 +76,7 @@ export function Session({ onExit, mode = 'daily' }: { onExit: () => void; mode?:
         <div className="space-y-4 py-10 text-center">
           <h2 className="text-2xl font-bold">All done for today</h2>
           <p className="text-muted">No reviews due and today's new phrases are learned. Come back tomorrow. Rest helps memory!</p>
-          <Button onClick={onExit} className="w-full">Back home</Button>
+          <Button onClick={onExit} className="w-full">{exitLabel}</Button>
         </div>
       </Shell>
     );
@@ -107,8 +107,8 @@ export function Session({ onExit, mode = 'daily' }: { onExit: () => void; mode?:
             {!revise && <Stat label="New phrases" value={stats.learned} />}
             <Stat label="Correct" value={`${stats.right}/${stats.right + stats.wrong}`} />
           </div>
-          <p className="text-muted">{revise ? "Revising on the same day helps the new phrases stick. Your review schedule isn't changed by this practice." : "Your next reviews are scheduled. Come back tomorrow to keep your streak!"}</p>
-          <Button onClick={onExit} className="w-full">Back home</Button>
+          <p className="text-muted">{revise ? "Extra practice like this helps words stick. Your review schedule isn't changed by it." : "Your next reviews are scheduled. Come back tomorrow to keep your streak!"}</p>
+          <Button onClick={onExit} className="w-full">{exitLabel}</Button>
         </div>
       </Shell>
     );

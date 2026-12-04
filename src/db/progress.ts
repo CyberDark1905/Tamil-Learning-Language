@@ -92,3 +92,17 @@ export async function introducedOn(day: string) {
   const script = ids.filter(isScriptCard);
   return { ids, main: ids.length - script.length, script: script.length };
 }
+
+/** Everything ever learned, grouped by the day it was learned (newest day first, lesson order within a day). */
+export async function learnedBatches(order: { id: string }[]): Promise<{ day: string; ids: string[] }[]> {
+  const rows = await db.progress.toArray();
+  const pos = new Map(order.map((c, i) => [c.id, i]));
+  const byDay = new Map<string, string[]>();
+  for (const r of rows) {
+    if (!pos.has(r.cardId)) continue;
+    byDay.set(r.introducedOn, [...(byDay.get(r.introducedOn) ?? []), r.cardId]);
+  }
+  return [...byDay.entries()]
+    .sort((a, b) => (a[0] < b[0] ? 1 : -1))
+    .map(([day, ids]) => ({ day, ids: ids.sort((a, b) => pos.get(a)! - pos.get(b)!) }));
+}

@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
 import { curriculum, scriptCurriculum, units } from '../../content';
-import type { ContentCard } from '../../content/types';
 import { db, getSettings, saveSettings, type Settings } from '../../db/db';
 import { getStreakInfo, introducedOn, loadProgressMap } from '../../db/progress';
 import { InstallCard } from './InstallCard';
 import { PathList, ScriptTrack, TodayCard } from './HomeSections';
 import { addDays, dayKey, endOfDay, TZ } from '../../lib/day';
-import { clip, preload } from '../../lib/tts';
-import { AudioButton, Button, ExampleSentence } from '../../components/ui';
+import { Button } from '../../components/ui';
+import { WordViewer } from '../words/WordViewer';
+import { dayLabel, loadBatches, type Batch } from '../words/WordBook';
 
 interface HomeData {
   settings: Settings;
@@ -20,7 +20,8 @@ interface HomeData {
   lettersLeft: number;
   introduced: Set<string>;
   week: { day: string; met: boolean; frozen: boolean }[];
-  learnedToday: ContentCard[];
+  latest: Batch | null; // today's batch, or the most recent day's
+  totalLearned: number;
   canLearnMore: boolean;
 }
 
@@ -35,8 +36,9 @@ async function load(): Promise<HomeData> {
   const newLeft = Math.min(mainRemaining, Math.max(0, settings.newPerDay - counts.main));
   const lettersLeft = settings.scriptTrack ? Math.min(scriptRemaining, Math.max(0, settings.scriptPerDay - counts.script)) : 0;
   const introduced = new Set(progress.keys());
-  const todayIds = new Set(counts.ids);
-  const learnedToday = [...curriculum, ...scriptCurriculum].filter((c) => todayIds.has(c.id));
+  const batches = await loadBatches();
+  const latest = batches[0] ?? null;
+  const totalLearned = batches.reduce((n, b) => n + b.cards.length, 0);
   const canLearnMore = mainRemaining > 0 || (settings.scriptTrack && scriptRemaining > 0);
   const week = Array.from({ length: 7 }, (_, i) => {
     const d = addDays(today, i - 6);
@@ -44,7 +46,7 @@ async function load(): Promise<HomeData> {
   });
   return {
     settings, streak: info.streak, longest: info.longest, todayXp: day?.xp ?? 0, goalMet: !!day?.goalMet,
-    due, newLeft, lettersLeft, introduced, week, learnedToday, canLearnMore,
+    due, newLeft, lettersLeft, introduced, week, latest, totalLearned, canLearnMore,
   };
 }
 
@@ -52,54 +54,35 @@ function nowHHMM() {
   return new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
 }
 
-/** Everything learned today, each with its example sentence, plus a same-day revision quiz. */
-function LearnedToday({ cards, onRevise }: { cards: ContentCard[]; onRevise: () => void }) {
-  const [open, setOpen] = useState<string | null>(null);
+/** Today's words (or the latest lesson's), one card at a time, plus links to quiz and the word book. */
+function YourWords({ batch, total, onRevise, onWordBook }: { batch: Batch | null; total: number; onRevise: (ids: string[]) => void; onWordBook: () => void }) {
   return (
     <section className="rounded-2xl bg-white p-5 ring-1 ring-line">
-      <div className="flex items-baseline justify-between">
-        <p className="text-sm font-semibold uppercase text-turmeric">Learned today</p>
-        {cards.length > 0 && <p className="text-sm text-muted">{cards.length} learned</p>}
+      <div className="mb-3 flex items-baseline justify-between">
+        <p className="text-sm font-semibold uppercase text-turmeric">{!batch ? 'Your words' : batch.day === dayKey() ? "Today's words" : `Last lesson · ${dayLabel(batch.day)}`}</p>
+        {batch && <p className="text-sm text-muted">{batch.cards.length} learned</p>}
       </div>
-      {cards.length === 0 ? (
-        <p className="mt-2 text-muted">Phrases you learn today will appear here, with example sentences, so you can revise them again before bed.</p>
+      {!batch ? (
+        <p className="text-muted">Words you learn will appear here as cards you can flip through, and stay in your word book forever.</p>
       ) : (
         <>
-          <ul className="mt-3 divide-y divide-line">
-            {cards.map((c) => (
-              <li key={c.id} className="py-3">
-                <div className="flex items-start gap-3">
-                  <AudioButton card={c} />
-                  <div className="min-w-0 flex-1">
-                    <p className="text-lg font-bold leading-tight">{c.tamilRoman}</p>
-                    <p className="text-sm text-muted">{c.english} · <span className="font-mono">{c.pronunciation}</span></p>
-                    {c.example && (
-                      <button type="button" onClick={() => setOpen(open === c.id ? null : c.id)} className="mt-1 text-left text-sm">
-                        <span className="italic">{c.example.tamilRoman}</span>
-                        <span className="text-leaf"> — {c.example.english}</span>
-                        <span className="ml-1 text-xs font-semibold text-leaf underline underline-offset-2">{open === c.id ? 'less' : 'how it\'s used'}</span>
-                      </button>
-                    )}
-                  </div>
-                </div>
-                {open === c.id && <div className="mt-2"><ExampleSentence card={c} /></div>}
-              </li>
-            ))}
-          </ul>
-          <Button onClick={onRevise} variant="outline" className="mt-3 w-full">Revise today's phrases</Button>
+          <WordViewer key={batch.day} cards={batch.cards} />
+          <Button onClick={() => onRevise(batch.cards.map((c) => c.id))} variant="outline" className="mt-5 w-full">Quiz me on these</Button>
         </>
+      )}
+      {total > 0 && (
+        <button type="button" onClick={onWordBook} className="mt-3 flex min-h-12 w-full items-center justify-between rounded-xl bg-leaf-soft px-4 font-semibold text-leaf">
+          <span>Word book · all {total} words</span><span aria-hidden>→</span>
+        </button>
       )}
     </section>
   );
 }
 
-export function Home({ onStart, onExtra, onRevise, onSettings, freezeUsed }: { onStart: () => void; onExtra: () => void; onRevise: () => void; onSettings: () => void; freezeUsed: boolean }) {
+export function Home({ onStart, onExtra, onRevise, onWordBook, onSettings, freezeUsed }: { onStart: () => void; onExtra: () => void; onRevise: (ids: string[]) => void; onWordBook: () => void; onSettings: () => void; freezeUsed: boolean }) {
   const [d, setD] = useState<HomeData | null>(null);
   useEffect(() => {
-    load().then((data) => {
-      setD(data);
-      preload(data.learnedToday.flatMap((c) => [clip.card(c), clip.example(c.id)]));
-    });
+    load().then(setD);
   }, []);
   if (!d) return null;
 
@@ -155,7 +138,7 @@ export function Home({ onStart, onExtra, onRevise, onSettings, freezeUsed }: { o
       {/* Today */}
       <TodayCard d={{ ...d, newPerDay: d.settings.newPerDay, scriptPerDay: d.settings.scriptPerDay, scriptTrack: d.settings.scriptTrack }} onStart={onStart} onExtra={onExtra} />
 
-      <LearnedToday cards={d.learnedToday} onRevise={onRevise} />
+      <YourWords batch={d.latest} total={d.totalLearned} onRevise={onRevise} onWordBook={onWordBook} />
 
       <PathList title="Your path · speaking" list={units} introduced={d.introduced} />
 

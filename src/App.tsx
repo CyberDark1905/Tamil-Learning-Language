@@ -7,14 +7,18 @@ import { RateContext } from './lib/useRate';
 import { Home } from './features/home/Home';
 import { SettingsScreen } from './features/home/SettingsScreen';
 import { Session } from './features/session/Session';
+import { WordBook } from './features/words/WordBook';
 
-type View = 'home' | 'session' | 'extra' | 'revise' | 'settings';
+type View = 'home' | 'session' | 'extra' | 'revise' | 'words' | 'settings';
 
 export default function App() {
   const [view, setView] = useState<View>('home');
   const [rate, setRate] = useState(0.85);
   const [freezeUsed, setFreezeUsed] = useState(false);
   const [homeKey, setHomeKey] = useState(0);
+  const [reviseIds, setReviseIds] = useState<string[]>([]);
+  const [reviseFrom, setReviseFrom] = useState<View>('home');
+  const revise = (ids: string[], from: View) => { setReviseIds(ids); setReviseFrom(from); setView('revise'); };
 
   useEffect(() => {
     initVoices();
@@ -40,10 +44,11 @@ export default function App() {
 
   return (
     <RateContext.Provider value={rate}>
-      {view === 'home' && <Home key={homeKey} freezeUsed={freezeUsed} onStart={() => setView('session')} onExtra={() => setView('extra')} onRevise={() => setView('revise')} onSettings={() => setView('settings')} />}
+      {view === 'home' && <Home key={homeKey} freezeUsed={freezeUsed} onStart={() => setView('session')} onExtra={() => setView('extra')} onRevise={(ids) => revise(ids, 'home')} onWordBook={() => setView('words')} onSettings={() => setView('settings')} />}
       {view === 'session' && <Session onExit={goHome} />}
       {view === 'extra' && <Session mode="extra" onExit={goHome} />}
-      {view === 'revise' && <Session mode="revise" onExit={goHome} />}
+      {view === 'revise' && <Session mode="revise" cardIds={reviseIds} exitLabel={reviseFrom === 'words' ? 'Back to word book' : 'Back home'} onExit={() => (reviseFrom === 'words' ? setView('words') : goHome())} />}
+      {view === 'words' && <WordBook onBack={goHome} onRevise={(ids) => revise(ids, 'words')} />}
       {view === 'settings' && <SettingsScreen onBack={goHome} onChange={(s) => setRate(s.speechRate)} />}
     </RateContext.Provider>
   );
